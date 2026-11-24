@@ -41,6 +41,17 @@ public class EnemyMovement : MonoBehaviour
             nextRouteNode = 1;
     }
 
+    public void ReplaceRoute(IReadOnlyList<Vector3> newRoute)
+    {
+        if (newRoute == null || newRoute.Count == 0)
+            return;
+        route.Clear();
+        route.Add(transform.position);
+        route.AddRange(newRoute);
+        nextRouteNode = 1;
+        destination = null;
+    }
+
     private void Update()
     {
         if (!health.IsAlive)
