@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using UnityEngine;
 
 // Inventario LIFO de torretas: el ultimo elemento agregado es siempre el tope
@@ -15,22 +14,30 @@ public class TowerStackController : MonoBehaviour
 
     // Pila TDA existente en el proyecto. Almacena 0 para representar una torreta basica.
     private readonly IStackTDA availableTowers = new StackTF();
-    // Posiciones ya ocupadas por torretas de la escena o colocadas por el jugador.
-    private readonly List<Vector2> occupiedPositions = new List<Vector2>();
-
-    // La colocacion actual usa la misma pila enlazada para recordar el tipo de
-    // cada torre. Las referencias se mantienen en paralelo porque StackTF solo
-    // admite enteros y su contrato no se modifica.
-    private readonly IStackTDA placementHistory = new StackTF();
-    private readonly List<TowerController> placedTowers = new List<TowerController>();
+    // Cada entrada conserva junta la referencia de la torre y su tipo. La pila
+    // generica mantiene el historial LIFO sin depender de una lista paralela.
+    private readonly StackTF<PlacementRecord> placementHistory =
+        new StackTF<PlacementRecord>();
     private int[] placedTowerCounts = new int[0];
+
+    private readonly struct PlacementRecord
+    {
+        public PlacementRecord(TowerController tower, int towerType)
+        {
+            Tower = tower;
+            TowerType = towerType;
+        }
+
+        public TowerController Tower { get; }
+        public int TowerType { get; }
+    }
 
     // Cantidad actual de elementos almacenados en la pila.
     public int AvailableCount { get; private set; }
     // Indica si es seguro consultar o desapilar el tope.
     public bool HasTowers => !availableTowers.PilaVacia();
-    public int PlacedTowerCount => placedTowers.Count;
-    public bool CanUndo => !placementHistory.PilaVacia() && placedTowers.Count > 0;
+    public int PlacedTowerCount => placementHistory.Cantidad;
+    public bool CanUndo => !placementHistory.PilaVacia();
 
     public event Action<int> TowerCountChanged;
 
@@ -55,10 +62,6 @@ public class TowerStackController : MonoBehaviour
         // Se reutiliza la torreta basica que ya existe en la escena como plantilla.
         if (basicTowerPrefab == null)
             basicTowerPrefab = FindFirstObjectByType<TowerController>();
-
-        // Se reservan las posiciones de las torretas que ya estaban colocadas.
-        foreach (TowerController tower in FindObjectsByType<TowerController>(FindObjectsSortMode.None))
-            occupiedPositions.Add(tower.transform.position);
 
         // La pila comienza vacia antes de cargar las torretas iniciales.
         availableTowers.InicializarPila();
@@ -90,7 +93,6 @@ public class TowerStackController : MonoBehaviour
         Instantiate(basicTowerPrefab, position, Quaternion.identity);
         availableTowers.Desapilar();
         AvailableCount--;
-        occupiedPositions.Add(position);
         Debug.Log($"[PILA] Desapilar(): torreta basica retirada. Elementos restantes: {AvailableCount}." +
                   (HasTowers ? $" Nuevo tope: {availableTowers.Tope()}." : " La pila quedo vacia."), this);
         return true;
@@ -125,10 +127,8 @@ public class TowerStackController : MonoBehaviour
         if (tower == null || towerType < 0 || towerType >= placedTowerCounts.Length)
             return false;
 
-        placementHistory.Apilar(towerType);
-        placedTowers.Add(tower);
+        placementHistory.Apilar(new PlacementRecord(tower, towerType));
         placedTowerCounts[towerType]++;
-        occupiedPositions.Add(tower.transform.position);
         TowerCountChanged?.Invoke(PlacedTowerCount);
         return true;
     }
@@ -140,19 +140,81 @@ public class TowerStackController : MonoBehaviour
         if (!CanUndo)
             return false;
 
-        towerType = placementHistory.Tope();
+        PlacementRecord placement = placementHistory.Tope();
         placementHistory.Desapilar();
-
-        int lastIndex = placedTowers.Count - 1;
-        tower = placedTowers[lastIndex];
-        placedTowers.RemoveAt(lastIndex);
+        tower = placement.Tower;
+        towerType = placement.TowerType;
 
         if (towerType >= 0 && towerType < placedTowerCounts.Length)
             placedTowerCounts[towerType] = Mathf.Max(0, placedTowerCounts[towerType] - 1);
 
-        if (tower != null)
-            occupiedPositions.Remove(tower.transform.position);
+        TowerCountChanged?.Invoke(PlacedTowerCount);
+        return true;
+    }
 
+    public TowerController FindPlacedTowerNear(Vector2 position, float radius)
+    {
+        TowerController nearest = null;
+        float nearestDistanceSquared = radius * radius;
+        StackTF<PlacementRecord> temporary = new StackTF<PlacementRecord>();
+
+        while (!placementHistory.PilaVacia())
+        {
+            PlacementRecord record = placementHistory.Tope();
+            placementHistory.Desapilar();
+            temporary.Apilar(record);
+
+            if (record.Tower == null)
+                continue;
+
+            float distanceSquared = ((Vector2)record.Tower.transform.position - position).sqrMagnitude;
+            if (distanceSquared <= nearestDistanceSquared)
+            {
+                nearest = record.Tower;
+                nearestDistanceSquared = distanceSquared;
+            }
+        }
+
+        while (!temporary.PilaVacia())
+        {
+            placementHistory.Apilar(temporary.Tope());
+            temporary.Desapilar();
+        }
+
+        return nearest;
+    }
+
+    public bool TryRemovePlacement(TowerController tower)
+    {
+        if (tower == null)
+            return false;
+
+        StackTF<PlacementRecord> temporary = new StackTF<PlacementRecord>();
+        int removedType = -1;
+        while (!placementHistory.PilaVacia())
+        {
+            PlacementRecord record = placementHistory.Tope();
+            placementHistory.Desapilar();
+            if (record.Tower == tower)
+            {
+                removedType = record.TowerType;
+                break;
+            }
+
+            temporary.Apilar(record);
+        }
+
+        while (!temporary.PilaVacia())
+        {
+            placementHistory.Apilar(temporary.Tope());
+            temporary.Desapilar();
+        }
+
+        if (removedType < 0)
+            return false;
+
+        if (removedType < placedTowerCounts.Length)
+            placedTowerCounts[removedType] = Mathf.Max(0, placedTowerCounts[removedType] - 1);
         TowerCountChanged?.Invoke(PlacedTowerCount);
         return true;
     }
@@ -161,10 +223,14 @@ public class TowerStackController : MonoBehaviour
     private bool IsPositionFree(Vector2 position)
     {
         float minimumDistanceSquared = minimumPlacementDistance * minimumPlacementDistance;
-        foreach (Vector2 occupiedPosition in occupiedPositions)
+        foreach (TowerController tower in
+                 FindObjectsByType<TowerController>(FindObjectsSortMode.None))
         {
-            if ((position - occupiedPosition).sqrMagnitude < minimumDistanceSquared)
+            if (tower != null &&
+                (position - (Vector2)tower.transform.position).sqrMagnitude < minimumDistanceSquared)
+            {
                 return false;
+            }
         }
         return true;
     }

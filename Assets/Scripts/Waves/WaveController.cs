@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.Serialization;
 
 public class WaveController : MonoBehaviour
 {
@@ -9,17 +11,24 @@ public class WaveController : MonoBehaviour
     [SerializeField] private Transform spawnPoint;
     [SerializeField] private Transform destination;
     [SerializeField] private PathGraphController pathGraph;
-    [Tooltip("En Level1, las oleadas salen del objeto Spawn (nodo 1), no de waypoints internos.")]
-    [SerializeField] private int[] sourceNodesPerWave = { 1, 1, 1 };
+    [Tooltip("Los enemigos de cada oleada alternan entre estos nodos de origen, en orden.")]
+    [FormerlySerializedAs("sourceNodesPerWave")]
+    [SerializeField] private int[] sourceNodeIds = { 1, 15, 16 };
     [SerializeField] private int[] enemySequence = { 0, 0, 0, 0, 0 };
     [SerializeField] private float spawnInterval = 1.2f;
     [SerializeField] private bool startAutomatically;
+    [Header("Muro temporal (prueba)")]
+    [SerializeField] private Camera worldCamera;
+    [SerializeField, Min(0.1f)] private float wallClickDistance = 0.6f;
 
     private IQueueTDA pendingEnemies = new QueueTF();
     private HashSet<EnemyHealth> activeEnemies = new HashSet<EnemyHealth>();
     private float spawnTimer;
-    private List<Vector3> waveRoute = new List<Vector3>();
-    private Vector3 waveSpawnPosition;
+    private readonly Dictionary<int, List<Vector3>> waveRoutes = new Dictionary<int, List<Vector3>>();
+    private int[] waveSourceNodes;
+    private int spawnedCount;
+    private bool wallPlacementArmed;
+    private LineRenderer temporaryWallVisual;
 
     public bool IsRunning { get; private set; }
     public int PendingCount { get; private set; }
@@ -32,6 +41,8 @@ public class WaveController : MonoBehaviour
 
     private void Awake()
     {
+        if (worldCamera == null)
+            worldCamera = Camera.main;
         pendingEnemies.InicializarCola();
 
         if (pathGraph == null)
@@ -56,16 +67,33 @@ public class WaveController : MonoBehaviour
         if (!ValidateConfiguration())
             return false;
 
-        // La oleada no siempre sale del mismo lugar: se toma el nodo de origen configurado.
-        int sourceNode = GetSourceNodeForCurrentWave();
-        if (pathGraph == null || !pathGraph.TryGetShortestRoute(sourceNode, out waveRoute) || waveRoute.Count == 0)
+        if (sourceNodeIds == null || sourceNodeIds.Length == 0)
         {
-            Debug.LogError("No se pudo calcular una ruta con el Grafo y Dijkstra.", this);
+            Debug.LogError("WaveController necesita al menos un nodo de origen.", this);
             return false;
         }
 
-        // El primer punto de la ruta es el Spawn elegido; los demas son nodos intermedios y Base.
-        waveSpawnPosition = waveRoute[0];
+        // Calcula una ruta por origen antes de iniciar la oleada; cada enemigo reutiliza la suya.
+        Dictionary<int, List<Vector3>> routes = new Dictionary<int, List<Vector3>>();
+        foreach (int sourceNode in sourceNodeIds)
+        {
+            if (routes.ContainsKey(sourceNode))
+                continue;
+
+            if (pathGraph == null || !pathGraph.TryGetShortestRoute(sourceNode, out List<Vector3> route) || route.Count == 0)
+            {
+                Debug.LogError($"No se pudo calcular una ruta desde el nodo {sourceNode} con el Grafo y Dijkstra.", this);
+                return false;
+            }
+
+            routes.Add(sourceNode, route);
+        }
+
+        waveRoutes.Clear();
+        foreach (KeyValuePair<int, List<Vector3>> entry in routes)
+            waveRoutes.Add(entry.Key, entry.Value);
+        waveSourceNodes = (int[])sourceNodeIds.Clone();
+        spawnedCount = 0;
 
         pendingEnemies.InicializarCola();
         foreach (int enemyType in enemySequence)
@@ -95,6 +123,7 @@ public class WaveController : MonoBehaviour
 
     private void Update()
     {
+        HandleTemporaryWallInput();
         if (!IsRunning || pendingEnemies.ColaVacia())
             return;
 
@@ -105,14 +134,95 @@ public class WaveController : MonoBehaviour
         // Leer primero, crear ese tipo y quitarlo de la cola: orden FIFO.
         int enemyType = pendingEnemies.Primero();
         // La cola decide que enemigo sale; el grafo decide desde donde sale y por donde avanza.
-        EnemyMovement enemy = Instantiate(enemyPrefabs[enemyType], waveSpawnPosition, Quaternion.identity);
-        enemy.SetRoute(waveRoute);
+        int sourceNode = waveSourceNodes[spawnedCount % waveSourceNodes.Length];
+        List<Vector3> route = waveRoutes[sourceNode];
+        EnemyMovement enemy = Instantiate(enemyPrefabs[enemyType], route[0], Quaternion.identity);
+        enemy.SetRoute(route);
+        spawnedCount++;
         EnemyHealth health = enemy.GetComponent<EnemyHealth>();
         activeEnemies.Add(health);
         health.Exited += HandleEnemyExit;
         pendingEnemies.Desacolar();
         PendingCount--;
         spawnTimer = Mathf.Max(0.05f, spawnInterval);
+    }
+
+    private void HandleTemporaryWallInput()
+    {
+        if (!IsRunning || pathGraph == null || Keyboard.current == null || Mouse.current == null)
+            return;
+
+        if (Keyboard.current.bKey.wasPressedThisFrame)
+        {
+            wallPlacementArmed = !wallPlacementArmed;
+            Debug.Log(wallPlacementArmed ? "[MURO] Activo: haz clic cerca de una conexion." : "[MURO] Desactivado.", this);
+        }
+        if (!wallPlacementArmed || !Mouse.current.leftButton.wasPressedThisFrame || worldCamera == null)
+            return;
+
+        Vector3 click = worldCamera.ScreenToWorldPoint(Mouse.current.position.ReadValue());
+        click.z = 0f;
+        if (!pathGraph.TryFindNearestEdge(click, wallClickDistance, out int first, out int second) ||
+            !pathGraph.TryBlockEdge(first, second))
+        {
+            Debug.Log("[MURO] No se pudo cerrar ese tramo; verifica la distancia y que quede una ruta a la Base.", this);
+            return;
+        }
+
+        wallPlacementArmed = false;
+        ShowTemporaryWall(first, second);
+        RecalculateActiveEnemyRoutes();
+        RecalculateRoutesForPendingEnemies();
+        Debug.Log($"[MURO] Conexion {first}-{second} bloqueada; rutas recalculadas hasta el fin de la oleada.", this);
+    }
+
+    private void ShowTemporaryWall(int first, int second)
+    {
+        if (temporaryWallVisual != null)
+            Destroy(temporaryWallVisual.gameObject);
+        GameObject wall = new GameObject("Muro temporal de ruta");
+        temporaryWallVisual = wall.AddComponent<LineRenderer>();
+        temporaryWallVisual.positionCount = 2;
+        temporaryWallVisual.startWidth = 0.22f;
+        temporaryWallVisual.endWidth = 0.22f;
+        temporaryWallVisual.material = new Material(Shader.Find("Sprites/Default"));
+        temporaryWallVisual.startColor = Color.red;
+        temporaryWallVisual.endColor = Color.red;
+        temporaryWallVisual.sortingOrder = 20;
+        temporaryWallVisual.SetPosition(0, pathGraph.GetNodePosition(first));
+        temporaryWallVisual.SetPosition(1, pathGraph.GetNodePosition(second));
+    }
+
+    private void RecalculateActiveEnemyRoutes()
+    {
+        foreach (EnemyHealth health in activeEnemies)
+        {
+            if (health == null)
+                continue;
+            EnemyMovement movement = health.GetComponent<EnemyMovement>();
+            if (movement != null && pathGraph.TryGetRouteFromPosition(movement.transform.position, out List<Vector3> route))
+                movement.ReplaceRoute(route);
+        }
+    }
+
+    private void RecalculateRoutesForPendingEnemies()
+    {
+        if (waveSourceNodes == null)
+            return;
+        foreach (int sourceNode in waveSourceNodes)
+        {
+            if (pathGraph.TryGetShortestRoute(sourceNode, out List<Vector3> route))
+                waveRoutes[sourceNode] = route;
+        }
+    }
+
+    private void ClearTemporaryWall()
+    {
+        pathGraph?.UnblockAllEdges();
+        if (temporaryWallVisual != null)
+            Destroy(temporaryWallVisual.gameObject);
+        temporaryWallVisual = null;
+        wallPlacementArmed = false;
     }
 
     private void HandleEnemyExit(EnemyHealth enemy, ExitReason reason)
@@ -132,6 +242,7 @@ public class WaveController : MonoBehaviour
         if (IsRunning && pendingEnemies.ColaVacia() && activeEnemies.Count == 0)
         {
             IsRunning = false;
+            ClearTemporaryWall();
             CompletedWaves++;
             WaveCompleted?.Invoke();
         }
@@ -140,6 +251,7 @@ public class WaveController : MonoBehaviour
     public void StopWave()
     {
         IsRunning = false;
+        ClearTemporaryWall();
         pendingEnemies.InicializarCola();
         PendingCount = 0;
 
@@ -179,16 +291,5 @@ public class WaveController : MonoBehaviour
     private void OnDestroy()
     {
         StopWave();
-    }
-
-    // Se configura desde el Inspector. Si hay mas oleadas que nodos de origen,
-    // se reutiliza el ultimo origen configurado.
-    private int GetSourceNodeForCurrentWave()
-    {
-        if (sourceNodesPerWave == null || sourceNodesPerWave.Length == 0)
-            return 1;
-
-        int waveIndex = Mathf.Clamp(CompletedWaves, 0, sourceNodesPerWave.Length - 1);
-        return Mathf.Max(1, sourceNodesPerWave[waveIndex]);
     }
 }
