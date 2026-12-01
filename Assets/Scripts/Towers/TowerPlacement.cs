@@ -38,6 +38,10 @@ public sealed class TowerPlacement : MonoBehaviour
     private Color originalTowerColor;
 
     public int SelectedTowerIndex { get; private set; }
+    public int NextTowerIndex => towerStackController == null ? -1 : towerStackController.NextTowerType;
+    public int TowerTypeCount => towerPrefabs == null ? 0 : towerPrefabs.Length;
+    // Conecta la pila con la interfaz: muestra el tope y los siguientes tipos sin consumirlos.
+    public string StackPreview => towerStackController == null ? "vacía" : towerStackController.GetTopPreview(3);
     public int PlacedTowerCount => towerStackController == null
         ? 0
         : towerStackController.PlacedTowerCount;
@@ -178,6 +182,14 @@ public sealed class TowerPlacement : MonoBehaviour
         TowerCountChanged?.Invoke(PlacedTowerCount);
     }
 
+    // GameManager llama esto al preparar la ronda, con las cantidades disponibles de cada torre.
+    public void PrepareRandomTowerStack(int[] towerCounts)
+    {
+        EnsureReferences();
+        towerStackController.PrepareRandomWaveStack(towerCounts);
+        SelectFirstAvailableTower();
+    }
+
     public void SetGlobalTowerLimit(int limit)
     {
         globalTowerLimit = Mathf.Max(1, limit);
@@ -247,6 +259,10 @@ public sealed class TowerPlacement : MonoBehaviour
             return false;
         }
 
+        if (towerStackController != null && towerStackController.UsesRandomWaveStack &&
+            towerStackController.NextTowerType != towerIndex)
+            return false;
+
         return PlacedTowerCount < globalTowerLimit &&
             GetPlacedTowerCount(towerIndex) < GetTowerLimit(towerIndex);
     }
@@ -275,10 +291,13 @@ public sealed class TowerPlacement : MonoBehaviour
         return TryPlaceTower(worldPosition);
     }
 
+    // Usa siempre la torre del tope; RegisterPlacement la desapila solo si el lugar fue válido.
     public bool TryPlaceTower(Vector3 worldPosition)
     {
         EnsureReferences();
         towerStackController.ConfigureTowerTypes(towerPrefabs == null ? 0 : towerPrefabs.Length);
+        if (towerStackController.UsesRandomWaveStack)
+            SelectedTowerIndex = towerStackController.NextTowerType;
         if (!CanPlaceTowerType(SelectedTowerIndex))
             return false;
 

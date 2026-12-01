@@ -148,6 +148,12 @@ public class GameUI : MonoBehaviour
         SetActive(towerTwoButton, isPreparing && gameManager.IsMachineGunUnlocked);
         SetActive(towerThreeButton, isPreparing && gameManager.IsMissileUnlocked);
 
+        // Este texto explica el orden LIFO y cuál es la torre que toca colocar ahora.
+        if (placementHint != null)
+            placementHint.text = gameManager.NextTowerIndex >= 0
+                ? $"PILA LIFO (tope → después): {gameManager.TowerStackPreview}\nAhora toca: {gameManager.NextTowerName}. Elegí dónde colocarla."
+                : "Pila vacía. No quedan torres para colocar.";
+
         waveText.text = $"Level {gameManager.CurrentWave}";
         enemiesText.text = $"Enemies: {gameManager.RemainingEnemies}";
         livesText.text = $"Lives: {gameManager.RemainingLives}";

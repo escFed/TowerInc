@@ -31,6 +31,15 @@ public sealed class GameManager : MonoBehaviour
     public int GetTowerSlots(TowerKind tower) => Shop == null
         ? (tower == TowerKind.Cannon ? 1 : 0)
         : Shop.GetTowerSlots(tower);
+    public int NextTowerIndex => towerPlacement == null ? -1 : towerPlacement.NextTowerIndex;
+    public string NextTowerName => NextTowerIndex switch
+    {
+        0 => "Cañón",
+        1 => "Ametralladora",
+        2 => "Misil",
+        _ => "Ninguna"
+    };
+    public string TowerStackPreview => towerPlacement == null ? "vacía" : towerPlacement.StackPreview;
     public bool IsMachineGunUnlocked => Shop != null && Shop.IsTowerUnlocked(TowerKind.MG);
     public bool IsMissileUnlocked => Shop != null && Shop.IsTowerUnlocked(TowerKind.Missile);
     public int GetTowerLevel(TowerKind tower) => Shop == null ? 1 : Shop.GetTowerLevel(tower);
@@ -318,6 +327,13 @@ public sealed class GameManager : MonoBehaviour
             true,
             Shop.IsTowerUnlocked(TowerKind.MG),
             Shop.IsTowerUnlocked(TowerKind.Missile)
+        });
+        // Arma la pila de esta ronda con torres que hay disponibles y ya están desbloqueadas.
+        towerPlacement.PrepareRandomTowerStack(new[]
+        {
+            GetTowerSlots(TowerKind.Cannon),
+            Shop.IsTowerUnlocked(TowerKind.MG) ? GetTowerSlots(TowerKind.MG) : 0,
+            Shop.IsTowerUnlocked(TowerKind.Missile) ? GetTowerSlots(TowerKind.Missile) : 0
         });
         isConfiguringWave = false;
         towerPlacement.enabled = true;

@@ -1,18 +1,12 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 // Inventario LIFO de torretas: el ultimo elemento agregado es siempre el tope
 // y, por lo tanto, la proxima torreta que el jugador puede colocar.
 public class TowerStackController : MonoBehaviour
 {
-    // Referencia a la torreta basica ya existente en la escena. Se clona al colocarla.
-    [SerializeField] private TowerController basicTowerPrefab;
-    // Cantidad de torretas basicas que se cargan inicialmente en la pila.
-    [SerializeField, Min(1)] private int initialBasicTowers = 3;
-    // Distancia minima entre torretas para que no se superpongan.
-    [SerializeField, Min(0.1f)] private float minimumPlacementDistance = 0.9f;
-
-    // Pila TDA existente en el proyecto. Almacena 0 para representar una torreta basica.
+    // Pila TDA: cada entero representa el indice de un tipo de torre en TowerPlacement.
     private readonly IStackTDA availableTowers = new StackTF();
     // Cada entrada conserva junta la referencia de la torre y su tipo. La pila
     // generica mantiene el historial LIFO sin depender de una lista paralela.
@@ -38,64 +32,73 @@ public class TowerStackController : MonoBehaviour
     public bool HasTowers => !availableTowers.PilaVacia();
     public int PlacedTowerCount => placementHistory.Cantidad;
     public bool CanUndo => !placementHistory.PilaVacia();
+    public bool UsesRandomWaveStack { get; private set; }
+    public int NextTowerType => availableTowers.PilaVacia() ? -1 : availableTowers.Tope();
 
     public event Action<int> TowerCountChanged;
 
-    // Agrega torretas al inventario como recompensa de una oleada u otra accion.
-    public void AddBasicTowers(int amount = 1)
+    // PILA EN PANTALLA: consulta los proximos tipos y restaura la pila en el mismo orden.
+    public string GetTopPreview(int maxItems)
     {
-        if (amount <= 0)
-            return;
-
-        for (int i = 0; i < amount; i++)
+        List<int> topFirst = new List<int>();
+        while (!availableTowers.PilaVacia())
         {
-            availableTowers.Apilar(0); // 0 = torreta basica.
-            AvailableCount++;
+            topFirst.Add(availableTowers.Tope());
+            availableTowers.Desapilar();
         }
 
-        Debug.Log($"[PILA] Recompensa: {amount} torreta(s) basica(s) agregada(s). " +
-                  $"Elementos: {AvailableCount}.", this);
+        for (int index = topFirst.Count - 1; index >= 0; index--)
+            availableTowers.Apilar(topFirst[index]);
+
+        int previewCount = Mathf.Min(Mathf.Max(0, maxItems), topFirst.Count);
+        List<string> labels = new List<string>();
+        for (int index = 0; index < previewCount; index++)
+            labels.Add(GetTowerTypeName(topFirst[index]));
+        if (topFirst.Count > previewCount)
+            labels.Add("...");
+        return labels.Count == 0 ? "vacía" : string.Join(" → ", labels);
+    }
+
+    // INICIO DE RONDA: arma y mezcla el inventario disponible; el ultimo Apilar queda en el tope.
+    public void PrepareRandomWaveStack(int[] towerCounts)
+    {
+        availableTowers.InicializarPila();
+        AvailableCount = 0;
+        List<int> types = new List<int>();
+        if (towerCounts != null)
+        {
+            for (int type = 0; type < towerCounts.Length; type++)
+                for (int count = 0; count < Mathf.Max(0, towerCounts[type]); count++)
+                    types.Add(type);
+        }
+
+        // Baraja la lista al cargar la ronda; una vez apilada, solo se consulta y saca el tope.
+        for (int i = types.Count - 1; i > 0; i--)
+        {
+            int swapIndex = UnityEngine.Random.Range(0, i + 1);
+            (types[i], types[swapIndex]) = (types[swapIndex], types[i]);
+        }
+        foreach (int type in types)
+            availableTowers.Apilar(type);
+
+        AvailableCount = types.Count;
+        UsesRandomWaveStack = true;
+        TowerCountChanged?.Invoke(PlacedTowerCount);
+        List<string> orderFromTop = new List<string>();
+        for (int index = types.Count - 1; index >= 0; index--)
+            orderFromTop.Add(GetTowerTypeName(types[index]));
+        string topFirstOrder = orderFromTop.Count == 0 ? "vacía" : string.Join(" -> ", orderFromTop);
+        Debug.Log($"[PILA] Ronda preparada. De arriba hacia abajo: {topFirstOrder}.", this);
     }
 
     private void Awake()
     {
-        // Se reutiliza la torreta basica que ya existe en la escena como plantilla.
-        if (basicTowerPrefab == null)
-            basicTowerPrefab = FindFirstObjectByType<TowerController>();
-
         // La pila comienza vacia antes de cargar las torretas iniciales.
         availableTowers.InicializarPila();
         placementHistory.InicializarPila();
         Debug.Log("[PILA] InicializarPila: pila vacia.", this);
 
-        // Apilar tres valores 0 equivale a guardar tres torretas basicas.
-        AddBasicTowers(initialBasicTowers);
-    }
-
-    // Intenta colocar la torreta que esta en el tope de la pila en una posicion del mapa.
-    public bool TryPlaceTopTower(Vector2 position)
-    {
-        // No se puede desapilar si no hay torretas, falta la plantilla o el sitio esta ocupado.
-        if (!HasTowers || basicTowerPrefab == null || !IsPositionFree(position))
-        {
-            Debug.Log("[PILA] No se coloco una torreta: pila vacia, plantilla faltante o posicion ocupada.", this);
-            return false;
-        }
-
-        // Se consulta el tope antes de sacarlo. En esta primera version todos
-        // los elementos son 0, que identifica a la torreta basica.
-        if (availableTowers.Tope() != 0)
-            return false;
-
-        Debug.Log($"[PILA] Tope(): {availableTowers.Tope()}. Se colocara una torreta basica.", this);
-
-        // Primero se crea la torreta. Solo si se pudo colocar se la quita de la pila.
-        Instantiate(basicTowerPrefab, position, Quaternion.identity);
-        availableTowers.Desapilar();
-        AvailableCount--;
-        Debug.Log($"[PILA] Desapilar(): torreta basica retirada. Elementos restantes: {AvailableCount}." +
-                  (HasTowers ? $" Nuevo tope: {availableTowers.Tope()}." : " La pila quedo vacia."), this);
-        return true;
+        // GameManager carga la pila aleatoria al preparar la primera ronda.
     }
 
     // Adapta el controlador anterior al sistema de colocacion actual sin
@@ -124,9 +127,18 @@ public class TowerStackController : MonoBehaviour
 
     public bool RegisterPlacement(TowerController tower, int towerType)
     {
-        if (tower == null || towerType < 0 || towerType >= placedTowerCounts.Length)
+        if (tower == null || towerType < 0 || towerType >= placedTowerCounts.Length ||
+            (UsesRandomWaveStack && (availableTowers.PilaVacia() || availableTowers.Tope() != towerType)))
             return false;
 
+        if (UsesRandomWaveStack)
+        {
+            // COLOCACION VALIDA: recien aca se desapila; los intentos invalidos no consumen torres.
+            availableTowers.Desapilar();
+            AvailableCount--;
+            Debug.Log($"[PILA] Sale del tope: {GetTowerTypeName(towerType)}. Quedan {AvailableCount}." +
+                      (HasTowers ? $" Ahora toca: {GetTowerTypeName(availableTowers.Tope())}." : " La pila quedó vacía."), this);
+        }
         placementHistory.Apilar(new PlacementRecord(tower, towerType));
         placedTowerCounts[towerType]++;
         TowerCountChanged?.Invoke(PlacedTowerCount);
@@ -144,6 +156,12 @@ public class TowerStackController : MonoBehaviour
         placementHistory.Desapilar();
         tower = placement.Tower;
         towerType = placement.TowerType;
+
+        if (UsesRandomWaveStack)
+        {
+            availableTowers.Apilar(towerType);
+            AvailableCount++;
+        }
 
         if (towerType >= 0 && towerType < placedTowerCounts.Length)
             placedTowerCounts[towerType] = Mathf.Max(0, placedTowerCounts[towerType] - 1);
@@ -213,25 +231,24 @@ public class TowerStackController : MonoBehaviour
         if (removedType < 0)
             return false;
 
+        if (UsesRandomWaveStack)
+        {
+            availableTowers.Apilar(removedType);
+            AvailableCount++;
+        }
+
         if (removedType < placedTowerCounts.Length)
             placedTowerCounts[removedType] = Mathf.Max(0, placedTowerCounts[removedType] - 1);
         TowerCountChanged?.Invoke(PlacedTowerCount);
         return true;
     }
 
-    // Verifica que no haya otra torreta demasiado cerca del punto elegido.
-    private bool IsPositionFree(Vector2 position)
+    private static string GetTowerTypeName(int type) => type switch
     {
-        float minimumDistanceSquared = minimumPlacementDistance * minimumPlacementDistance;
-        foreach (TowerController tower in
-                 FindObjectsByType<TowerController>(FindObjectsSortMode.None))
-        {
-            if (tower != null &&
-                (position - (Vector2)tower.transform.position).sqrMagnitude < minimumDistanceSquared)
-            {
-                return false;
-            }
-        }
-        return true;
-    }
+        0 => "Cañón",
+        1 => "Ametralladora",
+        2 => "Misil",
+        _ => $"Torre {type}"
+    };
+
 }
