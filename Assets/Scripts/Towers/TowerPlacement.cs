@@ -367,7 +367,7 @@ public sealed class TowerPlacement : MonoBehaviour
 
         ClearPlacedTowerSelection();
         selectedPlacedTower = tower;
-        selectedTowerRenderer = tower.GetComponent<SpriteRenderer>();
+        selectedTowerRenderer = tower.VisualRenderer;
         if (selectedTowerRenderer != null)
         {
             originalTowerColor = selectedTowerRenderer.color;

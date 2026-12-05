@@ -5,6 +5,9 @@ public class TowerController : MonoBehaviour
 {
     [SerializeField] private Projectile projectilePrefab;
     [SerializeField] private Transform firePoint;
+    [SerializeField] private TowerMuzzleFlash muzzleFlash;
+    [SerializeField] private SpriteRenderer visualRenderer;
+    [SerializeField] private TowerRecoil recoil;
     [SerializeField] private float range = 3.5f;
     [SerializeField] private float attackInterval = 0.6f;
     [SerializeField] private int damage = 10;
@@ -13,6 +16,9 @@ public class TowerController : MonoBehaviour
     [Header("Sprites de evolución")]
     [SerializeField] private Sprite levelTwoSprite;
     [SerializeField] private Sprite levelThreeSprite;
+    [Header("Salidas del arma por nivel")]
+    [SerializeField] private Vector2[] muzzlePositions = new Vector2[0];
+    [SerializeField] private float[] projectileSpacings = new float[0];
 
     private List<Collider2D> candidates = new List<Collider2D>();
     private readonly List<EnemyHealth> targetCandidates = new List<EnemyHealth>();
@@ -30,10 +36,14 @@ public class TowerController : MonoBehaviour
     public float EffectiveRange { get; private set; }
     public float EffectiveAttackInterval { get; private set; }
     public float EffectiveBlastRadius { get; private set; }
+    public SpriteRenderer VisualRenderer => visualRenderer != null
+        ? visualRenderer : GetComponent<SpriteRenderer>();
+    public float ProjectileSpacing => projectileSpacings != null && Level <= projectileSpacings.Length
+        ? Mathf.Max(0f, projectileSpacings[Level - 1]) : 0.18f;
 
     public Sprite GetLevelSprite(int level)
     {
-        SpriteRenderer renderer = GetComponent<SpriteRenderer>();
+        SpriteRenderer renderer = VisualRenderer;
         if (level >= 3 && levelThreeSprite != null)
             return levelThreeSprite;
         if (level >= 2 && levelTwoSprite != null)
@@ -43,13 +53,14 @@ public class TowerController : MonoBehaviour
 
     private void Awake()
     {
-        spriteRenderer = GetComponent<SpriteRenderer>();
+        spriteRenderer = VisualRenderer;
         if (spriteRenderer != null)
             baseSprite = spriteRenderer.sprite;
         EffectiveDamage = damage;
         EffectiveRange = range;
         EffectiveAttackInterval = attackInterval;
         EffectiveBlastRadius = projectilePrefab == null ? 0f : projectilePrefab.BlastRadius;
+        ConfigureMuzzle();
     }
 
     public void ApplyProgress(TowerKind kind, ShopService shop)
@@ -59,7 +70,7 @@ public class TowerController : MonoBehaviour
 
         if (spriteRenderer == null)
         {
-            spriteRenderer = GetComponent<SpriteRenderer>();
+            spriteRenderer = VisualRenderer;
             if (spriteRenderer != null)
                 baseSprite = spriteRenderer.sprite;
         }
@@ -87,6 +98,16 @@ public class TowerController : MonoBehaviour
             if (upgraded != null)
                 spriteRenderer.sprite = upgraded;
         }
+        ConfigureMuzzle();
+    }
+
+    private void ConfigureMuzzle()
+    {
+        if (firePoint != null && muzzlePositions != null && Level <= muzzlePositions.Length)
+        {
+            Vector2 position = muzzlePositions[Level - 1];
+            firePoint.localPosition = new Vector3(position.x, position.y, firePoint.localPosition.z);
+        }
     }
 
     private void Start()
@@ -100,7 +121,7 @@ public class TowerController : MonoBehaviour
 
     private void Update()
     {
-        if (projectilePrefab == null)
+        if (projectilePrefab == null || Time.deltaTime <= 0f)
             return;
 
         CollectTargets();
@@ -128,12 +149,17 @@ public class TowerController : MonoBehaviour
         for (int i = 0; i < ProjectileCount; i++)
         {
             EnemyHealth target = targetCandidates[i % targetCandidates.Count];
-            float offset = (i - (ProjectileCount - 1) * 0.5f) * 0.18f;
+            float offset = (i - (ProjectileCount - 1) * 0.5f) * ProjectileSpacing;
+            Vector3 shotOrigin = origin + muzzle.right * offset;
             Projectile projectile = Instantiate(projectilePrefab,
-                origin + muzzle.right * offset, muzzle.rotation);
+                shotOrigin, muzzle.rotation);
             projectile.Initialize(target, EffectiveDamage, EffectiveBlastRadius, firingDirection);
+            if (muzzleFlash != null)
+                muzzleFlash.Emit(shotOrigin, spriteRenderer);
             ShotsFired++;
         }
+        if (recoil != null)
+            recoil.Kick();
         nextAttackTime = Time.time + EffectiveAttackInterval;
     }
 
@@ -169,6 +195,10 @@ public class TowerController : MonoBehaviour
     private void OnDisable()
     {
         CurrentTarget = null;
+        if (muzzleFlash != null)
+            muzzleFlash.Clear();
+        if (recoil != null)
+            recoil.ResetPose();
     }
 
     private void OnDrawGizmosSelected()

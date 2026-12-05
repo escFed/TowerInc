@@ -24,6 +24,7 @@ public sealed class ShopService
 
     public int Coins => progress.coins;
     public int HighestUnlockedLevel => progress.highestUnlockedLevel;
+    public NodoABB ProductTreeRoot => catalog.Raiz;
     public bool IsShopOpen { get; private set; }
     public Exception LastSaveError { get; private set; }
     public event Action Changed;

@@ -1,13 +1,14 @@
+using System;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.EventSystems;
-using UnityEngine.InputSystem;
 
-[DisallowMultipleComponent]
+[ExecuteAlways, DisallowMultipleComponent]
 public sealed class ShopPanelUI : MonoBehaviour
 {
-    [System.Serializable]
+    [Serializable]
     private sealed class Node
     {
         public int Id;
@@ -19,65 +20,46 @@ public sealed class ShopPanelUI : MonoBehaviour
         public GameObject Glow;
         public GameObject Connection;
         [TextArea(2, 5)] public string Description = string.Empty;
-        [System.NonSerialized] public UnityEngine.UI.Image Icon;
+        public UnityEngine.UI.Image Icon;
+        public UnityEngine.UI.Image Badge;
+        public UnityEngine.UI.Image Coin;
+        public TMP_Text Price;
+        public GameObject Separator;
+        public ShopNodeFeedback Feedback;
+        [NonSerialized] public UnityAction SelectAction;
     }
 
-    [System.Serializable]
-    private sealed class Style
-    {
-        public Color Cannon;
-        public Color MachineGun;
-        public Color Missile;
-        public Color Available;
-        public Color NormalText;
-        public Color Muted;
-        public Color Card;
-        public Color LockedCard;
-        [Range(0, 1)] public float SelectedCardTint;
-        [Range(0, 1)] public float SelectedBorderAlpha;
-        [Range(0, 1)] public float NormalBorderAlpha;
-        [Range(0, 1)] public float LockedBorderAlpha;
-        [Range(0, 1)] public float VisibleLineAlpha;
-        [Range(0, 1)] public float VisibleGlowAlpha;
-        [Range(0, 1)] public float LockedLineAlpha;
-        [Range(0, 1)] public float LockedGlowAlpha;
-    }
-
-    [System.Serializable]
+    [Serializable]
     private sealed class Copy
     {
-        public string ShopTitle = string.Empty;
-        public string Back = string.Empty;
-        public string Locked = string.Empty;
-        public string Max = string.Empty;
-        public string CoinPrice = string.Empty;
-        public string TowerLockedPrice = string.Empty;
-        public string NodeStatus = string.Empty;
-        public string SortedEntry = string.Empty;
-        public string NextCost = string.Empty;
-        public string UpgradeComplete = string.Empty;
-        public string LevelProgress = string.Empty;
-        public string SlotProgress = string.Empty;
-        public string AvailableStatus = string.Empty;
-        public string TowerLockedStatus = string.Empty;
-        public string PrerequisiteLockedStatus = string.Empty;
-        public string InsufficientCoinsStatus = string.Empty;
-        public string MaxStatus = string.Empty;
-        public string UnavailableStatus = string.Empty;
-        public string Buy = string.Empty;
-        public string BuyUnavailable = string.Empty;
-        public string EmptyDetail = string.Empty;
-        public string SelectFeedback = string.Empty;
-        public string PurchaseSuccess = string.Empty;
-        public string PurchaseSaveFailed = string.Empty;
-        public string PurchaseUnavailable = string.Empty;
+        public string ShopTitle = "TOWER UPGRADES";
+        public string Back = "CONTINUE  >";
+        public string Buy = "BUY UPGRADE";
+        public string BuyUnavailable = "UNAVAILABLE";
+        public string UpgradeComplete = "UPGRADE COMPLETE";
+        public string PurchaseSuccess = "UPGRADE APPLIED";
+        public string PurchaseSaveFailed = "Could not save your purchase. Please try again.";
+        public string InsufficientCoinsStatus = "Not enough credits.";
+        public string TowerLockedStatus = "Unlock this tower first.";
+        public string PrerequisiteLockedStatus = "Purchase the required upgrade first.";
+        public string UnknownTitle = "UNKNOWN UPGRADE";
+        public string UnknownDescription = "Purchase a neighbouring upgrade to reveal this option.";
+        public string UnknownRequirement = "This upgrade has not been discovered yet.";
+        public string NoRequirement = "No purchase requirement.";
+        public string Requires = "Requires: {name}";
+        public string UndiscoveredRequirement = "Requires an undiscovered upgrade.";
     }
 
-    [Header("Apariencia de la tienda")]
-    [SerializeField] private Style style;
-    [Header("Textos de la tienda")]
-    [SerializeField] private Copy copy;
-    [Header("Referencias del Canvas")]
+    [Header("Shared node layout")]
+    [SerializeField, Range(110, 280)] private float nodeSize = 174;
+    [SerializeField, Min(12)] private float horizontalGap = 28;
+    [SerializeField, Min(12)] private float verticalGap = 12;
+    [Header("Holographic appearance")]
+    [SerializeField] private Color accent = new Color(0, 0.92f, 0.96f, 1);
+    [SerializeField] private Color muted = new Color(0.46f, 0.51f, 0.55f, 1);
+    [SerializeField] private Sprite lockedIcon;
+    [SerializeField] private Copy copy = new Copy();
+    [Header("Editable Canvas elements")]
     [SerializeField] private List<Node> productNodes = new List<Node>();
     [SerializeField] private GameObject overlay;
     [SerializeField] private TMP_Text hudCoins;
@@ -86,447 +68,395 @@ public sealed class ShopPanelUI : MonoBehaviour
     [SerializeField] private TMP_Text detailTitle;
     [SerializeField] private TMP_Text continueLabel;
     [SerializeField] private UnityEngine.UI.Button continueButton;
+    [SerializeField] private TMP_Text treeLegend;
+    [SerializeField] private RectTransform tooltip;
+    [SerializeField] private TMP_Text tooltipTitle;
+    [SerializeField] private TMP_Text tooltipProgress;
+    [SerializeField] private TMP_Text tooltipDescription;
+    [SerializeField] private TMP_Text tooltipRequirement;
+    [SerializeField] private TMP_Text tooltipPrice;
+    [SerializeField] private TMP_Text tooltipStatus;
+    [SerializeField] private TMP_Text detailCategory;
+    [SerializeField] private TMP_Text detailStatLabel;
+    [SerializeField] private TMP_Text detailStatValue;
+    [SerializeField] private UnityEngine.UI.Image detailPreview;
+    [SerializeField] private UnityEngine.UI.Image detailCoin;
+    [SerializeField] private UnityEngine.UI.Button buyButton;
+    [SerializeField] private TMP_Text buyLabel;
+    [SerializeField] private RectTransform board;
+    [SerializeField] private RectTransform viewport;
 
     private readonly Dictionary<int, Node> nodes = new Dictionary<int, Node>();
-    private readonly Dictionary<ShopEffectType, Sprite> icons = new Dictionary<ShopEffectType, Sprite>();
-    private GameManager gameManager;
-    private RectTransform tooltip;
-    private TMP_Text tooltipTitle;
-    private TMP_Text tooltipProgress;
-    private TMP_Text tooltipDescription;
-    private TMP_Text tooltipPrice;
-    private TMP_Text tooltipStatus;
-    private int hoveredId = -1;
+    private readonly Dictionary<int, int> treeParents = new Dictionary<int, int>();
+    private readonly Dictionary<int, ShopItem> products = new Dictionary<int, ShopItem>();
+    private HashSet<int> revealed = new HashSet<int>();
+    private UpgradeShopController shopController;
+    private ShopCatalog previewCatalog;
+    private int selectedId = -1;
+    private bool geometryDirty = true;
+    private bool canvasRedrawPending = true;
+    private float messageUntil;
+    public float NodeSize => nodeSize;
+    public int SelectedProductId => selectedId;
+    public bool IsProductRevealed(int id) => revealed.Contains(id);
 
-    public void Initialize(GameManager manager)
+    public void ResetEnglishCopy() => copy = new Copy();
+    public Sprite GetHolographicTowerIcon(TowerKind tower)
     {
-        if (manager == null || style == null || copy == null || overlay == null ||
-            hudCoins == null || title == null || balance == null || detailTitle == null || continueLabel == null || continueButton == null)
+        foreach (Node node in productNodes)
+            if (products.TryGetValue(node.Id, out ShopItem item) && item.Torre == tower && node.Background.TryGetComponent(out ShopNodeArt art)) return art.TowerIcon;
+        return null;
+    }
+
+    public bool TryGetProductPresentation(int id, TowerKind tower, out RectTransform anchor, out Color color)
+    {
+        CacheNodes();
+        color = accent;
+        anchor = nodes.TryGetValue(id, out Node node) && node.Background != null ? node.Background.rectTransform : null;
+        return anchor != null && anchor.gameObject.activeInHierarchy;
+    }
+
+    public void CopyVisibleProductAnchors(List<RectTransform> anchors)
+    {
+        CacheNodes();
+        anchors.Clear();
+        foreach (Node node in nodes.Values)
+            if (node.Background != null && node.Background.gameObject.activeInHierarchy)
+                anchors.Add(node.Background.rectTransform);
+    }
+
+    public void Initialize(UpgradeShopController manager)
+    {
+        if (manager == null || overlay == null || board == null || buyButton == null || continueButton == null)
         {
-            Debug.LogError("ShopPanelUI necesita sus referencias del Canvas configuradas.", this);
+            Debug.LogError("ShopPanelUI requires its Canvas, graph and purchase controls.", this);
             return;
         }
-
-        gameManager = manager;
-        nodes.Clear();
-        foreach (Node node in productNodes)
+        if (shopController != null) shopController.Changed -= Refresh;
+        shopController = manager;
+        shopController.Changed += Refresh;
+        CacheNodes();
+        foreach (Node node in nodes.Values)
         {
-            if (node == null || node.Background == null || node.Border == null ||
-                node.Button == null || node.Name == null || node.Status == null ||
-                nodes.ContainsKey(node.Id))
-            {
-                Debug.LogError("ShopPanelUI tiene un nodo de producto incompleto o duplicado.", this);
-                return;
-            }
-
-            nodes.Add(node.Id, node);
-            ConfigureNode(node);
+            if (node.SelectAction != null) node.Button.onClick.RemoveListener(node.SelectAction);
+            int id = node.Id;
+            node.SelectAction = () => SelectProduct(id);
+            node.Button.onClick.AddListener(node.SelectAction);
+            if (node.Feedback != null) node.Feedback.Bind(() => SelectProduct(id));
         }
-
-        BuildTooltip();
-        continueButton.onClick.RemoveAllListeners();
-        continueButton.onClick.AddListener(gameManager.ContinueFromShop);
+        buyButton.onClick.RemoveListener(BuySelected);
+        buyButton.onClick.AddListener(BuySelected);
+        continueButton.onClick.RemoveListener(manager.ContinueFromShop);
+        continueButton.onClick.AddListener(manager.ContinueFromShop);
+        ApplyGlobalNodeSize();
+        RefreshTreeConnections();
+        canvasRedrawPending = true;
         Refresh();
     }
 
-    private void Update()
+    private void OnEnable() { geometryDirty = true; canvasRedrawPending = true; }
+    private void OnValidate() => geometryDirty = true;
+    private void OnRectTransformDimensionsChange() => geometryDirty = true;
+
+    private void LateUpdate()
     {
-        if (tooltip == null || !tooltip.gameObject.activeSelf || Mouse.current == null)
-            return;
-
-        RectTransform overlayRect = (RectTransform)overlay.transform;
-        Vector2 mouse = Mouse.current.position.ReadValue();
-        Canvas canvas = overlay.GetComponentInParent<Canvas>();
-        Camera camera = canvas != null && canvas.renderMode != RenderMode.ScreenSpaceOverlay
-            ? canvas.worldCamera : null;
-        if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(
-                overlayRect, mouse, camera, out Vector2 local))
-            return;
-
-        float x = Mathf.Clamp(local.x + 18, overlayRect.rect.xMin + 8,
-            overlayRect.rect.xMax - tooltip.rect.width - 8);
-        float y = Mathf.Clamp(local.y - 18, overlayRect.rect.yMin + tooltip.rect.height + 8,
-            overlayRect.rect.yMax - 8);
-        tooltip.anchoredPosition = new Vector2(x, y);
+        if (geometryDirty && gameObject.scene.IsValid())
+        {
+            ApplyGlobalNodeSize();
+            RefreshTreeConnections();
+            geometryDirty = false;
+        }
+        if (canvasRedrawPending && overlay != null && overlay.activeInHierarchy)
+        {
+            // Rebuild static batches once after initialization/reactivation, including editor reloads.
+            foreach (UnityEngine.UI.Graphic graphic in overlay.GetComponentsInChildren<UnityEngine.UI.Graphic>())
+                graphic.SetAllDirty();
+            Canvas.ForceUpdateCanvases();
+            canvasRedrawPending = false;
+        }
+        if (Application.isPlaying && messageUntil > 0 && Time.unscaledTime >= messageUntil)
+        {
+            messageUntil = 0;
+            if (tooltipStatus != null) tooltipStatus.text = string.Empty;
+        }
     }
 
     private void OnDestroy()
     {
-        foreach (Sprite icon in icons.Values)
-        {
-            if (icon == null) continue;
-            Destroy(icon.texture);
-            Destroy(icon);
-        }
+        if (shopController != null) shopController.Changed -= Refresh;
+    }
+
+    private void CacheNodes()
+    {
+
+        nodes.Clear();
+        foreach (Node node in productNodes)
+            if (node != null && node.Background != null) nodes[node.Id] = node;
+    }
+
+    private NodoABB Root => shopController != null && shopController.Shop != null
+        ? shopController.Shop.ProductTreeRoot : (previewCatalog ?? (previewCatalog = ShopCatalog.CrearEjemplo())).Raiz;
+
+    private void CacheProducts()
+    {
+        products.Clear();
+        ShopItem[] items = shopController != null && shopController.Shop != null
+            ? shopController.GetShopItems() : (previewCatalog ?? (previewCatalog = ShopCatalog.CrearEjemplo())).ObtenerPorId();
+        foreach (ShopItem item in items) products[item.Id] = item;
+        revealed = ShopDiscovery.GetRevealedIds(Root, items);
     }
 
     public void Refresh()
     {
-        if (gameManager == null || overlay == null)
-            return;
-
-        hudCoins.text = gameManager.Coins.ToString();
-        bool open = gameManager.State == GameFlowState.Shop;
+        CacheNodes();
+        CacheProducts();
+        if (overlay == null) return;
+        bool open = shopController == null || shopController.IsOpen;
+        bool wasActive = overlay.activeInHierarchy;
         overlay.SetActive(open);
-        if (!open || gameManager.Shop == null)
-        {
-            hoveredId = -1;
-            if (tooltip != null) tooltip.gameObject.SetActive(false);
-            return;
-        }
-
-        title.text = copy.ShopTitle;
-        balance.text = gameManager.Coins.ToString();
-        continueLabel.text = copy.Back;
-
-        // El ABB y Quicksort siguen determinando el catálogo; el árbol muestra sus requisitos.
-        foreach (ShopItem item in gameManager.GetShopItems())
-        {
-            if (!nodes.TryGetValue(item.Id, out Node node))
-                continue;
-
-            bool visible = gameManager.Shop.IsVisible(item.Id);
-            bool preview = !visible && item.PrerequisiteId >= 0 &&
-                gameManager.Shop.IsVisible(item.PrerequisiteId);
-            bool shown = visible || preview;
-            node.Background.gameObject.SetActive(shown);
-            if (node.Glow != null) node.Glow.SetActive(shown);
-            if (node.Connection != null) node.Connection.SetActive(shown);
-            if (shown) RefreshNode(node, item, preview);
-        }
-
-        if (hoveredId >= 0)
-            ShowTooltip(hoveredId);
+        if (open && !wasActive) canvasRedrawPending = true;
+        if (!open) return;
+        if (title != null) title.text = copy.ShopTitle;
+        if (continueLabel != null) continueLabel.text = copy.Back;
+        if (balance != null) balance.text = shopController == null ? "0" : shopController.Coins.ToString();
+        if (hudCoins != null && hudCoins != balance) hudCoins.text = balance.text;
+        if (selectedId < 0 || !products.ContainsKey(selectedId))
+            foreach (ShopItem item in products.Values)
+                if (revealed.Contains(item.Id)) { selectedId = item.Id; break; }
+        foreach (Node node in nodes.Values)
+            if (products.TryGetValue(node.Id, out ShopItem item)) RefreshNode(node, item);
+        RefreshDetails();
     }
 
-    private void ConfigureNode(Node node)
+    private void RefreshNode(Node node, ShopItem item)
     {
-        RectTransform rect = node.Background.rectTransform;
-        rect.sizeDelta = new Vector2(94, 94);
+        bool known = revealed.Contains(item.Id);
+        node.Background.gameObject.SetActive(true);
         node.Name.gameObject.SetActive(false);
-
-        RectTransform progress = node.Status.rectTransform;
-        progress.anchorMin = progress.anchorMax = new Vector2(0.5f, 0);
-        progress.pivot = new Vector2(0.5f, 0);
-        progress.anchoredPosition = new Vector2(0, 8);
-        progress.sizeDelta = new Vector2(84, 20);
-        node.Status.alignment = TextAlignmentOptions.Center;
-        node.Status.fontSize = 15;
-        node.Status.raycastTarget = false;
-
-        GameObject iconObject = new GameObject("Icon", typeof(RectTransform),
-            typeof(CanvasRenderer), typeof(UnityEngine.UI.Image));
-        iconObject.transform.SetParent(rect, false);
-        RectTransform iconRect = (RectTransform)iconObject.transform;
-        iconRect.anchorMin = iconRect.anchorMax = new Vector2(0.5f, 0.5f);
-        iconRect.sizeDelta = new Vector2(52, 52);
-        iconRect.anchoredPosition = new Vector2(0, 10);
-        node.Icon = iconObject.GetComponent<UnityEngine.UI.Image>();
-        node.Icon.raycastTarget = false;
-        node.Icon.preserveAspect = true;
-
-        int id = node.Id;
-        node.Button.onClick.RemoveAllListeners();
-        node.Button.onClick.AddListener(() => Buy(id));
-        EventTrigger trigger = node.Button.GetComponent<EventTrigger>();
-        if (trigger == null) trigger = node.Button.gameObject.AddComponent<EventTrigger>();
-        trigger.triggers.Clear();
-        AddPointerEvent(trigger, EventTriggerType.PointerEnter, () => ShowTooltip(id));
-        AddPointerEvent(trigger, EventTriggerType.PointerExit, () => HideTooltip(id));
+        node.Status.gameObject.SetActive(known);
+        node.Icon.sprite = known ? node.Icon.sprite : lockedIcon;
+        // The assigned product sprite is preserved separately from the temporary mystery presentation.
+        if (known && node.Background.TryGetComponent(out ShopNodeArt art)) node.Icon.sprite = art.TowerIcon;
+        node.Icon.color = known ? accent : muted;
+        node.Status.text = known ? item.NivelActual + " / " + item.NivelMaximo : string.Empty;
+        if (node.Badge != null) node.Badge.gameObject.SetActive(known);
+        if (node.Coin != null) node.Coin.gameObject.SetActive(known && item.PuedeMejorarse);
+        if (node.Price != null)
+        {
+            node.Price.gameObject.SetActive(known);
+            node.Price.text = known && item.PuedeMejorarse ? item.PrecioActual.ToString() : known ? "MAX" : string.Empty;
+        }
+        if (node.Separator != null) node.Separator.SetActive(known);
+        if (node.Feedback != null) node.Feedback.SetPresentation(known, node.Id == selectedId, accent);
+        bool bright = known && treeParents.TryGetValue(node.Id, out int parentId) && revealed.Contains(parentId);
+        SetLine(node.Connection, bright ? WithAlpha(accent, 0.75f) : WithAlpha(muted, 0.47f));
+        SetLine(node.Glow, bright ? WithAlpha(accent, 0.08f) : Color.clear);
     }
 
-    private static void AddPointerEvent(EventTrigger trigger, EventTriggerType type,
-        UnityEngine.Events.UnityAction callback)
+    public void SelectProduct(int id)
     {
-        EventTrigger.Entry entry = new EventTrigger.Entry { eventID = type };
-        entry.callback.AddListener(_ => callback());
-        trigger.triggers.Add(entry);
+        if (!nodes.ContainsKey(id) || !products.ContainsKey(id)) return;
+        selectedId = id;
+        messageUntil = 0;
+        if (tooltipStatus != null) tooltipStatus.text = string.Empty;
+        Refresh();
     }
 
-    private void RefreshNode(Node node, ShopItem item, bool preview)
+    public void BuySelected()
     {
-        PurchaseResult result = gameManager.CanBuyShopItem(item.Id);
-        Color accent = TowerColor(item.Torre);
-        node.Button.interactable = true;
-        node.Background.color = preview ? style.LockedCard : style.Card;
-        node.Border.effectColor = WithAlpha(preview ? style.Muted : accent,
-            item.Id == hoveredId ? style.SelectedBorderAlpha :
-            preview ? style.LockedBorderAlpha : style.NormalBorderAlpha);
-        node.Icon.sprite = GetIcon(item.Efecto);
-        node.Icon.color = preview ? style.Muted : accent;
-        node.Status.text = preview ? "BLOQ." :
-            item.NivelActual + "/" + item.NivelMaximo;
-        node.Status.color = result == PurchaseResult.Success ? style.NormalText : style.Muted;
-        SetLineOpacity(node, preview ? style.LockedLineAlpha : style.VisibleLineAlpha,
-            preview ? style.LockedGlowAlpha : style.VisibleGlowAlpha);
-        PositionConnection(node, item);
+        if (shopController == null || !revealed.Contains(selectedId)) return;
+        PurchaseResult result = shopController.BuyShopItem(selectedId);
+        Refresh();
+        if (result == PurchaseResult.Success && nodes.TryGetValue(selectedId, out Node node)) node.Feedback?.Pulse();
+        tooltipStatus.text = result == PurchaseResult.Success ? copy.PurchaseSuccess :
+            result == PurchaseResult.SaveFailed ? copy.PurchaseSaveFailed : StatusText(result);
+        tooltipStatus.color = result == PurchaseResult.Success ? accent : new Color(1, 0.72f, 0.3f);
+        messageUntil = Time.unscaledTime + 2.4f;
     }
 
-    private void PositionConnection(Node node, ShopItem item)
+    private void RefreshDetails()
     {
-        if (item.PrerequisiteId < 0 || !nodes.TryGetValue(item.PrerequisiteId, out Node parent))
-            return;
-
-        Vector2 from = parent.Background.rectTransform.anchoredPosition;
-        Vector2 to = node.Background.rectTransform.anchoredPosition;
-        Vector2 delta = to - from;
-        Vector2 midpoint = (from + to) * 0.5f;
-        float length = Mathf.Max(0, delta.magnitude - 94);
-        float angle = Mathf.Atan2(delta.y, delta.x) * Mathf.Rad2Deg;
-        PositionLine(node.Glow, node.Background.rectTransform.parent, midpoint, length, angle, 11);
-        PositionLine(node.Connection, node.Background.rectTransform.parent, midpoint, length, angle, 3);
+        if (tooltip == null || !products.TryGetValue(selectedId, out ShopItem item)) return;
+        tooltip.gameObject.SetActive(true);
+        bool known = revealed.Contains(selectedId);
+        bool hasShop = shopController != null && shopController.Shop != null;
+        PurchaseResult result = hasShop ? shopController.CanBuyShopItem(selectedId) : PurchaseResult.InsufficientCoins;
+        Node node = nodes[selectedId];
+        tooltipTitle.text = known ? node.Name.text.ToUpperInvariant() : copy.UnknownTitle;
+        tooltipDescription.text = known ? node.Description : copy.UnknownDescription;
+        detailCategory.text = known ? TowerName(item.Torre).ToUpperInvariant() + " SYSTEMS" : "CLASSIFIED";
+        detailPreview.sprite = known && node.Background.TryGetComponent(out ShopNodeArt art) ? art.TowerIcon : lockedIcon;
+        detailPreview.color = known ? accent : muted;
+        tooltipProgress.text = known ? item.NivelActual + " / " + item.NivelMaximo : "—";
+        tooltipPrice.text = known && item.PuedeMejorarse ? item.PrecioActual.ToString() : "—";
+        detailCoin.gameObject.SetActive(known && item.PuedeMejorarse);
+        tooltipRequirement.text = !known ? copy.UnknownRequirement : Requirement(item);
+        detailStatLabel.text = known ? StatLabel(item.Efecto) : "DISCOVERY";
+        detailStatValue.text = known ? StatValue(item) : "UNREVEALED";
+        buyButton.interactable = known && hasShop && result == PurchaseResult.Success;
+        buyLabel.text = !known ? copy.BuyUnavailable : !item.PuedeMejorarse ? copy.UpgradeComplete : copy.Buy;
+        if (messageUntil <= 0)
+        {
+            tooltipStatus.text = known && result != PurchaseResult.Success && result != PurchaseResult.MaxLevel ? StatusText(result) : string.Empty;
+            tooltipStatus.color = muted;
+        }
     }
 
-    private static void PositionLine(GameObject line, Transform board, Vector2 midpoint,
-        float length, float angle, float thickness)
+    private string Requirement(ShopItem item)
+    {
+        if (item.PrerequisiteId < 0) return copy.NoRequirement;
+        if (!revealed.Contains(item.PrerequisiteId)) return copy.UndiscoveredRequirement;
+        return products.TryGetValue(item.PrerequisiteId, out ShopItem prerequisite)
+            ? copy.Requires.Replace("{name}", nodes.TryGetValue(prerequisite.Id, out Node node) ? node.Name.text : prerequisite.Nombre)
+            : copy.UndiscoveredRequirement;
+    }
+
+    private string StatValue(ShopItem item)
+    {
+        int current = item.NivelActual;
+        int next = item.PuedeMejorarse ? current + 1 : current;
+        if (item.Efecto == ShopEffectType.TowerSlot)
+        {
+            int slots = shopController == null ? 1 + current : shopController.GetTowerSlots(item.Torre);
+            return slots + (item.PuedeMejorarse ? " → " + (slots + 1) : string.Empty);
+        }
+        if (item.Efecto == ShopEffectType.TowerLevel)
+        {
+            int level = shopController == null ? 1 + current : shopController.GetTowerLevel(item.Torre);
+            return level + (item.PuedeMejorarse ? " → " + (level + 1) : string.Empty);
+        }
+        if (item.Efecto == ShopEffectType.UnlockTower) return current > 0 ? "UNLOCKED" : "LOCKED → UNLOCKED";
+        int percent = item.Efecto == ShopEffectType.Range ? 8 : item.Efecto == ShopEffectType.BlastRadius ? 15 : 10;
+        return "+" + (current * percent) + "%" + (item.PuedeMejorarse ? " → +" + (next * percent) + "%" : string.Empty);
+    }
+
+    private static string StatLabel(ShopEffectType effect) => effect == ShopEffectType.TowerSlot ? "CAPACITY" :
+        effect == ShopEffectType.TowerLevel ? "TOWER LEVEL" : effect == ShopEffectType.UnlockTower ? "ACCESS" :
+        effect == ShopEffectType.Range ? "RANGE BONUS" : effect == ShopEffectType.AttackSpeed ? "FIRE RATE BONUS" :
+        effect == ShopEffectType.BlastRadius ? "BLAST RADIUS BONUS" : "DAMAGE BONUS";
+
+    private string StatusText(PurchaseResult result) => result == PurchaseResult.InsufficientCoins ? copy.InsufficientCoinsStatus :
+        result == PurchaseResult.TowerLocked ? copy.TowerLockedStatus : result == PurchaseResult.PrerequisiteLocked ? copy.PrerequisiteLockedStatus :
+        result == PurchaseResult.SaveFailed ? copy.PurchaseSaveFailed : result == PurchaseResult.MaxLevel ? copy.UpgradeComplete : copy.BuyUnavailable;
+
+    public static string TowerName(TowerKind tower) => tower == TowerKind.MG ? "Machine Gun" : tower == TowerKind.Missile ? "Missile" : "Cannon";
+
+    public void SetNodeSize(float value)
+    {
+        nodeSize = Mathf.Clamp(value, 110, 280);
+        ArrangeTree();
+    }
+
+    public void ApplyGlobalNodeSize()
+    {
+        CacheNodes();
+        float size = Mathf.Clamp(nodeSize, 110, 280);
+        foreach (Node node in nodes.Values)
+        {
+            RectTransform rect = node.Background.rectTransform;
+            rect.sizeDelta = Vector2.one * size;
+            rect.localScale = Vector3.one;
+            // Relative anchors keep internal icon and price positions editable and proportional.
+        }
+    }
+
+    public void PrepareCanvasForEditing()
+    {
+        if (Application.isPlaying) return;
+        ArrangeTree();
+        Refresh();
+    }
+
+    public void ArrangeTree()
+    {
+        CacheNodes();
+        if (board == null) return;
+        ApplyGlobalNodeSize();
+        var ordered = new List<NodoABB>();
+        CollectInOrder(Root, ordered);
+        float step = (nodeSize + horizontalGap) * 0.5f;
+        float width = Mathf.Max(viewport == null ? 1300 : viewport.rect.width, nodeSize + 32 + Mathf.Max(0, ordered.Count - 1) * step);
+        float height = Mathf.Max(viewport == null ? 780 : viewport.rect.height, nodeSize + 32 + Mathf.Max(0, Height(Root) - 1) * (nodeSize + verticalGap));
+        board.sizeDelta = new Vector2(width, height);
+        float left = (width - Mathf.Max(0, ordered.Count - 1) * step) * 0.5f;
+        for (int index = 0; index < ordered.Count; index++)
+            if (nodes.TryGetValue(ordered[index].info, out Node node))
+            {
+                RectTransform rect = node.Background.rectTransform;
+                rect.anchorMin = rect.anchorMax = new Vector2(0, 1);
+                rect.pivot = Vector2.one * 0.5f;
+                rect.anchoredPosition = new Vector2(left + index * step, -16 - nodeSize * 0.5f - Depth(Root, node.Id, 0) * (nodeSize + verticalGap));
+            }
+        RefreshTreeConnections();
+    }
+
+    public void RefreshTreeConnections()
+    {
+        CacheNodes();
+        if (board == null) return;
+        treeParents.Clear();
+        CollectParents(Root, -1);
+        foreach (Node node in nodes.Values)
+        {
+            bool edge = treeParents.TryGetValue(node.Id, out int parentId) && nodes.TryGetValue(parentId, out _);
+            if (node.Connection != null) node.Connection.SetActive(edge);
+            if (node.Glow != null) node.Glow.SetActive(edge);
+            if (!edge) continue;
+            Node parent = nodes[parentId];
+            Vector2 from = board.InverseTransformPoint(parent.Background.rectTransform.position);
+            Vector2 to = board.InverseTransformPoint(node.Background.rectTransform.position);
+            Vector2 direction = (to - from).normalized;
+            if (direction.sqrMagnitude < 0.01f) continue;
+            float inset = OctagonInset(direction, nodeSize * 0.5f);
+            Vector2 start = from + direction * inset;
+            Vector2 end = to - direction * inset;
+            Vector2 point = (start + end) * 0.5f - new Vector2(board.rect.xMin, board.rect.yMax);
+            float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+            PositionLine(node.Connection, point, Vector2.Distance(start, end), angle, 2);
+            PositionLine(node.Glow, point, Vector2.Distance(start, end), angle, 7);
+        }
+        geometryDirty = false;
+    }
+
+    public static float OctagonInset(Vector2 direction, float halfSize)
+    {
+        float x = Mathf.Abs(direction.x);
+        float y = Mathf.Abs(direction.y);
+        return Mathf.Min(halfSize / Mathf.Max(x, 0.0001f), halfSize / Mathf.Max(y, 0.0001f),
+            Mathf.Sqrt(2) * halfSize / Mathf.Max(x + y, 0.0001f));
+    }
+
+    private static void PositionLine(GameObject line, Vector2 point, float length, float angle, float thickness)
     {
         if (line == null) return;
-        RectTransform rect = line.GetComponent<RectTransform>();
-        rect.SetParent(board, false);
-        rect.SetAsFirstSibling();
+        RectTransform rect = (RectTransform)line.transform;
         rect.anchorMin = rect.anchorMax = new Vector2(0, 1);
-        rect.pivot = new Vector2(0.5f, 0.5f);
-        rect.anchoredPosition = midpoint;
+        rect.pivot = Vector2.one * 0.5f;
+        rect.anchoredPosition = point;
         rect.sizeDelta = new Vector2(length, thickness);
         rect.localRotation = Quaternion.Euler(0, 0, angle);
     }
 
-    private static void SetLineOpacity(Node node, float lineAlpha, float glowAlpha)
+    private static void SetLine(GameObject line, Color color)
     {
-        if (node.Connection != null &&
-            node.Connection.TryGetComponent(out UnityEngine.UI.Image line))
-            line.color = WithAlpha(line.color, lineAlpha);
-        if (node.Glow != null &&
-            node.Glow.TryGetComponent(out UnityEngine.UI.Image glow))
-            glow.color = WithAlpha(glow.color, glowAlpha);
+        if (line != null && line.TryGetComponent(out UnityEngine.UI.Image image)) image.color = color;
     }
-
-    private void BuildTooltip()
+    private void CollectParents(NodoABB node, int parent)
     {
-        GameObject panel = new GameObject("UpgradeTooltip", typeof(RectTransform),
-            typeof(CanvasRenderer), typeof(UnityEngine.UI.Image));
-        panel.transform.SetParent(overlay.transform, false);
-        tooltip = (RectTransform)panel.transform;
-        tooltip.anchorMin = tooltip.anchorMax = new Vector2(0.5f, 0.5f);
-        tooltip.pivot = new Vector2(0, 1);
-        tooltip.sizeDelta = new Vector2(390, 214);
-        UnityEngine.UI.Image background = panel.GetComponent<UnityEngine.UI.Image>();
-        background.color = new Color(0.035f, 0.055f, 0.085f, 0.97f);
-        background.raycastTarget = false;
-        UnityEngine.UI.Outline outline = panel.AddComponent<UnityEngine.UI.Outline>();
-        outline.effectColor = style.Cannon;
-        outline.effectDistance = new Vector2(2, -2);
-        tooltipTitle = MakeTooltipText("Name", 22, 12, 30);
-        tooltipProgress = MakeTooltipText("Progress", 15, 44, 25);
-        tooltipDescription = MakeTooltipText("Description", 16, 74, 74);
-        tooltipPrice = MakeTooltipText("Price", 16, 153, 25);
-        tooltipStatus = MakeTooltipText("Availability", 15, 183, 25);
-        tooltip.gameObject.SetActive(false);
+        if (node == null) return;
+        if (parent >= 0) treeParents[node.info] = parent;
+        CollectParents(node.hijoIzq, node.info);
+        CollectParents(node.hijoDer, node.info);
     }
-
-    private TMP_Text MakeTooltipText(string name, float size, float top, float height)
+    private static void CollectInOrder(NodoABB node, List<NodoABB> ordered)
     {
-        GameObject textObject = new GameObject(name, typeof(RectTransform));
-        textObject.transform.SetParent(tooltip, false);
-        TextMeshProUGUI label = textObject.AddComponent<TextMeshProUGUI>();
-        label.font = detailTitle.font;
-        label.fontSize = size;
-        label.color = style.NormalText;
-        label.alignment = TextAlignmentOptions.TopLeft;
-        label.raycastTarget = false;
-        RectTransform rect = label.rectTransform;
-        rect.anchorMin = new Vector2(0, 1);
-        rect.anchorMax = new Vector2(1, 1);
-        rect.pivot = new Vector2(0.5f, 1);
-        rect.anchoredPosition = new Vector2(0, -top);
-        rect.sizeDelta = new Vector2(-28, height);
-        return label;
+        if (node == null) return;
+        CollectInOrder(node.hijoIzq, ordered); ordered.Add(node); CollectInOrder(node.hijoDer, ordered);
     }
-
-    private void ShowTooltip(int id)
-    {
-        if (gameManager == null || gameManager.State != GameFlowState.Shop ||
-            tooltip == null || !nodes.TryGetValue(id, out Node node) ||
-            !node.Background.gameObject.activeInHierarchy)
-            return;
-
-        ShopItem item = null;
-        foreach (ShopItem candidate in gameManager.GetShopItems())
-            if (candidate.Id == id) { item = candidate; break; }
-        if (item == null) return;
-
-        hoveredId = id;
-        PurchaseResult result = gameManager.CanBuyShopItem(id);
-        Color accent = TowerColor(item.Torre);
-        tooltipTitle.text = item.Nombre;
-        tooltipTitle.color = accent;
-        tooltipProgress.text = item.Efecto == ShopEffectType.TowerLevel
-            ? copy.LevelProgress.Replace("{level}", gameManager.GetTowerLevel(item.Torre).ToString())
-            : item.Efecto == ShopEffectType.TowerSlot
-                ? copy.SlotProgress.Replace("{slots}", gameManager.GetTowerSlots(item.Torre).ToString())
-                : item.NivelActual + "/" + item.NivelMaximo;
-        tooltipDescription.text = node.Description;
-        tooltipPrice.text = item.PuedeMejorarse
-            ? FormatPrice(copy.NextCost, item.PrecioActual) : copy.UpgradeComplete;
-        tooltipPrice.color = accent;
-        tooltipStatus.text = StatusText(result);
-        tooltipStatus.color = result == PurchaseResult.Success ? style.Available : style.Muted;
-        tooltip.gameObject.SetActive(true);
-        tooltip.SetAsLastSibling();
-        foreach (Node candidate in productNodes)
-            if (candidate.Border != null && candidate.Background.gameObject.activeSelf)
-                candidate.Border.effectColor = WithAlpha(
-                    gameManager.Shop.IsVisible(candidate.Id) ?
-                        TowerColor(GetTower(candidate.Id)) : style.Muted,
-                    candidate.Id == hoveredId ? style.SelectedBorderAlpha :
-                    gameManager.Shop.IsVisible(candidate.Id) ?
-                        style.NormalBorderAlpha : style.LockedBorderAlpha);
-    }
-
-    private TowerKind GetTower(int id)
-    {
-        foreach (ShopItem item in gameManager.GetShopItems())
-            if (item.Id == id) return item.Torre;
-        return TowerKind.Cannon;
-    }
-
-    private void HideTooltip(int id)
-    {
-        if (hoveredId != id) return;
-        hoveredId = -1;
-        if (tooltip != null) tooltip.gameObject.SetActive(false);
-        Refresh();
-    }
-
-    private void Buy(int id)
-    {
-        gameManager.BuyShopItem(id);
-        Refresh();
-    }
-
-    private string StatusText(PurchaseResult result)
-    {
-        return result == PurchaseResult.Success ? copy.AvailableStatus :
-            result == PurchaseResult.TowerLocked ? copy.TowerLockedStatus :
-            result == PurchaseResult.PrerequisiteLocked ? copy.PrerequisiteLockedStatus :
-            result == PurchaseResult.InsufficientCoins ? copy.InsufficientCoinsStatus :
-            result == PurchaseResult.MaxLevel ? copy.MaxStatus : copy.UnavailableStatus;
-    }
-
-    private Sprite GetIcon(ShopEffectType effect)
-    {
-        if (icons.TryGetValue(effect, out Sprite sprite)) return sprite;
-        const int size = 64;
-        Color32[] pixels = new Color32[size * size];
-        DrawIcon(pixels, effect);
-        Texture2D texture = new Texture2D(size, size, TextureFormat.RGBA32, false);
-        texture.filterMode = FilterMode.Bilinear;
-        texture.SetPixels32(pixels);
-        texture.Apply();
-        sprite = Sprite.Create(texture, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f));
-        icons.Add(effect, sprite);
-        return sprite;
-    }
-
-    private static void DrawIcon(Color32[] pixels, ShopEffectType effect)
-    {
-        switch (effect)
-        {
-            case ShopEffectType.TowerSlot:
-                Line(pixels, 14, 14, 50, 14, 5);
-                Line(pixels, 20, 14, 20, 39, 5);
-                Line(pixels, 44, 14, 44, 39, 5);
-                Line(pixels, 32, 29, 32, 58, 6);
-                Line(pixels, 19, 44, 45, 44, 6);
-                break;
-            case ShopEffectType.UnlockTower:
-                Line(pixels, 16, 10, 48, 10, 5);
-                Line(pixels, 16, 10, 16, 34, 5);
-                Line(pixels, 48, 10, 48, 34, 5);
-                Line(pixels, 16, 34, 48, 34, 5);
-                Ring(pixels, 32, 39, 13, 4, true);
-                Line(pixels, 20, 38, 20, 46, 5);
-                break;
-            case ShopEffectType.TowerLevel:
-                Line(pixels, 32, 10, 32, 48, 7);
-                Line(pixels, 32, 49, 14, 32, 7);
-                Line(pixels, 32, 49, 50, 32, 7);
-                Line(pixels, 15, 13, 49, 13, 5);
-                break;
-            case ShopEffectType.Damage:
-                Line(pixels, 37, 57, 20, 31, 8);
-                Line(pixels, 20, 31, 34, 31, 8);
-                Line(pixels, 34, 31, 25, 8, 8);
-                Line(pixels, 25, 8, 47, 39, 8);
-                break;
-            case ShopEffectType.Range:
-                Ring(pixels, 32, 32, 20, 4, false);
-                Ring(pixels, 32, 32, 9, 4, false);
-                Line(pixels, 32, 4, 32, 17, 4);
-                Line(pixels, 32, 47, 32, 60, 4);
-                Line(pixels, 4, 32, 17, 32, 4);
-                Line(pixels, 47, 32, 60, 32, 4);
-                break;
-            case ShopEffectType.AttackSpeed:
-                for (int y = 17; y <= 47; y += 15)
-                {
-                    Line(pixels, 9, y, 48, y, 5);
-                    Line(pixels, 48, y, 38, y + 8, 5);
-                    Line(pixels, 48, y, 38, y - 8, 5);
-                }
-                break;
-            case ShopEffectType.BlastRadius:
-                Ring(pixels, 32, 32, 9, 6, false);
-                for (int i = 0; i < 8; i++)
-                {
-                    float a = i * Mathf.PI / 4;
-                    Line(pixels, Mathf.RoundToInt(32 + Mathf.Cos(a) * 17),
-                        Mathf.RoundToInt(32 + Mathf.Sin(a) * 17),
-                        Mathf.RoundToInt(32 + Mathf.Cos(a) * 28),
-                        Mathf.RoundToInt(32 + Mathf.Sin(a) * 28), 5);
-                }
-                break;
-        }
-    }
-
-    private static void Ring(Color32[] pixels, int cx, int cy, int radius,
-        int thickness, bool topOnly)
-    {
-        for (int y = 0; y < 64; y++)
-            for (int x = 0; x < 64; x++)
-            {
-                float d = Vector2.Distance(new Vector2(x, y), new Vector2(cx, cy));
-                if (Mathf.Abs(d - radius) <= thickness * 0.5f && (!topOnly || y >= cy))
-                    pixels[y * 64 + x] = Color.white;
-            }
-    }
-
-    private static void Line(Color32[] pixels, int x0, int y0, int x1, int y1, int width)
-    {
-        Vector2 start = new Vector2(x0, y0);
-        Vector2 delta = new Vector2(x1 - x0, y1 - y0);
-        float lengthSquared = delta.sqrMagnitude;
-        for (int y = 0; y < 64; y++)
-            for (int x = 0; x < 64; x++)
-            {
-                Vector2 point = new Vector2(x, y);
-                float t = lengthSquared > 0 ?
-                    Mathf.Clamp01(Vector2.Dot(point - start, delta) / lengthSquared) : 0;
-                if (Vector2.Distance(point, start + delta * t) <= width * 0.5f)
-                    pixels[y * 64 + x] = Color.white;
-            }
-    }
-
-    private static string FormatPrice(string template, int price) =>
-        template.Replace("{price}", price.ToString());
-
-    private static Color WithAlpha(Color color, float alpha)
-    {
-        color.a = alpha;
-        return color;
-    }
-
-    private Color TowerColor(TowerKind tower) =>
-        tower == TowerKind.Cannon ? style.Cannon :
-        tower == TowerKind.MG ? style.MachineGun : style.Missile;
+    private static int Height(NodoABB node) => node == null ? 0 : 1 + Mathf.Max(Height(node.hijoIzq), Height(node.hijoDer));
+    private static int Depth(NodoABB node, int id, int depth) => node == null ? 0 : node.info == id ? depth :
+        Depth(id < node.info ? node.hijoIzq : node.hijoDer, id, depth + 1);
+    private static Color WithAlpha(Color color, float alpha) { color.a = alpha; return color; }
 }
+
+

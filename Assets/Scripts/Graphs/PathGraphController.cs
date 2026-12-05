@@ -53,7 +53,6 @@ public sealed class PathGraphController : MonoBehaviour
 
     private readonly Dictionary<int, Vector3> nodePositions = new Dictionary<int, Vector3>();
     private List<int> latestPath = new List<int>();
-    private readonly HashSet<long> blockedEdges = new HashSet<long>();
     private GrafoMA graph;
     private Transform spawn;
     private Transform goal;
@@ -92,89 +91,6 @@ public sealed class PathGraphController : MonoBehaviour
         return true;
     }
 
-    public bool TryFindNearestEdge(Vector3 position, float maxDistance, out int first, out int second)
-    {
-        first = second = -1;
-        float bestDistance = maxDistance * maxDistance;
-        foreach (GraphEdge edge in edges)
-        {
-            if (!nodePositions.ContainsKey(edge.from) || !nodePositions.ContainsKey(edge.to) || IsEdgeBlocked(edge.from, edge.to))
-                continue;
-            float distance = DistanceToSegment(position, nodePositions[edge.from], nodePositions[edge.to]);
-            if (distance < bestDistance)
-            {
-                bestDistance = distance;
-                first = edge.from;
-                second = edge.to;
-            }
-        }
-        return first >= 0;
-    }
-
-    public bool TryBlockEdge(int first, int second)
-    {
-        long key = EdgeKey(first, second);
-        if (!nodePositions.ContainsKey(first) || !nodePositions.ContainsKey(second) || !blockedEdges.Add(key))
-            return false;
-
-        BuildGraph();
-        // No se permite cerrar un tramo si deja sin salida a alguno de los origenes.
-        for (int id = 1; id <= 16; id++)
-        {
-            if (nodePositions.ContainsKey(id) && !AlgDijkstra.TryGetShortestPath(graph, id, BaseNode, out _, out _))
-            {
-                blockedEdges.Remove(key);
-                BuildGraph();
-                return false;
-            }
-        }
-        latestPath.Clear();
-        return true;
-    }
-
-    public void UnblockAllEdges()
-    {
-        blockedEdges.Clear();
-        latestPath.Clear();
-        BuildGraph();
-    }
-
-    public bool TryGetRouteFromPosition(Vector3 position, out List<Vector3> route)
-    {
-        int nearestNode = -1;
-        float nearestDistance = float.MaxValue;
-        foreach (KeyValuePair<int, Vector3> node in nodePositions)
-        {
-            float distance = (position - node.Value).sqrMagnitude;
-            if (distance < nearestDistance)
-            {
-                nearestDistance = distance;
-                nearestNode = node.Key;
-            }
-        }
-        return TryGetShortestRoute(nearestNode, out route);
-    }
-
-    public Vector3 GetNodePosition(int nodeId) =>
-        nodePositions.TryGetValue(nodeId, out Vector3 position) ? position : Vector3.zero;
-
-    private static long EdgeKey(int first, int second)
-    {
-        int low = Mathf.Min(first, second);
-        int high = Mathf.Max(first, second);
-        return ((long)low << 32) | (uint)high;
-    }
-
-    private bool IsEdgeBlocked(int first, int second) => blockedEdges.Contains(EdgeKey(first, second));
-
-    private static float DistanceToSegment(Vector3 point, Vector3 start, Vector3 end)
-    {
-        Vector2 segment = end - start;
-        float lengthSquared = segment.sqrMagnitude;
-        float t = lengthSquared <= Mathf.Epsilon ? 0f : Mathf.Clamp01(Vector2.Dot(point - start, segment) / lengthSquared);
-        return ((Vector2)point - ((Vector2)start + t * segment)).magnitude;
-    }
-
     private void Awake() => BuildGraph();
 
     private void Reset() => CreateDefaultLayout();
@@ -194,7 +110,7 @@ public sealed class PathGraphController : MonoBehaviour
 
     private void CreateDefaultLayout()
     {
-        // Estas posiciones coinciden con los waypoints Nodo1..Nodo16 de Level1.
+        // Estas posiciones coinciden con los waypoints Nodo1..Nodo16 del stage inicial.
         nodes = new[]
         {
             new GraphNode(1, -8f,  0f), new GraphNode(2, -5f,  2f), new GraphNode(3, -1f,  3f), new GraphNode(4, -1f,  0f),
@@ -242,8 +158,6 @@ public sealed class PathGraphController : MonoBehaviour
         {
             // Una conexion incompleta se omite; ambos nodos deben haberse registrado primero.
             if (!nodePositions.ContainsKey(edge.from) || !nodePositions.ContainsKey(edge.to) || edge.from == edge.to)
-                continue;
-            if (IsEdgeBlocked(edge.from, edge.to))
                 continue;
             AddBidirectionalEdge(edge.from, edge.to);
         }
@@ -314,7 +228,7 @@ public sealed class PathGraphController : MonoBehaviour
 
     private void DrawEdge(int from, int to)
     {
-        Gizmos.color = IsEdgeBlocked(from, to) ? Color.red : IsSelectedEdge(from, to) ? Color.yellow : new Color(0.65f, 0.75f, 0.85f, 0.85f);
+        Gizmos.color = IsSelectedEdge(from, to) ? Color.yellow : new Color(0.65f, 0.75f, 0.85f, 0.85f);
         Gizmos.DrawLine(nodePositions[from], nodePositions[to]);
     }
 }

@@ -1,0 +1,2522 @@
+fileFormatVersion: 2
+guid: c673f521a53de424cb3188b608c0c6f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6516001075155178379
+    second: ExplorerFlight_3x2_0
+  - first:
+      213: 8643005992024607524
+    second: ExplorerFlight_3x2_1
+  - first:
+      213: -6813965604946691602
+    second: ExplorerFlight_3x2_2
+  - first:
+      213: -7829840471352760128
+    second: ExplorerFlight_3x2_3
+  - first:
+      213: -7210033017251591142
+    second: ExplorerFlight_3x2_4
+  - first:
+      213: -7577908203307326250
+    second: ExplorerFlight_3x2_5
+  - first:
+      213: -8116871341877102996
+    second: ExplorerFlight_3x2_6
+  - first:
+      213: 122816033190175114
+    second: ExplorerFlight_3x2_7
+  - first:
+      213: 2003316682625652782
+    second: ExplorerFlight_3x2_8
+  - first:
+      213: -7907718572782647635
+    second: ExplorerFlight_3x2_9
+  - first:
+      213: -4315027298611979794
+    second: ExplorerFlight_3x2_10
+  - first:
+      213: 4101690223073934987
+    second: ExplorerFlight_3x2_11
+  - first:
+      213: -835645361356678680
+    second: ExplorerFlight_3x2_12
+  - first:
+      213: 8783069340027865100
+    second: ExplorerFlight_3x2_13
+  - first:
+      213: -268775223729439310
+    second: ExplorerFlight_3x2_14
+  - first:
+      213: -1652123324914400628
+    second: ExplorerFlight_3x2_15
+  - first:
+      213: 8540394385731980345
+    second: ExplorerFlight_3x2_16
+  - first:
+      213: 791043707360701971
+    second: ExplorerFlight_3x2_17
+  - first:
+      213: -8511226403593737736
+    second: ExplorerFlight_3x2_18
+  - first:
+      213: -2716227283870377357
+    second: ExplorerFlight_3x2_19
+  - first:
+      213: 7638659678002775229
+    second: ExplorerFlight_3x2_20
+  - first:
+      213: -5906014605978236855
+    second: ExplorerFlight_3x2_21
+  - first:
+      213: 4179745474148358779
+    second: ExplorerFlight_3x2_22
+  - first:
+      213: 4133758399474414761
+    second: ExplorerFlight_3x2_23
+  - first:
+      213: 3987329781875586956
+    second: ExplorerFlight_3x2_24
+  - first:
+      213: -6069993364945752605
+    second: ExplorerFlight_3x2_25
+  - first:
+      213: -8382602037908014237
+    second: ExplorerFlight_3x2_26
+  - first:
+      213: -3584999095696316900
+    second: ExplorerFlight_3x2_27
+  - first:
+      213: -6150522065980178303
+    second: ExplorerFlight_3x2_28
+  - first:
+      213: 7615640569645873329
+    second: ExplorerFlight_3x2_29
+  - first:
+      213: 5412488962390223361
+    second: ExplorerFlight_3x2_30
+  - first:
+      213: -7571662478432763229
+    second: ExplorerFlight_3x2_31
+  - first:
+      213: -1148350571617961743
+    second: ExplorerFlight_3x2_32
+  - first:
+      213: 8336272066146928250
+    second: ExplorerFlight_3x2_33
+  - first:
+      213: 8093572301944977163
+    second: ExplorerFlight_3x2_34
+  - first:
+      213: 8573695034607329000
+    second: ExplorerFlight_3x2_35
+  - first:
+      213: 505867262008319060
+    second: ExplorerFlight_3x2_36
+  - first:
+      213: -5274995783028547881
+    second: ExplorerFlight_3x2_37
+  - first:
+      213: -2843449811794801298
+    second: ExplorerFlight_3x2_38
+  - first:
+      213: 6432488642654418299
+    second: ExplorerFlight_3x2_39
+  - first:
+      213: 8798107530325795064
+    second: ExplorerFlight_3x2_40
+  - first:
+      213: 1184957125954919857
+    second: ExplorerFlight_3x2_41
+  - first:
+      213: 6025292305848680258
+    second: ExplorerFlight_3x2_42
+  - first:
+      213: 753513609718771883
+    second: ExplorerFlight_3x2_43
+  - first:
+      213: 5347646117899878117
+    second: ExplorerFlight_3x2_44
+  - first:
+      213: -8788274955216283385
+    second: ExplorerFlight_3x2_45
+  - first:
+      213: -7798495485953362000
+    second: ExplorerFlight_3x2_46
+  - first:
+      213: 746275158020847922
+    second: ExplorerFlight_3x2_47
+  - first:
+      213: -2840803313769197442
+    second: ExplorerFlight_3x2_48
+  - first:
+      213: 6350462034671303157
+    second: ExplorerFlight_3x2_49
+  - first:
+      213: 1740418087946573739
+    second: ExplorerFlight_3x2_50
+  - first:
+      213: -1562851128249641357
+    second: ExplorerFlight_3x2_51
+  - first:
+      213: -7674188004715980504
+    second: ExplorerFlight_3x2_52
+  - first:
+      213: 7524291069220557470
+    second: ExplorerFlight_3x2_53
+  - first:
+      213: -2468925886927201911
+    second: ExplorerFlight_3x2_54
+  - first:
+      213: -8303380960251340618
+    second: ExplorerFlight_3x2_55
+  - first:
+      213: -2325475936028706505
+    second: ExplorerFlight_3x2_56
+  - first:
+      213: -4227731313028102792
+    second: ExplorerFlight_3x2_57
+  - first:
+      213: -1793253333160052071
+    second: ExplorerFlight_3x2_58
+  - first:
+      213: 4794773545649100250
+    second: ExplorerFlight_3x2_59
+  - first:
+      213: -2506332947055599926
+    second: ExplorerFlight_3x2_60
+  - first:
+      213: 2227319697761955414
+    second: ExplorerFlight_3x2_61
+  - first:
+      213: -5729955747087224481
+    second: ExplorerFlight_3x2_62
+  - first:
+      213: -218190706905789633
+    second: ExplorerFlight_3x2_63
+  - first:
+      213: 7316669840964107663
+    second: ExplorerFlight_3x2_64
+  - first:
+      213: -8729355211485250888
+    second: ExplorerFlight_3x2_65
+  - first:
+      213: -1652449520471671730
+    second: ExplorerFlight_3x2_66
+  - first:
+      213: -7580248659377866076
+    second: ExplorerFlight_3x2_67
+  - first:
+      213: -5009695459363230228
+    second: ExplorerFlight_3x2_68
+  - first:
+      213: 6018118072524759769
+    second: ExplorerFlight_3x2_69
+  - first:
+      213: 5300678961516719552
+    second: ExplorerFlight_3x2_70
+  - first:
+      213: 1279210358057989670
+    second: ExplorerFlight_3x2_71
+  - first:
+      213: -3368170335693099902
+    second: ExplorerFlight_3x2_72
+  - first:
+      213: -7707974169453956172
+    second: ExplorerFlight_3x2_73
+  - first:
+      213: -7936843560762369358
+    second: ExplorerFlight_3x2_74
+  - first:
+      213: -5295840533482131933
+    second: ExplorerFlight_3x2_75
+  - first:
+      213: 155634846392662657
+    second: ExplorerFlight_3x2_76
+  - first:
+      213: 6099280367324461827
+    second: ExplorerFlight_3x2_77
+  - first:
+      213: -4688472992369221471
+    second: ExplorerFlight_3x2_78
+  - first:
+      213: -4030903887643945356
+    second: ExplorerFlight_3x2_79
+  - first:
+      213: -367944165736020874
+    second: ExplorerFlight_3x2_80
+  - first:
+      213: 4471777846188915094
+    second: ExplorerFlight_3x2_81
+  - first:
+      213: 3131722756296207684
+    second: ExplorerFlight_3x2_82
+  - first:
+      213: -466717107988660128
+    second: ExplorerFlight_3x2_83
+  - first:
+      213: 5927466538253043120
+    second: ExplorerFlight_3x2_84
+  - first:
+      213: -5205762556138404083
+    second: ExplorerFlight_3x2_85
+  - first:
+      213: 6552435508131424738
+    second: ExplorerFlight_3x2_86
+  - first:
+      213: -1115597764174730349
+    second: ExplorerFlight_3x2_87
+  - first:
+      213: -2650802966885786659
+    second: ExplorerFlight_3x2_88
+  - first:
+      213: -3241662147618968382
+    second: ExplorerFlight_3x2_89
+  - first:
+      213: -343241648022209629
+    second: ExplorerFlight_3x2_90
+  - first:
+      213: -8874780210273349942
+    second: ExplorerFlight_3x2_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 839
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cef4f9b838295a0800000000000000
+      internalID: -6516001075155178379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_1
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 487
+        width: 509
+        height: 528
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b033a382022f770800000000000000
+      internalID: 8643005992024607524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_2
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 775
+        width: 47
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee93c6d526eef61a0800000000000000
+      internalID: -6813965604946691602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_3
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 529
+        width: 439
+        height: 486
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8aa095391d65390800000000000000
+      internalID: -7829840471352760128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_4
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 747
+        width: 71
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c81e3db21d0fb90800000000000000
+      internalID: -7210033017251591142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_5
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 859
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4295973acd5d690800000000000000
+      internalID: -7577908203307326250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_6
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 151
+        width: 561
+        height: 865
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66fdd305841b5f80800000000000000
+      internalID: -8116871341877102996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_7
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 831
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81e50f088454b100800000000000000
+      internalID: 122816033190175114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_8
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 833
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e281488a8e53dcb10800000000000000
+      internalID: 2003316682625652782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_9
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 825
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6088ddad3224290800000000000000
+      internalID: -7907718572782647635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_10
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 802
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee99e1ea881fd14c0800000000000000
+      internalID: -4315027298611979794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_11
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 803
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8eb305b6812ce830800000000000000
+      internalID: 4101690223073934987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_12
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 780
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9d126a8f03764f0800000000000000
+      internalID: -835645361356678680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_13
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 789
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c084cf1b70bb3e970800000000000000
+      internalID: 8783069340027865100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_14
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 789
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd3e29ab5e154cf0800000000000000
+      internalID: -268775223729439310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_15
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 798
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82075dd69a7219e0800000000000000
+      internalID: -1652123324914400628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_16
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 771
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c8b43e173958670800000000000000
+      internalID: 8540394385731980345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_17
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 751
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31eea0b8f0a5afa00800000000000000
+      internalID: 791043707360701971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_18
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 735
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9aeda2eac02e980800000000000000
+      internalID: -8511226403593737736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_19
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 759
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a9eaf2da50e4ad0800000000000000
+      internalID: -2716227283870377357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_20
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 687
+        width: 47
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4847b7188f10a60800000000000000
+      internalID: 7638659678002775229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_21
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 741
+        width: 19
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948066cd10f990ea0800000000000000
+      internalID: -5906014605978236855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_22
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 765
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ad82e0d50710a30800000000000000
+      internalID: 4179745474148358779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_23
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 759
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4b5fbdc5f0e5930800000000000000
+      internalID: 4133758399474414761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_24
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 771
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87b7039f47d55730800000000000000
+      internalID: 3987329781875586956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_25
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 759
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed2e6dd13d03cba0800000000000000
+      internalID: -6069993364945752605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_26
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 743
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36bf6050cd30bab80800000000000000
+      internalID: -8382602037908014237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_27
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 596
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16acec01568f3ec0800000000000000
+      internalID: -3584999095696316900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_28
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 597
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180cc0294c4f4aaa0800000000000000
+      internalID: -6150522065980178303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_29
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 605
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8bbcaafb030b960800000000000000
+      internalID: 7615640569645873329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_30
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 548
+        width: 73
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10aedf1e8060d1b40800000000000000
+      internalID: 5412488962390223361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_31
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 609
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a28cdd971d0ce690800000000000000
+      internalID: -7571662478432763229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_32
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 606
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f838154d3d3010f0800000000000000
+      internalID: -1148350571617961743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_33
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 591
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7603b5d64360b370800000000000000
+      internalID: 8336272066146928250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_34
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 575
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07fe558025225070800000000000000
+      internalID: 8093572301944977163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_35
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 565
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eedc466532ebf670800000000000000
+      internalID: 8573695034607329000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_36
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 578
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c51873893350700800000000000000
+      internalID: 505867262008319060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_37
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 547
+        width: 51
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de56e098437bc6b0800000000000000
+      internalID: -5274995783028547881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_38
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 551
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dc15f16790a88d0800000000000000
+      internalID: -2843449811794801298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_39
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 523
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75b627f65ac44950800000000000000
+      internalID: 6432488642654418299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_40
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 545
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f022c83f28291a70800000000000000
+      internalID: 8798107530325795064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_41
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 529
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd5c965a30d17010800000000000000
+      internalID: 1184957125954919857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_42
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 527
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f3106cd632e9350800000000000000
+      internalID: 6025292305848680258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_43
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 521
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0b5b0c2a4057a00800000000000000
+      internalID: 753513609718771883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_44
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 527
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee3be9afc7a63a40800000000000000
+      internalID: 5347646117899878117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_45
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 530
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7091fd19d76c90680800000000000000
+      internalID: -8788274955216283385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 545
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b733497cad26c390800000000000000
+      internalID: -7798495485953362000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_47
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 501
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239f7826d4d4b5a00800000000000000
+      internalID: 746275158020847922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_48
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 495
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70d806ff607398d0800000000000000
+      internalID: -2840803313769197442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_49
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 455
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9ff28039f512850800000000000000
+      internalID: 6350462034671303157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_50
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 18
+        width: 503
+        height: 490
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba758b4a705372810800000000000000
+      internalID: 1740418087946573739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_51
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 485
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3769cdfdd23af4ae0800000000000000
+      internalID: -1562851128249641357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_52
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 466
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82917575baecf7590800000000000000
+      internalID: -7674188004715980504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_53
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 471
+        width: 17
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92198facd6ab6860800000000000000
+      internalID: 7524291069220557470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_54
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 437
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98910fc9cfc9cbdd0800000000000000
+      internalID: -2468925886927201911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_55
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 477
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b81a75820774cc80800000000000000
+      internalID: -8303380960251340618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_56
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 471
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7393a4305ff3abfd0800000000000000
+      internalID: -2325475936028706505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_57
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 17
+        width: 413
+        height: 486
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8750a2135c41455c0800000000000000
+      internalID: -4227731313028102792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_58
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 493
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ab5b438951d17e0800000000000000
+      internalID: -1793253333160052071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_59
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 477
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5dadec2257a8240800000000000000
+      internalID: 4794773545649100250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_60
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 485
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace94e9b677b73dd0800000000000000
+      internalID: -2506332947055599926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_61
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 495
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ee45ad67709ee10800000000000000
+      internalID: 2227319697761955414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_62
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 481
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51782c4b9b1b70b0800000000000000
+      internalID: -5729955747087224481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_63
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 495
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bc69545b4d8fcf0800000000000000
+      internalID: -218190706905789633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_64
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 415
+        width: 45
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8dba7974780a8560800000000000000
+      internalID: 7316669840964107663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_65
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 399
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba773d6fa91bd680800000000000000
+      internalID: -8729355211485250888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_66
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 399
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c750b8ae15119e0800000000000000
+      internalID: -1652449520471671730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_67
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 389
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aab6a4910c8dc690800000000000000
+      internalID: -7580248659377866076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_68
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 293
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced64cfa58cf97ab0800000000000000
+      internalID: -5009695459363230228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_69
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 317
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d262396086a48350800000000000000
+      internalID: 6018118072524759769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_70
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 302
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd27996e6bcf8940800000000000000
+      internalID: 5300678961516719552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_71
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 289
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626fb090b0ba0c110800000000000000
+      internalID: 1279210358057989670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_72
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 302
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c210eccead141d0800000000000000
+      internalID: -3368170335693099902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_73
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 287
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b37fcbd456c70590800000000000000
+      internalID: -7707974169453956172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_74
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 267
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba99ea25daaad190800000000000000
+      internalID: -7936843560762369358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_75
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 303
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32eaea6e7156186b0800000000000000
+      internalID: -5295840533482131933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_76
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 285
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a38e5711de82200800000000000000
+      internalID: 155634846392662657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_77
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 287
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b73efbd2ff4a450800000000000000
+      internalID: 6099280367324461827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_78
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 274
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0e1de67a23feeb0800000000000000
+      internalID: -4688472992369221471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_79
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 287
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476dd35554a5f08c0800000000000000
+      internalID: -4030903887643945356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_80
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 255
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67480201bbcc4eaf0800000000000000
+      internalID: -367944165736020874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_81
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 231
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6993d843242fe0e30800000000000000
+      internalID: 4471777846188915094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_82
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 207
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44dea08114d167b20800000000000000
+      internalID: 3131722756296207684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_83
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 119
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0600db75343e589f0800000000000000
+      internalID: -466717107988660128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_84
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 63
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b546965967924250800000000000000
+      internalID: 5927466538253043120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_85
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 62
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d074758598a61c7b0800000000000000
+      internalID: -5205762556138404083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_86
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 73
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e964dbd06deeea50800000000000000
+      internalID: 6552435508131424738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_87
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 18
+        width: 70
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b25228eb99480f0800000000000000
+      internalID: -1115597764174730349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_88
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 30
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb98350fb4763bd0800000000000000
+      internalID: -2650802966885786659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_89
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 29
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc6759a37d4303d0800000000000000
+      internalID: -3241662147618968382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_90
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 31
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab34892a8f8c3bf0800000000000000
+      internalID: -343241648022209629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerFlight_3x2_91
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 16
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace8dfa5b6276d480800000000000000
+      internalID: -8874780210273349942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ExplorerFlight_3x2_0: -6516001075155178379
+      ExplorerFlight_3x2_1: 8643005992024607524
+      ExplorerFlight_3x2_10: -4315027298611979794
+      ExplorerFlight_3x2_11: 4101690223073934987
+      ExplorerFlight_3x2_12: -835645361356678680
+      ExplorerFlight_3x2_13: 8783069340027865100
+      ExplorerFlight_3x2_14: -268775223729439310
+      ExplorerFlight_3x2_15: -1652123324914400628
+      ExplorerFlight_3x2_16: 8540394385731980345
+      ExplorerFlight_3x2_17: 791043707360701971
+      ExplorerFlight_3x2_18: -8511226403593737736
+      ExplorerFlight_3x2_19: -2716227283870377357
+      ExplorerFlight_3x2_2: -6813965604946691602
+      ExplorerFlight_3x2_20: 7638659678002775229
+      ExplorerFlight_3x2_21: -5906014605978236855
+      ExplorerFlight_3x2_22: 4179745474148358779
+      ExplorerFlight_3x2_23: 4133758399474414761
+      ExplorerFlight_3x2_24: 3987329781875586956
+      ExplorerFlight_3x2_25: -6069993364945752605
+      ExplorerFlight_3x2_26: -8382602037908014237
+      ExplorerFlight_3x2_27: -3584999095696316900
+      ExplorerFlight_3x2_28: -6150522065980178303
+      ExplorerFlight_3x2_29: 7615640569645873329
+      ExplorerFlight_3x2_3: -7829840471352760128
+      ExplorerFlight_3x2_30: 5412488962390223361
+      ExplorerFlight_3x2_31: -7571662478432763229
+      ExplorerFlight_3x2_32: -1148350571617961743
+      ExplorerFlight_3x2_33: 8336272066146928250
+      ExplorerFlight_3x2_34: 8093572301944977163
+      ExplorerFlight_3x2_35: 8573695034607329000
+      ExplorerFlight_3x2_36: 505867262008319060
+      ExplorerFlight_3x2_37: -5274995783028547881
+      ExplorerFlight_3x2_38: -2843449811794801298
+      ExplorerFlight_3x2_39: 6432488642654418299
+      ExplorerFlight_3x2_4: -7210033017251591142
+      ExplorerFlight_3x2_40: 8798107530325795064
+      ExplorerFlight_3x2_41: 1184957125954919857
+      ExplorerFlight_3x2_42: 6025292305848680258
+      ExplorerFlight_3x2_43: 753513609718771883
+      ExplorerFlight_3x2_44: 5347646117899878117
+      ExplorerFlight_3x2_45: -8788274955216283385
+      ExplorerFlight_3x2_46: -7798495485953362000
+      ExplorerFlight_3x2_47: 746275158020847922
+      ExplorerFlight_3x2_48: -2840803313769197442
+      ExplorerFlight_3x2_49: 6350462034671303157
+      ExplorerFlight_3x2_5: -7577908203307326250
+      ExplorerFlight_3x2_50: 1740418087946573739
+      ExplorerFlight_3x2_51: -1562851128249641357
+      ExplorerFlight_3x2_52: -7674188004715980504
+      ExplorerFlight_3x2_53: 7524291069220557470
+      ExplorerFlight_3x2_54: -2468925886927201911
+      ExplorerFlight_3x2_55: -8303380960251340618
+      ExplorerFlight_3x2_56: -2325475936028706505
+      ExplorerFlight_3x2_57: -4227731313028102792
+      ExplorerFlight_3x2_58: -1793253333160052071
+      ExplorerFlight_3x2_59: 4794773545649100250
+      ExplorerFlight_3x2_6: -8116871341877102996
+      ExplorerFlight_3x2_60: -2506332947055599926
+      ExplorerFlight_3x2_61: 2227319697761955414
+      ExplorerFlight_3x2_62: -5729955747087224481
+      ExplorerFlight_3x2_63: -218190706905789633
+      ExplorerFlight_3x2_64: 7316669840964107663
+      ExplorerFlight_3x2_65: -8729355211485250888
+      ExplorerFlight_3x2_66: -1652449520471671730
+      ExplorerFlight_3x2_67: -7580248659377866076
+      ExplorerFlight_3x2_68: -5009695459363230228
+      ExplorerFlight_3x2_69: 6018118072524759769
+      ExplorerFlight_3x2_7: 122816033190175114
+      ExplorerFlight_3x2_70: 5300678961516719552
+      ExplorerFlight_3x2_71: 1279210358057989670
+      ExplorerFlight_3x2_72: -3368170335693099902
+      ExplorerFlight_3x2_73: -7707974169453956172
+      ExplorerFlight_3x2_74: -7936843560762369358
+      ExplorerFlight_3x2_75: -5295840533482131933
+      ExplorerFlight_3x2_76: 155634846392662657
+      ExplorerFlight_3x2_77: 6099280367324461827
+      ExplorerFlight_3x2_78: -4688472992369221471
+      ExplorerFlight_3x2_79: -4030903887643945356
+      ExplorerFlight_3x2_8: 2003316682625652782
+      ExplorerFlight_3x2_80: -367944165736020874
+      ExplorerFlight_3x2_81: 4471777846188915094
+      ExplorerFlight_3x2_82: 3131722756296207684
+      ExplorerFlight_3x2_83: -466717107988660128
+      ExplorerFlight_3x2_84: 5927466538253043120
+      ExplorerFlight_3x2_85: -5205762556138404083
+      ExplorerFlight_3x2_86: 6552435508131424738
+      ExplorerFlight_3x2_87: -1115597764174730349
+      ExplorerFlight_3x2_88: -2650802966885786659
+      ExplorerFlight_3x2_89: -3241662147618968382
+      ExplorerFlight_3x2_9: -7907718572782647635
+      ExplorerFlight_3x2_90: -343241648022209629
+      ExplorerFlight_3x2_91: -8874780210273349942
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

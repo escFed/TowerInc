@@ -1,0 +1,3978 @@
+fileFormatVersion: 2
+guid: 6f00f53ff9c47594f947d028a19f0baa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 165614254950249938
+    second: TankFire_0
+  - first:
+      213: -3616382901922224584
+    second: TankFire_1
+  - first:
+      213: 3704426944224729717
+    second: TankFire_2
+  - first:
+      213: 6074612628825090433
+    second: TankFire_3
+  - first:
+      213: 4305531489444119910
+    second: TankFire_4
+  - first:
+      213: -9029320365132155732
+    second: TankFire_5
+  - first:
+      213: 9071322460113532219
+    second: TankFire_6
+  - first:
+      213: 7890031415362892320
+    second: TankFire_7
+  - first:
+      213: -2210022685543731223
+    second: TankFire_8
+  - first:
+      213: -3609805440666835870
+    second: TankFire_9
+  - first:
+      213: 1532215843055352727
+    second: TankFire_10
+  - first:
+      213: 841556008140867124
+    second: TankFire_11
+  - first:
+      213: -2936720462027314604
+    second: TankFire_12
+  - first:
+      213: 4202657499936401436
+    second: TankFire_13
+  - first:
+      213: 3939210061506762237
+    second: TankFire_14
+  - first:
+      213: 1399309786669564636
+    second: TankFire_15
+  - first:
+      213: -6899866038831483591
+    second: TankFire_16
+  - first:
+      213: -4790974050100285793
+    second: TankFire_17
+  - first:
+      213: 4155150875217515438
+    second: TankFire_18
+  - first:
+      213: 8012729479746058845
+    second: TankFire_19
+  - first:
+      213: -3453311254942915862
+    second: TankFire_20
+  - first:
+      213: 2786807144032975320
+    second: TankFire_21
+  - first:
+      213: -7785267696167171298
+    second: TankFire_22
+  - first:
+      213: 3000201881860202814
+    second: TankFire_23
+  - first:
+      213: 128693042245043124
+    second: TankFire_24
+  - first:
+      213: -1102087036886123801
+    second: TankFire_25
+  - first:
+      213: -4857035952470181894
+    second: TankFire_26
+  - first:
+      213: 333666350137048534
+    second: TankFire_27
+  - first:
+      213: 6688083884179077663
+    second: TankFire_28
+  - first:
+      213: 3881897920225795076
+    second: TankFire_29
+  - first:
+      213: -1223533983276873399
+    second: TankFire_30
+  - first:
+      213: -4028677389470628616
+    second: TankFire_31
+  - first:
+      213: -4552833929005060900
+    second: TankFire_32
+  - first:
+      213: -3324084722762633443
+    second: TankFire_33
+  - first:
+      213: -271568848891349699
+    second: TankFire_34
+  - first:
+      213: -5055536055969349075
+    second: TankFire_35
+  - first:
+      213: 2811855967592295558
+    second: TankFire_36
+  - first:
+      213: -5339925299220659816
+    second: TankFire_37
+  - first:
+      213: -1852792409676687379
+    second: TankFire_38
+  - first:
+      213: 6575150530706283985
+    second: TankFire_39
+  - first:
+      213: -4228680828791281878
+    second: TankFire_40
+  - first:
+      213: 4264292246565111312
+    second: TankFire_41
+  - first:
+      213: -1279206776564526643
+    second: TankFire_42
+  - first:
+      213: 2681111619166419154
+    second: TankFire_43
+  - first:
+      213: -7237325374675655766
+    second: TankFire_44
+  - first:
+      213: 7867456814930783044
+    second: TankFire_45
+  - first:
+      213: 4593971883942522251
+    second: TankFire_46
+  - first:
+      213: -5850891810743777904
+    second: TankFire_47
+  - first:
+      213: 3146112388562590613
+    second: TankFire_48
+  - first:
+      213: -2512260638474859044
+    second: TankFire_49
+  - first:
+      213: 6244686644487089594
+    second: TankFire_50
+  - first:
+      213: -8807438066031499200
+    second: TankFire_51
+  - first:
+      213: 2102292258369983441
+    second: TankFire_52
+  - first:
+      213: 6803530222168242920
+    second: TankFire_53
+  - first:
+      213: 5242284082201728699
+    second: TankFire_54
+  - first:
+      213: -6727721293809987778
+    second: TankFire_55
+  - first:
+      213: 3518379181174495975
+    second: TankFire_56
+  - first:
+      213: 8712574667576206372
+    second: TankFire_57
+  - first:
+      213: -9022007358952793060
+    second: TankFire_58
+  - first:
+      213: 6510399916386783815
+    second: TankFire_59
+  - first:
+      213: -6506899916244487250
+    second: TankFire_60
+  - first:
+      213: -3625101384667193143
+    second: TankFire_61
+  - first:
+      213: 7979289535364427344
+    second: TankFire_62
+  - first:
+      213: -8041497030499862809
+    second: TankFire_63
+  - first:
+      213: 9044627401345560621
+    second: TankFire_64
+  - first:
+      213: -8826544349184977096
+    second: TankFire_65
+  - first:
+      213: -6930114398018580817
+    second: TankFire_66
+  - first:
+      213: -7931813791445093379
+    second: TankFire_67
+  - first:
+      213: 2456915426590783902
+    second: TankFire_68
+  - first:
+      213: 8486056768041131178
+    second: TankFire_69
+  - first:
+      213: -4078595796778126025
+    second: TankFire_70
+  - first:
+      213: -7419379343925057826
+    second: TankFire_71
+  - first:
+      213: -4647314685685809698
+    second: TankFire_72
+  - first:
+      213: 6396157684354430677
+    second: TankFire_73
+  - first:
+      213: 5775129659862058055
+    second: TankFire_74
+  - first:
+      213: -4317808845454412891
+    second: TankFire_75
+  - first:
+      213: 2846897556703962018
+    second: TankFire_76
+  - first:
+      213: 900718291480200274
+    second: TankFire_77
+  - first:
+      213: -8264211064874012859
+    second: TankFire_78
+  - first:
+      213: -7656720525241547150
+    second: TankFire_79
+  - first:
+      213: 8743542187295872787
+    second: TankFire_80
+  - first:
+      213: 4214367497215510268
+    second: TankFire_81
+  - first:
+      213: 5975511019029974878
+    second: TankFire_82
+  - first:
+      213: 5506855552458865184
+    second: TankFire_83
+  - first:
+      213: 7101081438979036624
+    second: TankFire_84
+  - first:
+      213: -7414739256142230078
+    second: TankFire_85
+  - first:
+      213: 3487882810312300312
+    second: TankFire_86
+  - first:
+      213: 2780488610349144942
+    second: TankFire_87
+  - first:
+      213: 6018223959819762765
+    second: TankFire_88
+  - first:
+      213: -8476486624082147691
+    second: TankFire_89
+  - first:
+      213: 6620341489684285035
+    second: TankFire_90
+  - first:
+      213: -6950411563337085484
+    second: TankFire_91
+  - first:
+      213: 7473169438236756959
+    second: TankFire_92
+  - first:
+      213: 1867219591641890361
+    second: TankFire_93
+  - first:
+      213: -2992115621637716945
+    second: TankFire_94
+  - first:
+      213: -7352716028421615327
+    second: TankFire_95
+  - first:
+      213: 5780679668622272144
+    second: TankFire_96
+  - first:
+      213: -1845262840394699426
+    second: TankFire_97
+  - first:
+      213: 9004094092067529967
+    second: TankFire_98
+  - first:
+      213: -870616641341993670
+    second: TankFire_99
+  - first:
+      213: 2498815071594618448
+    second: TankFire_100
+  - first:
+      213: 3979171761335565259
+    second: TankFire_101
+  - first:
+      213: 6063240410208353237
+    second: TankFire_102
+  - first:
+      213: -7122111397965210763
+    second: TankFire_103
+  - first:
+      213: -4041575086603309803
+    second: TankFire_104
+  - first:
+      213: 2479716217765110327
+    second: TankFire_105
+  - first:
+      213: -7208968161424498879
+    second: TankFire_106
+  - first:
+      213: -3559039830119043334
+    second: TankFire_107
+  - first:
+      213: 3473259957711350939
+    second: TankFire_108
+  - first:
+      213: -9100660839722302207
+    second: TankFire_109
+  - first:
+      213: 8187598685332441884
+    second: TankFire_110
+  - first:
+      213: 3053250762156290695
+    second: TankFire_111
+  - first:
+      213: -3895771518699359265
+    second: TankFire_112
+  - first:
+      213: 4032473315802968827
+    second: TankFire_113
+  - first:
+      213: 7730666001684541138
+    second: TankFire_114
+  - first:
+      213: 9119990203467509241
+    second: TankFire_115
+  - first:
+      213: -8559936981412736608
+    second: TankFire_116
+  - first:
+      213: 5805741144478815374
+    second: TankFire_117
+  - first:
+      213: -3458034306043094973
+    second: TankFire_118
+  - first:
+      213: 2786519694410208725
+    second: TankFire_119
+  - first:
+      213: 4409628312448815004
+    second: TankFire_120
+  - first:
+      213: -3266036803254914092
+    second: TankFire_121
+  - first:
+      213: -3084893834002460860
+    second: TankFire_122
+  - first:
+      213: 4579148543732407974
+    second: TankFire_123
+  - first:
+      213: -3228430946164688422
+    second: TankFire_124
+  - first:
+      213: -8202043413902107298
+    second: TankFire_125
+  - first:
+      213: 4447667528403329085
+    second: TankFire_126
+  - first:
+      213: 4610192253666643193
+    second: TankFire_127
+  - first:
+      213: 4051379895716699456
+    second: TankFire_128
+  - first:
+      213: -7169763808186467627
+    second: TankFire_129
+  - first:
+      213: 1288672274182211336
+    second: TankFire_130
+  - first:
+      213: 7457596336537033785
+    second: TankFire_131
+  - first:
+      213: 5749126849322948531
+    second: TankFire_132
+  - first:
+      213: -5377760263680388098
+    second: TankFire_133
+  - first:
+      213: -7545380475678213877
+    second: TankFire_134
+  - first:
+      213: -8864265386209403703
+    second: TankFire_135
+  - first:
+      213: -3748361079885173999
+    second: TankFire_136
+  - first:
+      213: -5426697429513898083
+    second: TankFire_137
+  - first:
+      213: -1712691029673719176
+    second: TankFire_138
+  - first:
+      213: -934779310984569839
+    second: TankFire_139
+  - first:
+      213: 3353554999464336310
+    second: TankFire_140
+  - first:
+      213: 900113315843147867
+    second: TankFire_141
+  - first:
+      213: 987295007520591965
+    second: TankFire_142
+  - first:
+      213: 4070340927977015614
+    second: TankFire_143
+  - first:
+      213: 5192676535212603847
+    second: TankFire_144
+  - first:
+      213: 6523306688701056809
+    second: TankFire_145
+  - first:
+      213: -4483000806628000550
+    second: TankFire_146
+  - first:
+      213: 2172047983370150718
+    second: TankFire_147
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TankFire_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1241
+        height: 1237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5fc0499416c4200800000000000000
+      internalID: 165614254950249938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1195
+        width: 21
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836212f39e600ddc0800000000000000
+      internalID: -3616382901922224584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_2
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1170
+        width: 64
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a96eacda4c86330800000000000000
+      internalID: 3704426944224729717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_3
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1219
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189a831500c5d4450800000000000000
+      internalID: 6074612628825090433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_4
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 1215
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6654395f31250cb30800000000000000
+      internalID: 4305531489444119910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_5
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1215
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4f811a7f861b280800000000000000
+      internalID: -9029320365132155732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_6
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1199
+        width: 74
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35f61e27bfc3ed70800000000000000
+      internalID: 9071322460113532219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1211
+        width: 72
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022b063e4c50f7d60800000000000000
+      internalID: 7890031415362892320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_8
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 1203
+        width: 61
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef6c92a31c6451e0800000000000000
+      internalID: -2210022685543731223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_9
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1229
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264e7c8c31567edc0800000000000000
+      internalID: -3609805440666835870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_10
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1229
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b3a84f036834510800000000000000
+      internalID: 1532215843055352727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_11
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1205
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43605db0bbecdab00800000000000000
+      internalID: 841556008140867124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_12
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1229
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45aad389c4cae37d0800000000000000
+      internalID: -2936720462027314604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_13
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 1206
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c182754cab6d25a30800000000000000
+      internalID: 4202657499936401436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 996
+        width: 67
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df551cb1ea2eaa630800000000000000
+      internalID: 3939210061506762237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_15
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 1193
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2ca2d46d85b6310800000000000000
+      internalID: 1399309786669564636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_16
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1195
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935faad0560ce30a0800000000000000
+      internalID: -6899866038831483591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_17
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1166
+        width: 42
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e68af2c7a038db0800000000000000
+      internalID: -4790974050100285793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_18
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1199
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea35e71c4bf0aa930800000000000000
+      internalID: 4155150875217515438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_19
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1195
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a7091320fe23f60800000000000000
+      internalID: 8012729479746058845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_20
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1191
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2e446c5bf5310d0800000000000000
+      internalID: -3453311254942915862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_21
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 1197
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d93b95155abca620800000000000000
+      internalID: 2786807144032975320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_22
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 1175
+        width: 53
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bc1a8474c25f390800000000000000
+      internalID: -7785267696167171298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_23
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1187
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e316cbe37bbd2a920800000000000000
+      internalID: 3000201881860202814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_24
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1181
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3841cd3a539c100800000000000000
+      internalID: 128693042245043124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_25
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1181
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eaf6d6dda994b0f0800000000000000
+      internalID: -1102087036886123801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_26
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 1178
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7b6bfe887589cb0800000000000000
+      internalID: -4857035952470181894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_27
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1180
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd7b6117cb61a400800000000000000
+      internalID: 333666350137048534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_28
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 1157
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a32809bd8d0dc50800000000000000
+      internalID: 6688083884179077663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_29
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1173
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cd26d57954fd530800000000000000
+      internalID: 3881897920225795076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_30
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1163
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949c9242352250fe0800000000000000
+      internalID: -1223533983276873399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1158
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f484f552434718c0800000000000000
+      internalID: -4028677389470628616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_32
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 1156
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcae4cd9a511d0c0800000000000000
+      internalID: -4552833929005060900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_33
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1171
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f2e607e8a7ed1d0800000000000000
+      internalID: -3324084722762633443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_34
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1163
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35f4cd12913b3cf0800000000000000
+      internalID: -271568848891349699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_35
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1149
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2284c21eb027d9b0800000000000000
+      internalID: -5055536055969349075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_36
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1140
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ca6ebca18b50720800000000000000
+      internalID: 2811855967592295558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_37
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1138
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891c4d48b36c4e5b0800000000000000
+      internalID: -5339925299220659816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_38
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1113
+        width: 45
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de75ea2be1f8946e0800000000000000
+      internalID: -1852792409676687379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_39
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1124
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd187f2290af3b50800000000000000
+      internalID: 6575150530706283985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_40
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1132
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a272463d035b055c0800000000000000
+      internalID: -4228680828791281878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_41
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 1136
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01647fe743fcd2b30800000000000000
+      internalID: 4264292246565111312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_42
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1140
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc15998d6385f3ee0800000000000000
+      internalID: -1279206776564526643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_43
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 1071
+        width: 71
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8369fffc8353520800000000000000
+      internalID: 2681111619166419154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_44
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1099
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3698eaaeadf8b90800000000000000
+      internalID: -7237325374675655766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_45
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 1107
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44beca32a42de2d60800000000000000
+      internalID: 7867456814930783044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_46
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 1076
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8da68aa61111cf30800000000000000
+      internalID: 4593971883942522251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_47
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1080
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0950061c5e47dcea0800000000000000
+      internalID: -5850891810743777904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_48
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1018
+        width: 43
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b9abf6c8c39ab20800000000000000
+      internalID: 3146112388562590613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_49
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1055
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd82848248a22dd0800000000000000
+      internalID: -2512260638474859044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_50
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1034
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd674ada6599a650800000000000000
+      internalID: 6244686644487089594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_51
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 1028
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04860f42eb1b5c580800000000000000
+      internalID: -8807438066031499200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_52
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1040
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3523aaba7dc2d10800000000000000
+      internalID: 2102292258369983441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_53
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1012
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eaf8feb0befa6e50800000000000000
+      internalID: 6803530222168242920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_54
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 994
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb69153199550c840800000000000000
+      internalID: 5242284082201728699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_55
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 917
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fcf96d02552a2a0800000000000000
+      internalID: -6727721293809987778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_56
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 953
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea190f593bc3d030800000000000000
+      internalID: 3518379181174495975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_57
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 966
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42462fbbf7849e870800000000000000
+      internalID: 8712574667576206372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_58
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 873
+        width: 86
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c98a09b146bc280800000000000000
+      internalID: -9022007358952793060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_59
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 918
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74297f9fa36995a50800000000000000
+      internalID: 6510399916386783815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_60
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 929
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea37a3f4009d2b5a0800000000000000
+      internalID: -6506899916244487250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_61
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 891
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0a22c4f7d01bdc0800000000000000
+      internalID: -3625101384667193143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_62
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 899
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e636b6e812cbe60800000000000000
+      internalID: 7979289535364427344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_63
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 899
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e672b27e0dd66090800000000000000
+      internalID: -8041497030499862809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_64
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 891
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2077f673b8f48d70800000000000000
+      internalID: 9044627401345560621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_65
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 817
+        width: 49
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8371990fda0d18580800000000000000
+      internalID: -8826544349184977096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_66
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 859
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae484d1ca943df90800000000000000
+      internalID: -6930114398018580817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_67
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 809
+        width: 45
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3fe5891698ce190800000000000000
+      internalID: -7931813791445093379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_68
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 873
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99fe1d2097b81220800000000000000
+      internalID: 2456915426590783902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_69
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 835
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac14e26ba784c570800000000000000
+      internalID: 8486056768041131178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_70
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 763
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73573ae6bbae567c0800000000000000
+      internalID: -4078595796778126025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_71
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 703
+        width: 41
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6e977dbc1190990800000000000000
+      internalID: -7419379343925057826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_72
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 676
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddbd387aeb618fb0800000000000000
+      internalID: -4647314685685809698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_73
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 682
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6b45f8687b3c850800000000000000
+      internalID: 6396157684354430677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_74
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 675
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74486e3e3d1652050800000000000000
+      internalID: 5775129659862058055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_75
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 657
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a376a65bbf0414c0800000000000000
+      internalID: -4317808845454412891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_76
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 459
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3644b8e36328720800000000000000
+      internalID: 2846897556703962018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_77
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 461
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254cf5e838eff7c00800000000000000
+      internalID: 900718291480200274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_78
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 440
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fe45972df9f4d80800000000000000
+      internalID: -8264211064874012859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_79
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 425
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2760984df3dddb590800000000000000
+      internalID: -7656720525241547150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_80
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 425
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31799684b4d475970800000000000000
+      internalID: 8743542187295872787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_81
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 407
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf68b78f8e07c7a30800000000000000
+      internalID: 4214367497215510268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_82
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 405
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fc6b8bc974de250800000000000000
+      internalID: 5975511019029974878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_83
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 405
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ab2b9c2f74c6c40800000000000000
+      internalID: 5506855552458865184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_84
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 361
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5177312fb1c8260800000000000000
+      internalID: 7101081438979036624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_85
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 355
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd8f777eed891990800000000000000
+      internalID: -7414739256142230078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_86
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 328
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8171bd6bfe2776030800000000000000
+      internalID: 3487882810312300312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_87
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 256
+        width: 70
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b51e1d8a7469620800000000000000
+      internalID: 2780488610349144942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_88
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 240
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c3dc73ec6058350800000000000000
+      internalID: 6018223959819762765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_89
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 240
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596cb3463587d5a80800000000000000
+      internalID: -8476486624082147691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_90
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 232
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b668960428d20eb50800000000000000
+      internalID: 6620341489684285035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_91
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 230
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd868c028d2b8f90800000000000000
+      internalID: -6950411563337085484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_92
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 222
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb4860720806b760800000000000000
+      internalID: 7473169438236756959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_93
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 218
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ef67d5352b9e910800000000000000
+      internalID: 1867219591641890361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_94
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 216
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24036de1bed976d0800000000000000
+      internalID: -2992115621637716945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_95
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 194
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121db9f7ab7e5f990800000000000000
+      internalID: -7352716028421615327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_96
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 192
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096ad800889193050800000000000000
+      internalID: 5780679668622272144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_97
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 174
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5dab09293f4466e0800000000000000
+      internalID: -1845262840394699426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_98
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 174
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4e0e9fed7f4fc70800000000000000
+      internalID: 9004094092067529967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_99
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 184
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d444507c2fae3f0800000000000000
+      internalID: -870616641341993670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_100
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 158
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e1acd71139da220800000000000000
+      internalID: 2498815071594618448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_101
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 140
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcbfba662abd83730800000000000000
+      internalID: 3979171761335565259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_102
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 165
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db33465705f42450800000000000000
+      internalID: 6063240410208353237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_103
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 95
+        width: 123
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57bd5890b6d292d90800000000000000
+      internalID: -7122111397965210763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_104
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 152
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51de0f53fd079e7c0800000000000000
+      internalID: -4041575086603309803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_105
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 136
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7322aaf03c8b96220800000000000000
+      internalID: 2479716217765110327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_106
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 117
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f1135e6a994fb90800000000000000
+      internalID: -7208968161424498879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_107
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 117
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afea9409120cb9ec0800000000000000
+      internalID: -3559039830119043334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_108
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 138
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c29f7878f733030800000000000000
+      internalID: 3473259957711350939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_109
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 94
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1054b030f25f3b180800000000000000
+      internalID: -9100660839722302207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_110
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 111
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b02b2ef9130a170800000000000000
+      internalID: 8187598685332441884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_111
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 104
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782348034635f5a20800000000000000
+      internalID: 3053250762156290695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_112
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 97
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd337d5c1707fe9c0800000000000000
+      internalID: -3895771518699359265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_113
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 85
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf27da2ad1936f730800000000000000
+      internalID: 4032473315802968827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_114
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 71
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dea89b05c7d84b60800000000000000
+      internalID: 7730666001684541138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_115
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 79
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd29b035c6b09e70800000000000000
+      internalID: 9119990203467509241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_116
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 65
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a11a2bfaaef43980800000000000000
+      internalID: -8559936981412736608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_117
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 52
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84978e8fc2229050800000000000000
+      internalID: 5805741144478815374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_118
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 69
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348df2fbe189200d0800000000000000
+      internalID: -3458034306043094973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_119
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 65
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d553f006e4bba620800000000000000
+      internalID: 2786519694410208725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_120
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 53
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f44034695223d30800000000000000
+      internalID: 4409628312448815004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_121
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 45
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d373a6e4d4bca2d0800000000000000
+      internalID: -3266036803254914092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_122
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 29
+        width: 19
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f8d7607614035d0800000000000000
+      internalID: -3084893834002460860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_123
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 27
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aedae2d6576c8f30800000000000000
+      internalID: 4579148543732407974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_124
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 57
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9b9ffc82f4233d0800000000000000
+      internalID: -3228430946164688422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_125
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 52
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d580aa8fc7c2e80800000000000000
+      internalID: -8202043413902107298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_126
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 21
+        width: 22
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3025856d0a49bd30800000000000000
+      internalID: 4447667528403329085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_127
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 53
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcce0acd61baff30800000000000000
+      internalID: 4610192253666643193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_128
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 55
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d5a5ecc84693830800000000000000
+      internalID: 4051379895716699456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_129
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 27
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5daf791bdc1ef7c90800000000000000
+      internalID: -7169763808186467627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_130
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 45
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807868e0b9842e110800000000000000
+      internalID: 1288672274182211336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_131
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c5b852b54be7760800000000000000
+      internalID: 7457596336537033785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_132
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 41
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b71e86c86009cf40800000000000000
+      internalID: 5749126849322948531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_133
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 57
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef39e14688b5e55b0800000000000000
+      internalID: -5377760263680388098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_134
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 15
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09380c3f6c694790800000000000000
+      internalID: -7545380475678213877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_135
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 27
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc923c989dcbf480800000000000000
+      internalID: -8864265386209403703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_136
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 21
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b6b8f15752bfbc0800000000000000
+      internalID: -3748361079885173999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_137
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 21
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d977c42907f70b4b0800000000000000
+      internalID: -5426697429513898083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_138
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 15
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87acc4e259c4b38e0800000000000000
+      internalID: -1712691029673719176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_139
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 21
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c51695b2ff603f0800000000000000
+      internalID: -934779310984569839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_140
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 17
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb9ecd01883a8e20800000000000000
+      internalID: 3353554999464336310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_141
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 22
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b580e60ba48dd7c00800000000000000
+      internalID: 900113315843147867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_142
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5018c3149393bd00800000000000000
+      internalID: 987295007520591965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_143
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39cdc62281cc7830800000000000000
+      internalID: 4070340927977015614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_144
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 9
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c97adafbc7101840800000000000000
+      internalID: 5192676535212603847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_145
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 7
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927c4f41fd0778a50800000000000000
+      internalID: 6523306688701056809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_146
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 9
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcf521b48e29c1c0800000000000000
+      internalID: -4483000806628000550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankFire_147
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 73
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33a1e3022aa42e10800000000000000
+      internalID: 2172047983370150718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TankFire_0: 165614254950249938
+      TankFire_1: -3616382901922224584
+      TankFire_10: 1532215843055352727
+      TankFire_100: 2498815071594618448
+      TankFire_101: 3979171761335565259
+      TankFire_102: 6063240410208353237
+      TankFire_103: -7122111397965210763
+      TankFire_104: -4041575086603309803
+      TankFire_105: 2479716217765110327
+      TankFire_106: -7208968161424498879
+      TankFire_107: -3559039830119043334
+      TankFire_108: 3473259957711350939
+      TankFire_109: -9100660839722302207
+      TankFire_11: 841556008140867124
+      TankFire_110: 8187598685332441884
+      TankFire_111: 3053250762156290695
+      TankFire_112: -3895771518699359265
+      TankFire_113: 4032473315802968827
+      TankFire_114: 7730666001684541138
+      TankFire_115: 9119990203467509241
+      TankFire_116: -8559936981412736608
+      TankFire_117: 5805741144478815374
+      TankFire_118: -3458034306043094973
+      TankFire_119: 2786519694410208725
+      TankFire_12: -2936720462027314604
+      TankFire_120: 4409628312448815004
+      TankFire_121: -3266036803254914092
+      TankFire_122: -3084893834002460860
+      TankFire_123: 4579148543732407974
+      TankFire_124: -3228430946164688422
+      TankFire_125: -8202043413902107298
+      TankFire_126: 4447667528403329085
+      TankFire_127: 4610192253666643193
+      TankFire_128: 4051379895716699456
+      TankFire_129: -7169763808186467627
+      TankFire_13: 4202657499936401436
+      TankFire_130: 1288672274182211336
+      TankFire_131: 7457596336537033785
+      TankFire_132: 5749126849322948531
+      TankFire_133: -5377760263680388098
+      TankFire_134: -7545380475678213877
+      TankFire_135: -8864265386209403703
+      TankFire_136: -3748361079885173999
+      TankFire_137: -5426697429513898083
+      TankFire_138: -1712691029673719176
+      TankFire_139: -934779310984569839
+      TankFire_14: 3939210061506762237
+      TankFire_140: 3353554999464336310
+      TankFire_141: 900113315843147867
+      TankFire_142: 987295007520591965
+      TankFire_143: 4070340927977015614
+      TankFire_144: 5192676535212603847
+      TankFire_145: 6523306688701056809
+      TankFire_146: -4483000806628000550
+      TankFire_147: 2172047983370150718
+      TankFire_15: 1399309786669564636
+      TankFire_16: -6899866038831483591
+      TankFire_17: -4790974050100285793
+      TankFire_18: 4155150875217515438
+      TankFire_19: 8012729479746058845
+      TankFire_2: 3704426944224729717
+      TankFire_20: -3453311254942915862
+      TankFire_21: 2786807144032975320
+      TankFire_22: -7785267696167171298
+      TankFire_23: 3000201881860202814
+      TankFire_24: 128693042245043124
+      TankFire_25: -1102087036886123801
+      TankFire_26: -4857035952470181894
+      TankFire_27: 333666350137048534
+      TankFire_28: 6688083884179077663
+      TankFire_29: 3881897920225795076
+      TankFire_3: 6074612628825090433
+      TankFire_30: -1223533983276873399
+      TankFire_31: -4028677389470628616
+      TankFire_32: -4552833929005060900
+      TankFire_33: -3324084722762633443
+      TankFire_34: -271568848891349699
+      TankFire_35: -5055536055969349075
+      TankFire_36: 2811855967592295558
+      TankFire_37: -5339925299220659816
+      TankFire_38: -1852792409676687379
+      TankFire_39: 6575150530706283985
+      TankFire_4: 4305531489444119910
+      TankFire_40: -4228680828791281878
+      TankFire_41: 4264292246565111312
+      TankFire_42: -1279206776564526643
+      TankFire_43: 2681111619166419154
+      TankFire_44: -7237325374675655766
+      TankFire_45: 7867456814930783044
+      TankFire_46: 4593971883942522251
+      TankFire_47: -5850891810743777904
+      TankFire_48: 3146112388562590613
+      TankFire_49: -2512260638474859044
+      TankFire_5: -9029320365132155732
+      TankFire_50: 6244686644487089594
+      TankFire_51: -8807438066031499200
+      TankFire_52: 2102292258369983441
+      TankFire_53: 6803530222168242920
+      TankFire_54: 5242284082201728699
+      TankFire_55: -6727721293809987778
+      TankFire_56: 3518379181174495975
+      TankFire_57: 8712574667576206372
+      TankFire_58: -9022007358952793060
+      TankFire_59: 6510399916386783815
+      TankFire_6: 9071322460113532219
+      TankFire_60: -6506899916244487250
+      TankFire_61: -3625101384667193143
+      TankFire_62: 7979289535364427344
+      TankFire_63: -8041497030499862809
+      TankFire_64: 9044627401345560621
+      TankFire_65: -8826544349184977096
+      TankFire_66: -6930114398018580817
+      TankFire_67: -7931813791445093379
+      TankFire_68: 2456915426590783902
+      TankFire_69: 8486056768041131178
+      TankFire_7: 7890031415362892320
+      TankFire_70: -4078595796778126025
+      TankFire_71: -7419379343925057826
+      TankFire_72: -4647314685685809698
+      TankFire_73: 6396157684354430677
+      TankFire_74: 5775129659862058055
+      TankFire_75: -4317808845454412891
+      TankFire_76: 2846897556703962018
+      TankFire_77: 900718291480200274
+      TankFire_78: -8264211064874012859
+      TankFire_79: -7656720525241547150
+      TankFire_8: -2210022685543731223
+      TankFire_80: 8743542187295872787
+      TankFire_81: 4214367497215510268
+      TankFire_82: 5975511019029974878
+      TankFire_83: 5506855552458865184
+      TankFire_84: 7101081438979036624
+      TankFire_85: -7414739256142230078
+      TankFire_86: 3487882810312300312
+      TankFire_87: 2780488610349144942
+      TankFire_88: 6018223959819762765
+      TankFire_89: -8476486624082147691
+      TankFire_9: -3609805440666835870
+      TankFire_90: 6620341489684285035
+      TankFire_91: -6950411563337085484
+      TankFire_92: 7473169438236756959
+      TankFire_93: 1867219591641890361
+      TankFire_94: -2992115621637716945
+      TankFire_95: -7352716028421615327
+      TankFire_96: 5780679668622272144
+      TankFire_97: -1845262840394699426
+      TankFire_98: 9004094092067529967
+      TankFire_99: -870616641341993670
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

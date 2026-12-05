@@ -1,0 +1,5694 @@
+fileFormatVersion: 2
+guid: bd52fedf57bbd5444863dd42eabc26df
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8074663731811304595
+    second: StandardFire_0
+  - first:
+      213: 5837517379819420871
+    second: StandardFire_1
+  - first:
+      213: 6319879971481216606
+    second: StandardFire_2
+  - first:
+      213: 1451774335682576240
+    second: StandardFire_3
+  - first:
+      213: 8964740828535149810
+    second: StandardFire_4
+  - first:
+      213: 943143072173621066
+    second: StandardFire_5
+  - first:
+      213: 7155607593532262310
+    second: StandardFire_6
+  - first:
+      213: -4411489382936888725
+    second: StandardFire_7
+  - first:
+      213: -2791043029970863132
+    second: StandardFire_8
+  - first:
+      213: 6077724943685032444
+    second: StandardFire_9
+  - first:
+      213: 5403300585113424833
+    second: StandardFire_10
+  - first:
+      213: -642960187439119773
+    second: StandardFire_11
+  - first:
+      213: 2137337486092333179
+    second: StandardFire_12
+  - first:
+      213: 1628950220966398313
+    second: StandardFire_13
+  - first:
+      213: -5646189057719750985
+    second: StandardFire_14
+  - first:
+      213: -4443885403628523626
+    second: StandardFire_15
+  - first:
+      213: -8240765872936490194
+    second: StandardFire_16
+  - first:
+      213: -2354814133976288217
+    second: StandardFire_17
+  - first:
+      213: -6048605596218134114
+    second: StandardFire_18
+  - first:
+      213: 7192255607399864648
+    second: StandardFire_19
+  - first:
+      213: -185545115299311801
+    second: StandardFire_20
+  - first:
+      213: -2084314580209564374
+    second: StandardFire_21
+  - first:
+      213: -8144787442779179378
+    second: StandardFire_22
+  - first:
+      213: -7545280493134030470
+    second: StandardFire_23
+  - first:
+      213: 7159292699522553015
+    second: StandardFire_24
+  - first:
+      213: -6760768535479791240
+    second: StandardFire_25
+  - first:
+      213: -6244033616399789717
+    second: StandardFire_26
+  - first:
+      213: 5693068358660966946
+    second: StandardFire_27
+  - first:
+      213: 3755660417629986515
+    second: StandardFire_28
+  - first:
+      213: 5241322453679536606
+    second: StandardFire_29
+  - first:
+      213: 9086562940874543067
+    second: StandardFire_30
+  - first:
+      213: 3397231721798395289
+    second: StandardFire_31
+  - first:
+      213: 2683195283715482796
+    second: StandardFire_32
+  - first:
+      213: -2694257212131295480
+    second: StandardFire_33
+  - first:
+      213: 941591576923017877
+    second: StandardFire_34
+  - first:
+      213: 60675836769028634
+    second: StandardFire_35
+  - first:
+      213: 934376838976691493
+    second: StandardFire_36
+  - first:
+      213: -1120981645406203137
+    second: StandardFire_37
+  - first:
+      213: 748474016769261243
+    second: StandardFire_38
+  - first:
+      213: -4900067214098167045
+    second: StandardFire_39
+  - first:
+      213: -9013613855792327409
+    second: StandardFire_40
+  - first:
+      213: 3648306922982337094
+    second: StandardFire_41
+  - first:
+      213: -4643008243188114360
+    second: StandardFire_42
+  - first:
+      213: 8611373286683235376
+    second: StandardFire_43
+  - first:
+      213: 2733437378999389986
+    second: StandardFire_44
+  - first:
+      213: 5684877233893597372
+    second: StandardFire_45
+  - first:
+      213: 5490679631881140022
+    second: StandardFire_46
+  - first:
+      213: -3282213639829755637
+    second: StandardFire_47
+  - first:
+      213: 8386774605755197305
+    second: StandardFire_48
+  - first:
+      213: 7131416941874456865
+    second: StandardFire_49
+  - first:
+      213: 2954018534332054305
+    second: StandardFire_50
+  - first:
+      213: 2452170446407521076
+    second: StandardFire_51
+  - first:
+      213: -112607431771525536
+    second: StandardFire_52
+  - first:
+      213: -7855038516458691125
+    second: StandardFire_53
+  - first:
+      213: 5807668407484734753
+    second: StandardFire_54
+  - first:
+      213: 4315678090120373260
+    second: StandardFire_55
+  - first:
+      213: 4445112378590841697
+    second: StandardFire_56
+  - first:
+      213: -9176063176132927617
+    second: StandardFire_57
+  - first:
+      213: 2792492320485983931
+    second: StandardFire_58
+  - first:
+      213: -3516598390344006391
+    second: StandardFire_59
+  - first:
+      213: -9102155035829885658
+    second: StandardFire_60
+  - first:
+      213: 7110739719199820298
+    second: StandardFire_61
+  - first:
+      213: 6719983440317962376
+    second: StandardFire_62
+  - first:
+      213: -653323251081641123
+    second: StandardFire_63
+  - first:
+      213: -4932823594803847425
+    second: StandardFire_64
+  - first:
+      213: -1718563685034466970
+    second: StandardFire_65
+  - first:
+      213: 146769415928478141
+    second: StandardFire_66
+  - first:
+      213: 6093997934608100161
+    second: StandardFire_67
+  - first:
+      213: -5793893254606786597
+    second: StandardFire_68
+  - first:
+      213: -6673227307073320717
+    second: StandardFire_69
+  - first:
+      213: -4074743720895873349
+    second: StandardFire_70
+  - first:
+      213: -3869578304490245614
+    second: StandardFire_71
+  - first:
+      213: 6293962882715193225
+    second: StandardFire_72
+  - first:
+      213: -4019754198198083262
+    second: StandardFire_73
+  - first:
+      213: -1488138352529683606
+    second: StandardFire_74
+  - first:
+      213: 6067751422042679306
+    second: StandardFire_75
+  - first:
+      213: 878258417987226765
+    second: StandardFire_76
+  - first:
+      213: -662339382046676114
+    second: StandardFire_77
+  - first:
+      213: -6479717938306833798
+    second: StandardFire_78
+  - first:
+      213: 8541290713704582148
+    second: StandardFire_79
+  - first:
+      213: 8067118228229358919
+    second: StandardFire_80
+  - first:
+      213: -1839648945151225679
+    second: StandardFire_81
+  - first:
+      213: 5009186076102458382
+    second: StandardFire_82
+  - first:
+      213: 604756130506124308
+    second: StandardFire_83
+  - first:
+      213: 6952546621157547018
+    second: StandardFire_84
+  - first:
+      213: -7523617290677883358
+    second: StandardFire_85
+  - first:
+      213: -6897966408476699736
+    second: StandardFire_86
+  - first:
+      213: -4105991591114961658
+    second: StandardFire_87
+  - first:
+      213: -1853447227333037774
+    second: StandardFire_88
+  - first:
+      213: -8869134099173047094
+    second: StandardFire_89
+  - first:
+      213: 733526582200895872
+    second: StandardFire_90
+  - first:
+      213: 3773099345621848827
+    second: StandardFire_91
+  - first:
+      213: 6928036589920442679
+    second: StandardFire_92
+  - first:
+      213: -2610824151758537723
+    second: StandardFire_93
+  - first:
+      213: 5475001254419336524
+    second: StandardFire_94
+  - first:
+      213: 6892928562490100670
+    second: StandardFire_95
+  - first:
+      213: -7045145397105431665
+    second: StandardFire_96
+  - first:
+      213: -980417200415084954
+    second: StandardFire_97
+  - first:
+      213: -649469472391983646
+    second: StandardFire_98
+  - first:
+      213: -8598184552544245732
+    second: StandardFire_99
+  - first:
+      213: -161875094500496148
+    second: StandardFire_100
+  - first:
+      213: -937543613927548406
+    second: StandardFire_101
+  - first:
+      213: 521884597085439372
+    second: StandardFire_102
+  - first:
+      213: -5112889726308747724
+    second: StandardFire_103
+  - first:
+      213: 6064345268453829793
+    second: StandardFire_104
+  - first:
+      213: 640276753796716446
+    second: StandardFire_105
+  - first:
+      213: -3948894131778153883
+    second: StandardFire_106
+  - first:
+      213: 7899160541821744608
+    second: StandardFire_107
+  - first:
+      213: 8307435689848411245
+    second: StandardFire_108
+  - first:
+      213: -5411146059691511018
+    second: StandardFire_109
+  - first:
+      213: 4097314115007152766
+    second: StandardFire_110
+  - first:
+      213: -3043314441573796720
+    second: StandardFire_111
+  - first:
+      213: 5584550243334834684
+    second: StandardFire_112
+  - first:
+      213: 6963656272270342886
+    second: StandardFire_113
+  - first:
+      213: 720436694491304451
+    second: StandardFire_114
+  - first:
+      213: -3538701689666048913
+    second: StandardFire_115
+  - first:
+      213: 6783711699231593082
+    second: StandardFire_116
+  - first:
+      213: 5845043742829837146
+    second: StandardFire_117
+  - first:
+      213: 7768335096143526962
+    second: StandardFire_118
+  - first:
+      213: -8666788379617279183
+    second: StandardFire_119
+  - first:
+      213: -8777233364044949561
+    second: StandardFire_120
+  - first:
+      213: 5882159891487618716
+    second: StandardFire_121
+  - first:
+      213: 5944613064502891349
+    second: StandardFire_122
+  - first:
+      213: -3004963617579249411
+    second: StandardFire_123
+  - first:
+      213: 5803821704562137525
+    second: StandardFire_124
+  - first:
+      213: 7786291718310990454
+    second: StandardFire_125
+  - first:
+      213: 1469486409667828541
+    second: StandardFire_126
+  - first:
+      213: -7821322726432415147
+    second: StandardFire_127
+  - first:
+      213: -4419612291807835998
+    second: StandardFire_128
+  - first:
+      213: -614798700357823233
+    second: StandardFire_129
+  - first:
+      213: -3043474681979132707
+    second: StandardFire_130
+  - first:
+      213: 7479428899158413921
+    second: StandardFire_131
+  - first:
+      213: -7018257768181239139
+    second: StandardFire_132
+  - first:
+      213: -7063351279318412594
+    second: StandardFire_133
+  - first:
+      213: -5230414762771516360
+    second: StandardFire_134
+  - first:
+      213: 1900313168976180237
+    second: StandardFire_135
+  - first:
+      213: 7443449997293995565
+    second: StandardFire_136
+  - first:
+      213: -7145511421251742950
+    second: StandardFire_137
+  - first:
+      213: 2218850819275076583
+    second: StandardFire_138
+  - first:
+      213: -5191271405240277702
+    second: StandardFire_139
+  - first:
+      213: 7935351546079340783
+    second: StandardFire_140
+  - first:
+      213: 7244449696304734607
+    second: StandardFire_141
+  - first:
+      213: 7779314718448561773
+    second: StandardFire_142
+  - first:
+      213: -1211289639911532471
+    second: StandardFire_143
+  - first:
+      213: -8886640163380091970
+    second: StandardFire_144
+  - first:
+      213: -4103388293243740482
+    second: StandardFire_145
+  - first:
+      213: 3669413347534634082
+    second: StandardFire_146
+  - first:
+      213: 5875267834547752823
+    second: StandardFire_147
+  - first:
+      213: -3819587394613939135
+    second: StandardFire_148
+  - first:
+      213: 6364078601327399486
+    second: StandardFire_149
+  - first:
+      213: 5576079618212822374
+    second: StandardFire_150
+  - first:
+      213: 8771099018017621020
+    second: StandardFire_151
+  - first:
+      213: 6552483109075380153
+    second: StandardFire_152
+  - first:
+      213: -2223733929356363600
+    second: StandardFire_153
+  - first:
+      213: -5952561116999716208
+    second: StandardFire_154
+  - first:
+      213: -3907691403742812267
+    second: StandardFire_155
+  - first:
+      213: -669427153490510976
+    second: StandardFire_156
+  - first:
+      213: -2542063698226209956
+    second: StandardFire_157
+  - first:
+      213: -853140014034090214
+    second: StandardFire_158
+  - first:
+      213: 1619701544388705064
+    second: StandardFire_159
+  - first:
+      213: -3497970643554727921
+    second: StandardFire_160
+  - first:
+      213: 7392612206464302974
+    second: StandardFire_161
+  - first:
+      213: -7187592424976867483
+    second: StandardFire_162
+  - first:
+      213: -8788711470268285231
+    second: StandardFire_163
+  - first:
+      213: 8795591520298675989
+    second: StandardFire_164
+  - first:
+      213: 4895845597798406067
+    second: StandardFire_165
+  - first:
+      213: 3122480083838929054
+    second: StandardFire_166
+  - first:
+      213: 628857438576519180
+    second: StandardFire_167
+  - first:
+      213: 4080816347572292819
+    second: StandardFire_168
+  - first:
+      213: 3966151320369417637
+    second: StandardFire_169
+  - first:
+      213: -7179576505356650820
+    second: StandardFire_170
+  - first:
+      213: 5644226143813691663
+    second: StandardFire_171
+  - first:
+      213: 3238418279675018865
+    second: StandardFire_172
+  - first:
+      213: 1495960835566692667
+    second: StandardFire_173
+  - first:
+      213: 3777803813430801174
+    second: StandardFire_174
+  - first:
+      213: -676803801326629679
+    second: StandardFire_175
+  - first:
+      213: -623253415281675299
+    second: StandardFire_176
+  - first:
+      213: 4036439701328120422
+    second: StandardFire_177
+  - first:
+      213: 6350613543556557997
+    second: StandardFire_178
+  - first:
+      213: 5556427914470435271
+    second: StandardFire_179
+  - first:
+      213: 3827464640005222727
+    second: StandardFire_180
+  - first:
+      213: 2168901770654634828
+    second: StandardFire_181
+  - first:
+      213: -1546924322471232338
+    second: StandardFire_182
+  - first:
+      213: -7736097065409731596
+    second: StandardFire_183
+  - first:
+      213: 1546031743259990280
+    second: StandardFire_184
+  - first:
+      213: -790317763392046344
+    second: StandardFire_185
+  - first:
+      213: -2105735565701498011
+    second: StandardFire_186
+  - first:
+      213: -163404213693438109
+    second: StandardFire_187
+  - first:
+      213: -303273287318483329
+    second: StandardFire_188
+  - first:
+      213: 3678928002418862277
+    second: StandardFire_189
+  - first:
+      213: -2803244228916268735
+    second: StandardFire_190
+  - first:
+      213: 646785829570184166
+    second: StandardFire_191
+  - first:
+      213: -6152797982515030120
+    second: StandardFire_192
+  - first:
+      213: 8442570666149107080
+    second: StandardFire_193
+  - first:
+      213: 3228861841820021393
+    second: StandardFire_194
+  - first:
+      213: 5603165211351194835
+    second: StandardFire_195
+  - first:
+      213: 2184750068466547040
+    second: StandardFire_196
+  - first:
+      213: 6935118470836797829
+    second: StandardFire_197
+  - first:
+      213: -4585160114412934864
+    second: StandardFire_198
+  - first:
+      213: 6751257202929031329
+    second: StandardFire_199
+  - first:
+      213: 3314778582295545638
+    second: StandardFire_200
+  - first:
+      213: -2147961916782738702
+    second: StandardFire_201
+  - first:
+      213: -7542204383175679237
+    second: StandardFire_202
+  - first:
+      213: 5429313213221013895
+    second: StandardFire_203
+  - first:
+      213: 7201052019779812648
+    second: StandardFire_204
+  - first:
+      213: -8323062845659875815
+    second: StandardFire_205
+  - first:
+      213: -632299413890393824
+    second: StandardFire_206
+  - first:
+      213: 6500880029487103739
+    second: StandardFire_207
+  - first:
+      213: 2580262094733596699
+    second: StandardFire_208
+  - first:
+      213: -4992261790960781096
+    second: StandardFire_209
+  - first:
+      213: 8341141783085568587
+    second: StandardFire_210
+  - first:
+      213: 5235375592323142067
+    second: StandardFire_211
+  - first:
+      213: -7619694072497895986
+    second: StandardFire_212
+  - first:
+      213: -5952868730734690550
+    second: StandardFire_213
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StandardFire_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394c757f1e7fe0070800000000000000
+      internalID: 8074663731811304595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_1
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1210
+        width: 69
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc3e42e027030150800000000000000
+      internalID: 5837517379819420871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_2
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1211
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e566e339959b4b750800000000000000
+      internalID: 6319879971481216606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_3
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1181
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f7364011db52410800000000000000
+      internalID: 1451774335682576240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_4
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1156
+        width: 57
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4574c4948296c70800000000000000
+      internalID: 8964740828535149810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_5
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1197
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f774d80a7b61d00800000000000000
+      internalID: 943143072173621066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_6
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1199
+        width: 52
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7049cb133dd4360800000000000000
+      internalID: 7155607593532262310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_7
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 1222
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ab3af77cd37c2c0800000000000000
+      internalID: -4411489382936888725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_8
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 1211
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebb1cdd6293449d0800000000000000
+      internalID: -2791043029970863132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_9
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1189
+        width: 15
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf990e692aa685450800000000000000
+      internalID: 6077724943685032444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_10
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1173
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3985611416cfa40800000000000000
+      internalID: 5403300585113424833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_11
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1193
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36209f6bd1fb317f0800000000000000
+      internalID: -642960187439119773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_12
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1146
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70f8a79e1959ad10800000000000000
+      internalID: 2137337486092333179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_13
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1173
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9690f7d68913b9610800000000000000
+      internalID: 1628950220966398313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_14
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1142
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7beaaef77f4b4a1b0800000000000000
+      internalID: -5646189057719750985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_15
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1189
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69fad2625c52452c0800000000000000
+      internalID: -4443885403628523626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_16
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1175
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b657a991be2ad80800000000000000
+      internalID: -8240765872936490194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_17
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1178
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72436408505025fd0800000000000000
+      internalID: -2354814133976288217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_18
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 1156
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e917af2d1490f0ca0800000000000000
+      internalID: -6048605596218134114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_19
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1157
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84951e46e5600d360800000000000000
+      internalID: 7192255607399864648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_20
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1151
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f86c063bfcc6df0800000000000000
+      internalID: -185545115299311801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_21
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1164
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a250176bee60313e0800000000000000
+      internalID: -2084314580209564374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_22
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1193
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86b51649f6e7fe80800000000000000
+      internalID: -8144787442779179378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_23
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1151
+        width: 27
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79df0c3e57c94790800000000000000
+      internalID: -7545280493134030470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_24
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1140
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4d61657caea5360800000000000000
+      internalID: 7159292699522553015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_25
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1110
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871d61a46dcec22a0800000000000000
+      internalID: -6760768535479791240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_26
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 1042
+        width: 49
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6194e8128cb859a0800000000000000
+      internalID: -6244033616399789717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_27
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1074
+        width: 46
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ac0005287d10f40800000000000000
+      internalID: 5693068358660966946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_28
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1024
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de94d16049ce1430800000000000000
+      internalID: 3755660417629986515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_29
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1034
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9f8dc700becb840800000000000000
+      internalID: 5241322453679536606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_30
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1054
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf4e002ad4f91e70800000000000000
+      internalID: 9086562940874543067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_31
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1030
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9956b7d6044652f20800000000000000
+      internalID: 3397231721798395289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_32
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1036
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca46dd4f4ef9c3520800000000000000
+      internalID: 2683195283715482796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_33
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1036
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f316127531c9ad0800000000000000
+      internalID: -2694257212131295480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_34
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 1024
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5921ff9ec84311d00800000000000000
+      internalID: 941591576923017877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_35
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1026
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a41112a5097d000800000000000000
+      internalID: 60675836769028634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_36
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1017
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52dde85d8c297fc00800000000000000
+      internalID: 934376838976691493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_37
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 996
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff294d9f1297170f0800000000000000
+      internalID: -1120981645406203137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_38
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1004
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe3425172d136a00800000000000000
+      internalID: 748474016769261243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_39
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 924
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa042894d67ffbb0800000000000000
+      internalID: -4900067214098167045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_40
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 943
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0595fe44f539e280800000000000000
+      internalID: -9013613855792327409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_41
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 948
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ae5ff11d361a230800000000000000
+      internalID: 3648306922982337094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_42
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 929
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cdf8f3a98b09fb0800000000000000
+      internalID: -4643008243188114360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_43
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 891
+        width: 79
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034da05116eb18770800000000000000
+      internalID: 8611373286683235376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_44
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 938
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f880750de1fe520800000000000000
+      internalID: 2733437378999389986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_45
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 936
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0eee579bdb4ee40800000000000000
+      internalID: 5684877233893597372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_46
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 931
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6377fb9c800d23c40800000000000000
+      internalID: 5490679631881140022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_47
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 914
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b096101a51c3372d0800000000000000
+      internalID: -3282213639829755637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_48
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 923
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9772e43a11fc36470800000000000000
+      internalID: 8386774605755197305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_49
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 921
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12921adbce1e7f260800000000000000
+      internalID: 7131416941874456865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_50
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 905
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b38c6b438cef820800000000000000
+      internalID: 2954018534332054305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_51
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 875
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433d4d2670cd70220800000000000000
+      internalID: 2452170446407521076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_52
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 794
+        width: 89
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e603e2320ff6ef0800000000000000
+      internalID: -112607431771525536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_53
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 891
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5e779461c4df290800000000000000
+      internalID: -7855038516458691125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_54
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 853
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12dd26175abf89050800000000000000
+      internalID: 5807668407484734753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_55
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 873
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04af868b5e54eb30800000000000000
+      internalID: 4315678090120373260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_56
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 866
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b4998382630bd30800000000000000
+      internalID: 4445112378590841697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_57
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 873
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fdd0e782318a080800000000000000
+      internalID: -9176063176132927617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_58
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 837
+        width: 63
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6c29068fce0c620800000000000000
+      internalID: 2792492320485983931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_59
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 875
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905c5dd4568823fc0800000000000000
+      internalID: -3516598390344006391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_60
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 861
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625a3de5836aea180800000000000000
+      internalID: -9102155035829885658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_61
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 858
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a8a2da91c6ea260800000000000000
+      internalID: 7110739719199820298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_62
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 859
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888d8a0c55d224d50800000000000000
+      internalID: 6719983440317962376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_63
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 859
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5386cfe6fdeee6f0800000000000000
+      internalID: -653323251081641123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_64
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 839
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe1d0463171b8bb0800000000000000
+      internalID: -4932823594803847425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_65
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 847
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66162ad0f6f6628e0800000000000000
+      internalID: -1718563685034466970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_66
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 842
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9fe44910e690200800000000000000
+      internalID: 146769415928478141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_67
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 832
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ba74a85da329450800000000000000
+      internalID: 6093997934608100161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_68
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 779
+        width: 22
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf61a448c4f79fa0800000000000000
+      internalID: -5793893254606786597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_69
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 829
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f84578de1fe363a0800000000000000
+      internalID: -6673227307073320717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_70
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 815
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe7f3dbc2a9377c0800000000000000
+      internalID: -4074743720895873349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_71
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 817
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212fc42b80f7c4ac0800000000000000
+      internalID: -3869578304490245614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_72
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 827
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f8bbd15e5a85750800000000000000
+      internalID: 6293962882715193225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_73
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 815
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241a404bad6f638c0800000000000000
+      internalID: -4019754198198083262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_74
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 733
+        width: 71
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b45d88d02195be0800000000000000
+      internalID: -1488138352529683606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 751
+        width: 47
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08a93025cbf43450800000000000000
+      internalID: 6067751422042679306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_76
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 791
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c0021c063303c00800000000000000
+      internalID: 878258417987226765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_77
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 794
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b2b5c57d5eec6f0800000000000000
+      internalID: -662339382046676114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_78
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 761
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72ae7abdda6316a0800000000000000
+      internalID: -6479717938306833798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_79
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 758
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c44b186a2c88670800000000000000
+      internalID: 8541290713704582148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_80
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 720
+        width: 65
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74580b2894924ff60800000000000000
+      internalID: 8067118228229358919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_81
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 728
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0d6d008014876e0800000000000000
+      internalID: -1839648945151225679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_82
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 774
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c7be74234348540800000000000000
+      internalID: 5009186076102458382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_83
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 763
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cae8e1f76846800800000000000000
+      internalID: 604756130506124308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_84
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 747
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c1076d0586c7060800000000000000
+      internalID: 6952546621157547018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_85
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 744
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e682b9fedb69790800000000000000
+      internalID: -7523617290677883358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_86
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 730
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a35b2639108540a0800000000000000
+      internalID: -6897966408476699736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_87
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 724
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d0ad007669407c0800000000000000
+      internalID: -4105991591114961658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_88
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 714
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231b1e4119b3746e0800000000000000
+      internalID: -1853447227333037774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_89
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 686
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac48c7907818ae480800000000000000
+      internalID: -8869134099173047094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_90
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 709
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08904654a820e2a00800000000000000
+      internalID: 733526582200895872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_91
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 660
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf29c063dddbc5430800000000000000
+      internalID: 3773099345621848827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_92
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 674
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739dd1d7294552060800000000000000
+      internalID: 6928036589920442679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_93
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 680
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cfb67444d74cbd0800000000000000
+      internalID: -2610824151758537723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_94
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 676
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d8b7212ac1bfb40800000000000000
+      internalID: 5475001254419336524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_95
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 642
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbcd5dd10a98af50800000000000000
+      internalID: 6892928562490100670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_96
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 669
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b6d8e869d9a3e90800000000000000
+      internalID: -7045145397105431665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_97
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 648
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e639d20cbd462f0800000000000000
+      internalID: -980417200415084954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_98
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 620
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed8d95b4fe9cf6f0800000000000000
+      internalID: -649469472391983646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_99
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 640
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18695064bc1da880800000000000000
+      internalID: -8598184552544245732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_100
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 642
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceca05e8577e0cdf0800000000000000
+      internalID: -161875094500496148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_101
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 642
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a996aec0d2df2f0800000000000000
+      internalID: -937543613927548406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_102
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 592
+        width: 29
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c858607a64b1e3700800000000000000
+      internalID: 521884597085439372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_103
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 624
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4367f9712ed5b09b0800000000000000
+      internalID: -5112889726308747724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_104
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 600
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ace28134e1e82450800000000000000
+      internalID: 6064345268453829793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_105
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 610
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e975ef3b058b2e800800000000000000
+      internalID: 640276753796716446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_106
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 610
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5621db395b5b239c0800000000000000
+      internalID: -3948894131778153883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_107
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 602
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5311749a47f9d60800000000000000
+      internalID: 7899160541821744608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_108
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 559
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6411d7ceb0f94370800000000000000
+      internalID: 8307435689848411245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_109
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 554
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6133554045fb7e4b0800000000000000
+      internalID: -5411146059691511018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_110
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 554
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e720236aa759cd830800000000000000
+      internalID: 4097314115007152766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_111
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 562
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0947d2ab3a9f3c5d0800000000000000
+      internalID: -3043314441573796720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_112
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 542
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf94b4cabde408d40800000000000000
+      internalID: 5584550243334834684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_113
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 540
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea389e0c70e3a060800000000000000
+      internalID: 6963656272270342886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_114
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 551
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3029f4a4b518ff900800000000000000
+      internalID: 720436694491304451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_115
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 488
+        width: 55
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c6165ef8104eec0800000000000000
+      internalID: -3538701689666048913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_116
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 530
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a725c5b49d5942e50800000000000000
+      internalID: 6783711699231593082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_117
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 532
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bfdf3d054cd1150800000000000000
+      internalID: 5845043742829837146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_118
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 536
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cb5dd8c9baecb60800000000000000
+      internalID: 7768335096143526962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_119
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 529
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133cd6923e169b780800000000000000
+      internalID: -8666788379617279183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 503
+        width: 5
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7d46952c0013680800000000000000
+      internalID: -8777233364044949561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_121
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 497
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c967b2c9141a1a150800000000000000
+      internalID: 5882159891487618716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_122
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 512
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55357d416128f7250800000000000000
+      internalID: 5944613064502891349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_123
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 467
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df05733c2893c46d0800000000000000
+      internalID: -3004963617579249411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_124
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 489
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9d02027115b8050800000000000000
+      internalID: 5803821704562137525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_125
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 453
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6721e7370177e0c60800000000000000
+      internalID: 7786291718310990454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_126
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 465
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bd38a9a1aa46410800000000000000
+      internalID: 1469486409667828541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_127
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 448
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5526e416b64157390800000000000000
+      internalID: -7821322726432415147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_128
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 465
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a808d569026aa2c0800000000000000
+      internalID: -4419612291807835998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_129
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 417
+        width: 9
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4dcc0e6dbc777f0800000000000000
+      internalID: -614798700357823233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_130
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 424
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd42db9d6e763c5d0800000000000000
+      internalID: -3043474681979132707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_131
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 438
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162d021c4f44cc760800000000000000
+      internalID: 7479428899158413921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_132
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 425
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d927e618eb32a9e90800000000000000
+      internalID: -7018257768181239139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_133
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 359
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2dc684f6fe9fd90800000000000000
+      internalID: -7063351279318412594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_134
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 393
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8347b053c75d967b0800000000000000
+      internalID: -5230414762771516360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_135
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 369
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0472d642c44f5a10800000000000000
+      internalID: 1900313168976180237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_136
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 345
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d264710e5527c4760800000000000000
+      internalID: 7443449997293995565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_137
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 312
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a131bcd883b06dc90800000000000000
+      internalID: -7145511421251742950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_138
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 337
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3b97c6011face10800000000000000
+      internalID: 2218850819275076583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_139
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 318
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35a2065926e4f7b0800000000000000
+      internalID: -5191271405240277702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_140
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 304
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8e7e71038002e60800000000000000
+      internalID: 7935351546079340783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_141
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 302
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f812e65bd94798460800000000000000
+      internalID: 7244449696304734607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_142
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 293
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e2815158da5fb60800000000000000
+      internalID: 7779314718448561773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_143
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 256
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94856fc7d72a03fe0800000000000000
+      internalID: -1211289639911532471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_144
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 239
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3a207dadf4ca480800000000000000
+      internalID: -8886640163380091970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_145
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 158
+        width: 62
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebed5b58616dd07c0800000000000000
+      internalID: -4103388293243740482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_146
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 190
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26cf0e98fff5ce230800000000000000
+      internalID: 3669413347534634082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_147
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 204
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f4f7e87f4298150800000000000000
+      internalID: 5875267834547752823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_148
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 212
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144f97b60891efac0800000000000000
+      internalID: -3819587394613939135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_149
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 200
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32d8c205cfb15850800000000000000
+      internalID: 6364078601327399486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_150
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 192
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66dfed29ed6326d40800000000000000
+      internalID: 5576079618212822374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_151
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 200
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14c7bae51439b970800000000000000
+      internalID: 8771099018017621020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_152
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 176
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b76f21dba81fea50800000000000000
+      internalID: 6552483109075380153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_153
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 176
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8fab9e5c5b321e0800000000000000
+      internalID: -2223733929356363600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_154
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 166
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092fd6db331446da0800000000000000
+      internalID: -5952561116999716208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_155
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 176
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597ef044f5715c9c0800000000000000
+      internalID: -3907691403742812267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_156
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 178
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b7239fc87b5b6f0800000000000000
+      internalID: -669427153490510976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_157
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 176
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b9fcee886c8bcd0800000000000000
+      internalID: -2542063698226209956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_158
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 181
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1783d76da90924f0800000000000000
+      internalID: -853140014034090214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_159
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 144
+        width: 49
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bb07b19f55a7610800000000000000
+      internalID: 1619701544388705064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_160
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 140
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f080d249b36b47fc0800000000000000
+      internalID: -3497970643554727921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_161
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 166
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f758052a5d79660800000000000000
+      internalID: 7392612206464302974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_162
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 144
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f17fe55ca804c90800000000000000
+      internalID: -7187592424976867483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_163
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 130
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1def14d7b79380680800000000000000
+      internalID: -8788711470268285231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_164
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 158
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f27dcf2e7301a70800000000000000
+      internalID: 8795591520298675989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_165
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 160
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b71fe3c1a981f340800000000000000
+      internalID: 4895845597798406067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_166
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 160
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e988377b717455b20800000000000000
+      internalID: 3122480083838929054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_167
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 145
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0827b032862ab800800000000000000
+      internalID: 628857438576519180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_168
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 150
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc47a6d8d8f1a830800000000000000
+      internalID: 4080816347572292819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_169
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 134
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adc010cc999a0730800000000000000
+      internalID: 3966151320369417637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_170
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 109
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6f97815350d5c90800000000000000
+      internalID: -7179576505356650820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_171
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 115
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09ecfdf5c1545e40800000000000000
+      internalID: 5644226143813691663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_172
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 119
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e392a744c21fc20800000000000000
+      internalID: 3238418279675018865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_173
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 134
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3969d93478b2c410800000000000000
+      internalID: 1495960835566692667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_174
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 134
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613b8aa7d847d6430800000000000000
+      internalID: 3777803813430801174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_175
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 95
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dcca4f47828b96f0800000000000000
+      internalID: -676803801326629679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_176
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 106
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd336192252c957f0800000000000000
+      internalID: -623253415281675299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_177
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 111
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a42fab580540830800000000000000
+      internalID: 4036439701328120422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_178
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 108
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac2971fe59e12850800000000000000
+      internalID: 6350613543556557997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_179
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 93
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9231ebfb56c1d40800000000000000
+      internalID: 5556427914470435271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_180
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 119
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74131e1bfc2ed1530800000000000000
+      internalID: 3827464640005222727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_181
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 119
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43d5984bac791e10800000000000000
+      internalID: 2168901770654634828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_182
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 106
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacb0b05688388ae0800000000000000
+      internalID: -1546924322471232338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_183
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 112
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3af44e4bcd3a490800000000000000
+      internalID: -7736097065409731596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_184
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 93
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8095d74edab947510800000000000000
+      internalID: 1546031743259990280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_185
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 107
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8faf5557e2a3805f0800000000000000
+      internalID: -790317763392046344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_186
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 95
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bb47fd8ace6c2e0800000000000000
+      internalID: -2105735565701498011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_187
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 77
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3672000cbb87bbdf0800000000000000
+      internalID: -163404213693438109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_188
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 83
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e448f4d8e8acbf0800000000000000
+      internalID: -303273287318483329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_189
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 79
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8e962c68d2e0330800000000000000
+      internalID: 3678928002418862277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_190
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 79
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14138ccd930e819d0800000000000000
+      internalID: -2803244228916268735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_191
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 82
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e389410948d9f800800000000000000
+      internalID: 646785829570184166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_192
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 85
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897937575dedc9aa0800000000000000
+      internalID: -6152797982515030120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_193
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 79
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88553fa4a490a2570800000000000000
+      internalID: 8442570666149107080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_194
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 72
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192fe76ecb83fcc20800000000000000
+      internalID: 3228861841820021393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_195
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 71
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc1a68a21172cd40800000000000000
+      internalID: 5603165211351194835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_196
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 65
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06975f9ac9ac15e10800000000000000
+      internalID: 2184750068466547040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_197
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 43
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5814a71618d7e3060800000000000000
+      internalID: 6935118470836797829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_198
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 55
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039a02e4b2d3e50c0800000000000000
+      internalID: -4585160114412934864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_199
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 43
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8d1e708a841bd50800000000000000
+      internalID: 6751257202929031329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_200
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 45
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6278cc2ee85700e20800000000000000
+      internalID: 3314778582295545638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_201
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 55
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2091f5408e032e0800000000000000
+      internalID: -2147961916782738702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_202
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 37
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf26b65e215b45790800000000000000
+      internalID: -7542204383175679237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_203
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 36
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7898f580a9bc85b40800000000000000
+      internalID: 5429313213221013895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_204
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 39
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82db510c8a64fe360800000000000000
+      internalID: 7201052019779812648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_205
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 41
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916f039707a8e7c80800000000000000
+      internalID: -8323062845659875815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_206
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 23
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029106b780f9937f0800000000000000
+      internalID: -632299413890393824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_207
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 40
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe720591f3c73a50800000000000000
+      internalID: 6500880029487103739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_208
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 15
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18500054beeec320800000000000000
+      internalID: 2580262094733596699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_209
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 15
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8f60ce95ce7bab0800000000000000
+      internalID: -4992261790960781096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_210
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 9
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42dbf92240b1c370800000000000000
+      internalID: 8341141783085568587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_211
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 23
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1db2eec5ac7a840800000000000000
+      internalID: 5235375592323142067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_212
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 17
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec50d97ac98614690800000000000000
+      internalID: -7619694072497895986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardFire_213
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 9
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f3706dd69236da0800000000000000
+      internalID: -5952868730734690550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StandardFire_0: 8074663731811304595
+      StandardFire_1: 5837517379819420871
+      StandardFire_10: 5403300585113424833
+      StandardFire_100: -161875094500496148
+      StandardFire_101: -937543613927548406
+      StandardFire_102: 521884597085439372
+      StandardFire_103: -5112889726308747724
+      StandardFire_104: 6064345268453829793
+      StandardFire_105: 640276753796716446
+      StandardFire_106: -3948894131778153883
+      StandardFire_107: 7899160541821744608
+      StandardFire_108: 8307435689848411245
+      StandardFire_109: -5411146059691511018
+      StandardFire_11: -642960187439119773
+      StandardFire_110: 4097314115007152766
+      StandardFire_111: -3043314441573796720
+      StandardFire_112: 5584550243334834684
+      StandardFire_113: 6963656272270342886
+      StandardFire_114: 720436694491304451
+      StandardFire_115: -3538701689666048913
+      StandardFire_116: 6783711699231593082
+      StandardFire_117: 5845043742829837146
+      StandardFire_118: 7768335096143526962
+      StandardFire_119: -8666788379617279183
+      StandardFire_12: 2137337486092333179
+      StandardFire_120: -8777233364044949561
+      StandardFire_121: 5882159891487618716
+      StandardFire_122: 5944613064502891349
+      StandardFire_123: -3004963617579249411
+      StandardFire_124: 5803821704562137525
+      StandardFire_125: 7786291718310990454
+      StandardFire_126: 1469486409667828541
+      StandardFire_127: -7821322726432415147
+      StandardFire_128: -4419612291807835998
+      StandardFire_129: -614798700357823233
+      StandardFire_13: 1628950220966398313
+      StandardFire_130: -3043474681979132707
+      StandardFire_131: 7479428899158413921
+      StandardFire_132: -7018257768181239139
+      StandardFire_133: -7063351279318412594
+      StandardFire_134: -5230414762771516360
+      StandardFire_135: 1900313168976180237
+      StandardFire_136: 7443449997293995565
+      StandardFire_137: -7145511421251742950
+      StandardFire_138: 2218850819275076583
+      StandardFire_139: -5191271405240277702
+      StandardFire_14: -5646189057719750985
+      StandardFire_140: 7935351546079340783
+      StandardFire_141: 7244449696304734607
+      StandardFire_142: 7779314718448561773
+      StandardFire_143: -1211289639911532471
+      StandardFire_144: -8886640163380091970
+      StandardFire_145: -4103388293243740482
+      StandardFire_146: 3669413347534634082
+      StandardFire_147: 5875267834547752823
+      StandardFire_148: -3819587394613939135
+      StandardFire_149: 6364078601327399486
+      StandardFire_15: -4443885403628523626
+      StandardFire_150: 5576079618212822374
+      StandardFire_151: 8771099018017621020
+      StandardFire_152: 6552483109075380153
+      StandardFire_153: -2223733929356363600
+      StandardFire_154: -5952561116999716208
+      StandardFire_155: -3907691403742812267
+      StandardFire_156: -669427153490510976
+      StandardFire_157: -2542063698226209956
+      StandardFire_158: -853140014034090214
+      StandardFire_159: 1619701544388705064
+      StandardFire_16: -8240765872936490194
+      StandardFire_160: -3497970643554727921
+      StandardFire_161: 7392612206464302974
+      StandardFire_162: -7187592424976867483
+      StandardFire_163: -8788711470268285231
+      StandardFire_164: 8795591520298675989
+      StandardFire_165: 4895845597798406067
+      StandardFire_166: 3122480083838929054
+      StandardFire_167: 628857438576519180
+      StandardFire_168: 4080816347572292819
+      StandardFire_169: 3966151320369417637
+      StandardFire_17: -2354814133976288217
+      StandardFire_170: -7179576505356650820
+      StandardFire_171: 5644226143813691663
+      StandardFire_172: 3238418279675018865
+      StandardFire_173: 1495960835566692667
+      StandardFire_174: 3777803813430801174
+      StandardFire_175: -676803801326629679
+      StandardFire_176: -623253415281675299
+      StandardFire_177: 4036439701328120422
+      StandardFire_178: 6350613543556557997
+      StandardFire_179: 5556427914470435271
+      StandardFire_18: -6048605596218134114
+      StandardFire_180: 3827464640005222727
+      StandardFire_181: 2168901770654634828
+      StandardFire_182: -1546924322471232338
+      StandardFire_183: -7736097065409731596
+      StandardFire_184: 1546031743259990280
+      StandardFire_185: -790317763392046344
+      StandardFire_186: -2105735565701498011
+      StandardFire_187: -163404213693438109
+      StandardFire_188: -303273287318483329
+      StandardFire_189: 3678928002418862277
+      StandardFire_19: 7192255607399864648
+      StandardFire_190: -2803244228916268735
+      StandardFire_191: 646785829570184166
+      StandardFire_192: -6152797982515030120
+      StandardFire_193: 8442570666149107080
+      StandardFire_194: 3228861841820021393
+      StandardFire_195: 5603165211351194835
+      StandardFire_196: 2184750068466547040
+      StandardFire_197: 6935118470836797829
+      StandardFire_198: -4585160114412934864
+      StandardFire_199: 6751257202929031329
+      StandardFire_2: 6319879971481216606
+      StandardFire_20: -185545115299311801
+      StandardFire_200: 3314778582295545638
+      StandardFire_201: -2147961916782738702
+      StandardFire_202: -7542204383175679237
+      StandardFire_203: 5429313213221013895
+      StandardFire_204: 7201052019779812648
+      StandardFire_205: -8323062845659875815
+      StandardFire_206: -632299413890393824
+      StandardFire_207: 6500880029487103739
+      StandardFire_208: 2580262094733596699
+      StandardFire_209: -4992261790960781096
+      StandardFire_21: -2084314580209564374
+      StandardFire_210: 8341141783085568587
+      StandardFire_211: 5235375592323142067
+      StandardFire_212: -7619694072497895986
+      StandardFire_213: -5952868730734690550
+      StandardFire_22: -8144787442779179378
+      StandardFire_23: -7545280493134030470
+      StandardFire_24: 7159292699522553015
+      StandardFire_25: -6760768535479791240
+      StandardFire_26: -6244033616399789717
+      StandardFire_27: 5693068358660966946
+      StandardFire_28: 3755660417629986515
+      StandardFire_29: 5241322453679536606
+      StandardFire_3: 1451774335682576240
+      StandardFire_30: 9086562940874543067
+      StandardFire_31: 3397231721798395289
+      StandardFire_32: 2683195283715482796
+      StandardFire_33: -2694257212131295480
+      StandardFire_34: 941591576923017877
+      StandardFire_35: 60675836769028634
+      StandardFire_36: 934376838976691493
+      StandardFire_37: -1120981645406203137
+      StandardFire_38: 748474016769261243
+      StandardFire_39: -4900067214098167045
+      StandardFire_4: 8964740828535149810
+      StandardFire_40: -9013613855792327409
+      StandardFire_41: 3648306922982337094
+      StandardFire_42: -4643008243188114360
+      StandardFire_43: 8611373286683235376
+      StandardFire_44: 2733437378999389986
+      StandardFire_45: 5684877233893597372
+      StandardFire_46: 5490679631881140022
+      StandardFire_47: -3282213639829755637
+      StandardFire_48: 8386774605755197305
+      StandardFire_49: 7131416941874456865
+      StandardFire_5: 943143072173621066
+      StandardFire_50: 2954018534332054305
+      StandardFire_51: 2452170446407521076
+      StandardFire_52: -112607431771525536
+      StandardFire_53: -7855038516458691125
+      StandardFire_54: 5807668407484734753
+      StandardFire_55: 4315678090120373260
+      StandardFire_56: 4445112378590841697
+      StandardFire_57: -9176063176132927617
+      StandardFire_58: 2792492320485983931
+      StandardFire_59: -3516598390344006391
+      StandardFire_6: 7155607593532262310
+      StandardFire_60: -9102155035829885658
+      StandardFire_61: 7110739719199820298
+      StandardFire_62: 6719983440317962376
+      StandardFire_63: -653323251081641123
+      StandardFire_64: -4932823594803847425
+      StandardFire_65: -1718563685034466970
+      StandardFire_66: 146769415928478141
+      StandardFire_67: 6093997934608100161
+      StandardFire_68: -5793893254606786597
+      StandardFire_69: -6673227307073320717
+      StandardFire_7: -4411489382936888725
+      StandardFire_70: -4074743720895873349
+      StandardFire_71: -3869578304490245614
+      StandardFire_72: 6293962882715193225
+      StandardFire_73: -4019754198198083262
+      StandardFire_74: -1488138352529683606
+      StandardFire_75: 6067751422042679306
+      StandardFire_76: 878258417987226765
+      StandardFire_77: -662339382046676114
+      StandardFire_78: -6479717938306833798
+      StandardFire_79: 8541290713704582148
+      StandardFire_8: -2791043029970863132
+      StandardFire_80: 8067118228229358919
+      StandardFire_81: -1839648945151225679
+      StandardFire_82: 5009186076102458382
+      StandardFire_83: 604756130506124308
+      StandardFire_84: 6952546621157547018
+      StandardFire_85: -7523617290677883358
+      StandardFire_86: -6897966408476699736
+      StandardFire_87: -4105991591114961658
+      StandardFire_88: -1853447227333037774
+      StandardFire_89: -8869134099173047094
+      StandardFire_9: 6077724943685032444
+      StandardFire_90: 733526582200895872
+      StandardFire_91: 3773099345621848827
+      StandardFire_92: 6928036589920442679
+      StandardFire_93: -2610824151758537723
+      StandardFire_94: 5475001254419336524
+      StandardFire_95: 6892928562490100670
+      StandardFire_96: -7045145397105431665
+      StandardFire_97: -980417200415084954
+      StandardFire_98: -649469472391983646
+      StandardFire_99: -8598184552544245732
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

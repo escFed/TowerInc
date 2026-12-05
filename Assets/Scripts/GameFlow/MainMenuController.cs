@@ -1,15 +1,12 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 [DisallowMultipleComponent]
 public sealed class MainMenuController : MonoBehaviour
 {
     [SerializeField] private Button startButton;
-    [SerializeField] private string levelSceneName = "Level1";
 
     public Button StartButton => startButton;
-    public string LevelSceneName => levelSceneName;
 
     private void Awake()
     {
@@ -31,12 +28,6 @@ public sealed class MainMenuController : MonoBehaviour
 
     public void StartGame()
     {
-        if (!Application.CanStreamedLevelBeLoaded(levelSceneName))
-        {
-            Debug.LogError($"La escena '{levelSceneName}' no esta habilitada en Build Settings.", this);
-            return;
-        }
-
-        SceneManager.LoadScene(levelSceneName);
+        GameScenes.Load(GameScenes.StageSelector);
     }
 }

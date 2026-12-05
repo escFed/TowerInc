@@ -1,0 +1,3952 @@
+fileFormatVersion: 2
+guid: b4ba09c46e2a84a448c133b0fa693914
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4271851610936852383
+    second: ExplorerEnergy_0
+  - first:
+      213: 2898302706278721495
+    second: ExplorerEnergy_1
+  - first:
+      213: 939716656508604500
+    second: ExplorerEnergy_2
+  - first:
+      213: -2708947165865777026
+    second: ExplorerEnergy_3
+  - first:
+      213: -7925756501543413443
+    second: ExplorerEnergy_4
+  - first:
+      213: -6650149927879573119
+    second: ExplorerEnergy_5
+  - first:
+      213: -2336981761157811980
+    second: ExplorerEnergy_6
+  - first:
+      213: -2130837648625505591
+    second: ExplorerEnergy_7
+  - first:
+      213: 7492798804664648445
+    second: ExplorerEnergy_8
+  - first:
+      213: 3195948622901877664
+    second: ExplorerEnergy_9
+  - first:
+      213: 7546202932827937172
+    second: ExplorerEnergy_10
+  - first:
+      213: -2961619932369726811
+    second: ExplorerEnergy_11
+  - first:
+      213: -720937025133573514
+    second: ExplorerEnergy_12
+  - first:
+      213: -5849387541897278089
+    second: ExplorerEnergy_13
+  - first:
+      213: 1556464098242862004
+    second: ExplorerEnergy_14
+  - first:
+      213: 477593224639700835
+    second: ExplorerEnergy_15
+  - first:
+      213: 3169495081984037223
+    second: ExplorerEnergy_16
+  - first:
+      213: -9146872266821451656
+    second: ExplorerEnergy_17
+  - first:
+      213: 4337879713631303263
+    second: ExplorerEnergy_18
+  - first:
+      213: -874094119665796337
+    second: ExplorerEnergy_19
+  - first:
+      213: 8569234889523280265
+    second: ExplorerEnergy_20
+  - first:
+      213: -3807570723828701602
+    second: ExplorerEnergy_21
+  - first:
+      213: -2520247723997076598
+    second: ExplorerEnergy_22
+  - first:
+      213: -6543191600480677011
+    second: ExplorerEnergy_23
+  - first:
+      213: 3428865705465505186
+    second: ExplorerEnergy_24
+  - first:
+      213: 4000081189037243628
+    second: ExplorerEnergy_25
+  - first:
+      213: 6166990699667106605
+    second: ExplorerEnergy_26
+  - first:
+      213: -756841751074464677
+    second: ExplorerEnergy_27
+  - first:
+      213: -2525498912932582983
+    second: ExplorerEnergy_28
+  - first:
+      213: -5678142443306135622
+    second: ExplorerEnergy_29
+  - first:
+      213: -8059609005159888806
+    second: ExplorerEnergy_30
+  - first:
+      213: 2180830722338840130
+    second: ExplorerEnergy_31
+  - first:
+      213: 6687479024002341947
+    second: ExplorerEnergy_32
+  - first:
+      213: -6689628440947203190
+    second: ExplorerEnergy_33
+  - first:
+      213: -7415840501789730568
+    second: ExplorerEnergy_34
+  - first:
+      213: -3149851326806107863
+    second: ExplorerEnergy_35
+  - first:
+      213: -3691947977078708765
+    second: ExplorerEnergy_36
+  - first:
+      213: 7077632651436438732
+    second: ExplorerEnergy_37
+  - first:
+      213: 3470552548484078101
+    second: ExplorerEnergy_38
+  - first:
+      213: 8792112670739224602
+    second: ExplorerEnergy_39
+  - first:
+      213: 4306656281692095515
+    second: ExplorerEnergy_40
+  - first:
+      213: -1332826367695890776
+    second: ExplorerEnergy_41
+  - first:
+      213: 3707724057623573943
+    second: ExplorerEnergy_42
+  - first:
+      213: -3316767857929691170
+    second: ExplorerEnergy_43
+  - first:
+      213: -4397737675903901754
+    second: ExplorerEnergy_44
+  - first:
+      213: -7581622455604533335
+    second: ExplorerEnergy_45
+  - first:
+      213: -5723931226352669389
+    second: ExplorerEnergy_46
+  - first:
+      213: 6279788622417425899
+    second: ExplorerEnergy_47
+  - first:
+      213: 2783410835271611365
+    second: ExplorerEnergy_48
+  - first:
+      213: 808593266323034271
+    second: ExplorerEnergy_49
+  - first:
+      213: -3478710352789701105
+    second: ExplorerEnergy_50
+  - first:
+      213: 2973377485093520540
+    second: ExplorerEnergy_51
+  - first:
+      213: 8892972019247572199
+    second: ExplorerEnergy_52
+  - first:
+      213: 1380895831665407939
+    second: ExplorerEnergy_53
+  - first:
+      213: 3198234852772336579
+    second: ExplorerEnergy_54
+  - first:
+      213: -6629242297277330855
+    second: ExplorerEnergy_55
+  - first:
+      213: -8636727061338460107
+    second: ExplorerEnergy_56
+  - first:
+      213: -6056845256971874104
+    second: ExplorerEnergy_57
+  - first:
+      213: 3422077791603302338
+    second: ExplorerEnergy_58
+  - first:
+      213: 6885150280214710
+    second: ExplorerEnergy_59
+  - first:
+      213: -1614471670080496008
+    second: ExplorerEnergy_60
+  - first:
+      213: 822315091763025625
+    second: ExplorerEnergy_61
+  - first:
+      213: -7534959174558327894
+    second: ExplorerEnergy_62
+  - first:
+      213: 5484765879910986564
+    second: ExplorerEnergy_63
+  - first:
+      213: -1336963441551495193
+    second: ExplorerEnergy_64
+  - first:
+      213: 735672493350081241
+    second: ExplorerEnergy_65
+  - first:
+      213: 2897798853627384311
+    second: ExplorerEnergy_66
+  - first:
+      213: -6587973110345686218
+    second: ExplorerEnergy_67
+  - first:
+      213: -3143287253241529530
+    second: ExplorerEnergy_68
+  - first:
+      213: 3652976271484030106
+    second: ExplorerEnergy_69
+  - first:
+      213: -1737876792204059154
+    second: ExplorerEnergy_70
+  - first:
+      213: 5059113659647228538
+    second: ExplorerEnergy_71
+  - first:
+      213: -8031757310927971118
+    second: ExplorerEnergy_72
+  - first:
+      213: -4383458543231578798
+    second: ExplorerEnergy_73
+  - first:
+      213: 2451226878473552528
+    second: ExplorerEnergy_74
+  - first:
+      213: 2633893760821122898
+    second: ExplorerEnergy_75
+  - first:
+      213: 5190440959528132032
+    second: ExplorerEnergy_76
+  - first:
+      213: -8759332791903950235
+    second: ExplorerEnergy_77
+  - first:
+      213: 7528904084254302891
+    second: ExplorerEnergy_78
+  - first:
+      213: 3594881913115950172
+    second: ExplorerEnergy_79
+  - first:
+      213: 6049476874213362963
+    second: ExplorerEnergy_80
+  - first:
+      213: -5269493280746607077
+    second: ExplorerEnergy_81
+  - first:
+      213: 3177624142844597509
+    second: ExplorerEnergy_82
+  - first:
+      213: 8368367152360006181
+    second: ExplorerEnergy_83
+  - first:
+      213: -6771060203308185173
+    second: ExplorerEnergy_84
+  - first:
+      213: -7806149567237256413
+    second: ExplorerEnergy_85
+  - first:
+      213: 1646267220223549327
+    second: ExplorerEnergy_86
+  - first:
+      213: 8632775012608872252
+    second: ExplorerEnergy_87
+  - first:
+      213: -3653422066047026993
+    second: ExplorerEnergy_88
+  - first:
+      213: -8225064640120954789
+    second: ExplorerEnergy_89
+  - first:
+      213: 9146696700553447541
+    second: ExplorerEnergy_90
+  - first:
+      213: -6246531776910370567
+    second: ExplorerEnergy_91
+  - first:
+      213: -4876828659628537153
+    second: ExplorerEnergy_92
+  - first:
+      213: 4594991240503945780
+    second: ExplorerEnergy_93
+  - first:
+      213: -8265439528546725657
+    second: ExplorerEnergy_94
+  - first:
+      213: 3369596931234885778
+    second: ExplorerEnergy_95
+  - first:
+      213: 8356916140034733206
+    second: ExplorerEnergy_96
+  - first:
+      213: 3226673807452549571
+    second: ExplorerEnergy_97
+  - first:
+      213: 5909762904109350654
+    second: ExplorerEnergy_98
+  - first:
+      213: 7907697361272455391
+    second: ExplorerEnergy_99
+  - first:
+      213: 275500161352778091
+    second: ExplorerEnergy_100
+  - first:
+      213: -2907625822461089426
+    second: ExplorerEnergy_101
+  - first:
+      213: -7236090831965001694
+    second: ExplorerEnergy_102
+  - first:
+      213: -7629127535090899873
+    second: ExplorerEnergy_103
+  - first:
+      213: -500817908868042334
+    second: ExplorerEnergy_104
+  - first:
+      213: -9079518099986614618
+    second: ExplorerEnergy_105
+  - first:
+      213: 3836358621454854670
+    second: ExplorerEnergy_106
+  - first:
+      213: 1895288572519422807
+    second: ExplorerEnergy_107
+  - first:
+      213: 3275043507663510033
+    second: ExplorerEnergy_108
+  - first:
+      213: 5381728637014926819
+    second: ExplorerEnergy_109
+  - first:
+      213: 6475484535358671543
+    second: ExplorerEnergy_110
+  - first:
+      213: -7779319830357082375
+    second: ExplorerEnergy_111
+  - first:
+      213: -7731618805286928129
+    second: ExplorerEnergy_112
+  - first:
+      213: -5682261570588779811
+    second: ExplorerEnergy_113
+  - first:
+      213: -1299460674574517625
+    second: ExplorerEnergy_114
+  - first:
+      213: -3869510562996721871
+    second: ExplorerEnergy_115
+  - first:
+      213: 2266660118154197582
+    second: ExplorerEnergy_116
+  - first:
+      213: -4233567739616475644
+    second: ExplorerEnergy_117
+  - first:
+      213: -1207902752985668579
+    second: ExplorerEnergy_118
+  - first:
+      213: 5029298552776190588
+    second: ExplorerEnergy_119
+  - first:
+      213: 5871686876812748527
+    second: ExplorerEnergy_120
+  - first:
+      213: -7091155524203527686
+    second: ExplorerEnergy_121
+  - first:
+      213: 9115179275179566216
+    second: ExplorerEnergy_122
+  - first:
+      213: 8208929041013708693
+    second: ExplorerEnergy_123
+  - first:
+      213: 5706152648103590178
+    second: ExplorerEnergy_124
+  - first:
+      213: 414807502391226455
+    second: ExplorerEnergy_125
+  - first:
+      213: 2086745742839578445
+    second: ExplorerEnergy_126
+  - first:
+      213: -4182969042063248100
+    second: ExplorerEnergy_127
+  - first:
+      213: 4364588967896357336
+    second: ExplorerEnergy_128
+  - first:
+      213: -6072066565349618774
+    second: ExplorerEnergy_129
+  - first:
+      213: 6173390454184997796
+    second: ExplorerEnergy_130
+  - first:
+      213: 22647571948000443
+    second: ExplorerEnergy_131
+  - first:
+      213: -7117420760865252186
+    second: ExplorerEnergy_132
+  - first:
+      213: -6877045908452228120
+    second: ExplorerEnergy_133
+  - first:
+      213: 7614057847139149687
+    second: ExplorerEnergy_134
+  - first:
+      213: -8336050300842849246
+    second: ExplorerEnergy_135
+  - first:
+      213: 8838377978679525882
+    second: ExplorerEnergy_136
+  - first:
+      213: 5116176585800906999
+    second: ExplorerEnergy_137
+  - first:
+      213: -6161735903903914003
+    second: ExplorerEnergy_138
+  - first:
+      213: -6066809812276786766
+    second: ExplorerEnergy_139
+  - first:
+      213: 7903404437783243908
+    second: ExplorerEnergy_140
+  - first:
+      213: 8250861177356958098
+    second: ExplorerEnergy_141
+  - first:
+      213: 4062180025756704276
+    second: ExplorerEnergy_142
+  - first:
+      213: 1370965523896971603
+    second: ExplorerEnergy_143
+  - first:
+      213: -3203925756160145272
+    second: ExplorerEnergy_144
+  - first:
+      213: -1862426036474094211
+    second: ExplorerEnergy_145
+  - first:
+      213: 164149102718851850
+    second: ExplorerEnergy_146
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ExplorerEnergy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 966
+        width: 188
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f321b286aa84b30800000000000000
+      internalID: 4271851610936852383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_1
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1149
+        width: 65
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7eb4b94f6d83820800000000000000
+      internalID: 2898302706278721495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_2
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1219
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45096bcf15b8a0d00800000000000000
+      internalID: 939716656508604500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_3
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1134
+        width: 113
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78e44fb7e2e76ad0800000000000000
+      internalID: -2708947165865777026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_4
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1197
+        width: 47
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39134d447e020290800000000000000
+      internalID: -7925756501543413443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_5
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1223
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18106a5efdbe5b3a0800000000000000
+      internalID: -6650149927879573119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_6
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1179
+        width: 13
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f03f97587f519fd0800000000000000
+      internalID: -2336981761157811980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_7
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1191
+        width: 38
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cae5afb27ebd62e0800000000000000
+      internalID: -2130837648625505591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_8
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1133
+        width: 41
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2028570d4cbf760800000000000000
+      internalID: 7492798804664648445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_9
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1181
+        width: 56
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab1774f65a4a5c20800000000000000
+      internalID: 3195948622901877664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_10
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1192
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499583ef59f79b860800000000000000
+      internalID: 7546202932827937172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_11
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 1122
+        width: 73
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2d263ec5636e6d0800000000000000
+      internalID: -2961619932369726811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_12
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1148
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a8c776897bef5f0800000000000000
+      internalID: -720937025133573514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_13
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1156
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d0e93a50dc2dea0800000000000000
+      internalID: -5849387541897278089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_14
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1148
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb1a61d9dba99510800000000000000
+      internalID: 1556464098242862004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_15
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 1157
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f58c5e180c0a600800000000000000
+      internalID: 477593224639700835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_16
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1150
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761910ffbfe4cfb20800000000000000
+      internalID: 3169495081984037223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_17
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1164
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8704c32b228cf0180800000000000000
+      internalID: -9146872266821451656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_18
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1156
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56fd51dd9e333c30800000000000000
+      internalID: 4337879713631303263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_19
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1088
+        width: 144
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bff0187089ed3f0800000000000000
+      internalID: -874094119665796337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_20
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 0
+        width: 1023
+        height: 1138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9893be2fab90ce670800000000000000
+      internalID: 8569234889523280265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_21
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1133
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56630d999ac82bc0800000000000000
+      internalID: -3807570723828701602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_22
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1131
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83ea214c08460dd0800000000000000
+      internalID: -2520247723997076598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_23
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1038
+        width: 91
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63970c18e9e135a0800000000000000
+      internalID: -6543191600480677011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_24
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1142
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a56ac43137c59f20800000000000000
+      internalID: 3428865705465505186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_25
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1065
+        width: 83
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec7949e5a4238730800000000000000
+      internalID: 4000081189037243628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_26
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1078
+        width: 56
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2babc20e5d859550800000000000000
+      internalID: 6166990699667106605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_27
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1146
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c9504ff682f75f0800000000000000
+      internalID: -756841751074464677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_28
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 1124
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9a40e8e10a3fcd0800000000000000
+      internalID: -2525498912932582983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_29
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 1092
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf4baa288f2331b0800000000000000
+      internalID: -5678142443306135622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_30
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 964
+        width: 135
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58c7eabf44862090800000000000000
+      internalID: -8059609005159888806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_31
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 1060
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ed348ccfdd34e10800000000000000
+      internalID: 2180830722338840130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_32
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1068
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c19849db2becc50800000000000000
+      internalID: 6687479024002341947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_33
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 1060
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83edf9406aa923a0800000000000000
+      internalID: -6689628440947203190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1022
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f85edbba54a51990800000000000000
+      internalID: -7415840501789730568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 642
+        width: 146
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929dd6a28ea7944d0800000000000000
+      internalID: -3149851326806107863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_36
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 871
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5600920e093ccc0800000000000000
+      internalID: -3691947977078708765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_37
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 923
+        width: 13
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc43397c56dc83260800000000000000
+      internalID: 7077632651436438732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_38
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 941
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a58b2b721e92030800000000000000
+      internalID: 3470552548484078101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_39
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 934
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a185f9434ebd30a70800000000000000
+      internalID: 8792112670739224602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_40
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 882
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1446ff021154cb30800000000000000
+      internalID: 4306656281692095515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_41
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 889
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6563eea79d08de0800000000000000
+      internalID: -1332826367695890776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_42
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 934
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5b2d3d26b747330800000000000000
+      internalID: 3707724057623573943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_43
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 875
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfdaa9c43978f1d0800000000000000
+      internalID: -3316767857929691170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_44
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 810
+        width: 69
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf556c42e818f2c0800000000000000
+      internalID: -4397737675903901754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_45
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 847
+        width: 28
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a72198bb8aa8c690800000000000000
+      internalID: -7581622455604533335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_46
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 921
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33dab7650e28090b0800000000000000
+      internalID: -5723931226352669389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_47
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 883
+        width: 86
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5fab7fa7a462750800000000000000
+      internalID: 6279788622417425899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_48
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 841
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e376545869a0a620800000000000000
+      internalID: 2783410835271611365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_49
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 858
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9015f6aa43b83b00800000000000000
+      internalID: 808593266323034271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_50
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 843
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0efe797d5329bfc0800000000000000
+      internalID: -3478710352789701105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_51
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 829
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94c42ea11f834920800000000000000
+      internalID: 2973377485093520540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_52
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 779
+        width: 66
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e46dbc3fee2a6b70800000000000000
+      internalID: 8892972019247572199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_53
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 823
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7fb3e417de92310800000000000000
+      internalID: 1380895831665407939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_54
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 787
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3d4c357a9626c20800000000000000
+      internalID: 3198234852772336579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_55
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 775
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a4accf0433004a0800000000000000
+      internalID: -6629242297277330855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_56
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 793
+        width: 62
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530faee3f7e242880800000000000000
+      internalID: -8636727061338460107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_57
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 744
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c09eae4453c1fba0800000000000000
+      internalID: -6056845256971874104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_58
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 722
+        width: 66
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf944ade99ad7f20800000000000000
+      internalID: 3422077791603302338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_59
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 713
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b86da8f106781000800000000000000
+      internalID: 6885150280214710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_60
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 714
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e9be4e19e3899e0800000000000000
+      internalID: -1614471670080496008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_61
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 714
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d65af91833796b00800000000000000
+      internalID: 822315091763025625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 642
+        width: 5
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab516b7d827e6790800000000000000
+      internalID: -7534959174558327894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_63
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 666
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443f64c128dcd1c40800000000000000
+      internalID: 5484765879910986564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_64
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 666
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efa3ac55d6227de0800000000000000
+      internalID: -1336963441551495193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_65
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 674
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d258252c32a53a00800000000000000
+      internalID: 735672493350081241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_66
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 655
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f19ef444bc073820800000000000000
+      internalID: 2897798853627384311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_67
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 640
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63325085c51d294a0800000000000000
+      internalID: -6587973110345686218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_68
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 618
+        width: 10
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b7683a5ecc064d0800000000000000
+      internalID: -3143287253241529530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_69
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 641
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c8cba809af1b230800000000000000
+      internalID: 3652976271484030106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_70
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 644
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed1841e342d1e7e0800000000000000
+      internalID: -1737876792204059154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 505
+        width: 63
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a7991b115953640800000000000000
+      internalID: 5059113659647228538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_72
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 600
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcddff9747798090800000000000000
+      internalID: -8031757310927971118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_73
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 582
+        width: 46
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25dc703fda3da23c0800000000000000
+      internalID: -4383458543231578798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_74
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 616
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0924e4bdbd1840220800000000000000
+      internalID: 2451226878473552528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_75
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 594
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2575cd5ab687d8420800000000000000
+      internalID: 2633893760821122898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_76
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 604
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cddf447d86280840800000000000000
+      internalID: 5190440959528132032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_77
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 586
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a62251c39907680800000000000000
+      internalID: -8759332791903950235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_78
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 578
+        width: 37
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba227f1ff5a0c7860800000000000000
+      internalID: 7528904084254302891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_79
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 570
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cb0c0bd0693e130800000000000000
+      internalID: 3594881913115950172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_80
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 574
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d8d646a2f04f350800000000000000
+      internalID: 6049476874213362963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_81
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 578
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e6ac6b7cffed6b0800000000000000
+      internalID: -5269493280746607077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_82
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 552
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50515f77250391c20800000000000000
+      internalID: 3177624142844597509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_83
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 532
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522277a6699622470800000000000000
+      internalID: 8368367152360006181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_84
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 345
+        width: 102
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba90805ae9c5802a0800000000000000
+      internalID: -6771060203308185173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_85
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 439
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b014dc35cfaa390800000000000000
+      internalID: -7806149567237256413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_86
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 475
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f5bc28057b8d610800000000000000
+      internalID: 1646267220223549327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_87
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 457
+        width: 96
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f8b64b227cdc770800000000000000
+      internalID: 8632775012608872252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_88
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 435
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc871b2dcff6c4dc0800000000000000
+      internalID: -3653422066047026993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_89
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 417
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50e6feb943badd80800000000000000
+      internalID: -8225064640120954789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_90
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 373
+        width: 50
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578c9b810389fee70800000000000000
+      internalID: 9146696700553447541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_91
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 271
+        width: 127
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f85117c17cdf49a0800000000000000
+      internalID: -6246531776910370567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_92
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 367
+        width: 57
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba85603c26025cb0800000000000000
+      internalID: -4876828659628537153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_93
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 409
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ae44c1030b4cf30800000000000000
+      internalID: 4594991240503945780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_94
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 397
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0108c7a824b4d80800000000000000
+      internalID: -8265439528546725657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 54
+        width: 83
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290708a5e8633ce20800000000000000
+      internalID: 3369596931234885778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_96
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 278
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694bf78d3fab9f370800000000000000
+      internalID: 8356916140034733206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_97
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 232
+        width: 63
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c134437bb277cc20800000000000000
+      internalID: 3226673807452549571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_98
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 202
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efef73ecc02b30250800000000000000
+      internalID: 5909762904109350654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_99
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 194
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd040f17ad8cdbd60800000000000000
+      internalID: 7907697361272455391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_100
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 176
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61cef4efe5c2d300800000000000000
+      internalID: 275500161352778091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_101
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 180
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69247048b906a7d0800000000000000
+      internalID: -2907625822461089426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_102
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 184
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228e34e0abd349b90800000000000000
+      internalID: -7236090831965001694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_103
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 184
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5461cc7de4ef1690800000000000000
+      internalID: -7629127535090899873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_104
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 165
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a134cce3ccbc09f0800000000000000
+      internalID: -500817908868042334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_105
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 160
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a67196b4621ff180800000000000000
+      internalID: -9079518099986614618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_106
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 144
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ae2de17db7d3530800000000000000
+      internalID: 3836358621454854670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_107
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 126
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b90ef3aea6d4a10800000000000000
+      internalID: 1895288572519422807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_108
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 144
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a9b32e7ba437d20800000000000000
+      internalID: 3275043507663510033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_109
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 168
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e562d68eadbfaa40800000000000000
+      internalID: 5381728637014926819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_110
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 144
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bac69650ea8dd950800000000000000
+      internalID: 6475484535358671543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_111
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 160
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fef965b4dd4a0490800000000000000
+      internalID: -7779319830357082375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_112
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 130
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0842419a5c3b490800000000000000
+      internalID: -7731618805286928129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_113
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 130
+        width: 46
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddad33c153d8421b0800000000000000
+      internalID: -5682261570588779811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_114
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 146
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a756cb66367fde0800000000000000
+      internalID: -1299460674574517625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_115
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 138
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13765fdf4acbc4ac0800000000000000
+      internalID: -3869510562996721871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_116
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 154
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a30214e5bc47f10800000000000000
+      internalID: 2266660118154197582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_117
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 153
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4064b9b32985f35c0800000000000000
+      internalID: -4233567739616475644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_118
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 117
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14a21d88daac3fe0800000000000000
+      internalID: -1207902752985668579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_119
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 103
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a6c9b2368abc540800000000000000
+      internalID: 5029298552776190588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_120
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 132
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe62fbcda1c6c7150800000000000000
+      internalID: 5871686876812748527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_121
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 128
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1cccc0f97279d90800000000000000
+      internalID: -7091155524203527686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_122
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 130
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884a419a14f9f7e70800000000000000
+      internalID: 9115179275179566216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_123
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 0
+        width: 25
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59792045879fbe170800000000000000
+      internalID: 8208929041013708693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_124
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 103
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2297e58d993503f40800000000000000
+      internalID: 5706152648103590178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_125
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 95
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7503236c931b1c500800000000000000
+      internalID: 414807502391226455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_126
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 111
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ff282723c95fc10800000000000000
+      internalID: 2086745742839578445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_127
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 103
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c153d5d81db13f5c0800000000000000
+      internalID: -4182969042063248100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_128
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 112
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d91d0eaa82229c30800000000000000
+      internalID: 4364588967896357336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_129
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 95
+        width: 36
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab4fc741afabbba0800000000000000
+      internalID: -6072066565349618774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_130
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3fb79f8e94ca550800000000000000
+      internalID: 6173390454184997796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_131
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 77
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb45cf0c8d5705000800000000000000
+      internalID: 22647571948000443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_132
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 81
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acd2a71787d93d90800000000000000
+      internalID: -7117420760865252186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_133
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 91
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3c6a2be23df80a0800000000000000
+      internalID: -6877045908452228120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_134
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 71
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777210e55419aa960800000000000000
+      internalID: 7614057847139149687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_135
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 63
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c497cea66605c80800000000000000
+      internalID: -8336050300842849246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_136
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 64
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af104d1a1f938aa70800000000000000
+      internalID: 8838377978679525882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_137
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 65
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f875d48f7f400740800000000000000
+      internalID: 5116176585800906999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_138
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 65
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7690877dd1d7aa0800000000000000
+      internalID: -6161735903903914003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_139
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 65
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9436b7e9c5ecba0800000000000000
+      internalID: -6066809812276786766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_140
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 61
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ce05e46788ead60800000000000000
+      internalID: 7903404437783243908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_141
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 55
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2993c6f9682f08270800000000000000
+      internalID: 8250861177356958098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_142
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 55
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e5ae80633cf5830800000000000000
+      internalID: 4062180025756704276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_143
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 33
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351bf2b51e5a60310800000000000000
+      internalID: 1370965523896971603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_144
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 47
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8888959ff7e5983d0800000000000000
+      internalID: -3203925756160145272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_145
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 31
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7dd58b23655726e0800000000000000
+      internalID: -1862426036474094211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ExplorerEnergy_146
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 23
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b91cd3dbc274200800000000000000
+      internalID: 164149102718851850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ExplorerEnergy_0: 4271851610936852383
+      ExplorerEnergy_1: 2898302706278721495
+      ExplorerEnergy_10: 7546202932827937172
+      ExplorerEnergy_100: 275500161352778091
+      ExplorerEnergy_101: -2907625822461089426
+      ExplorerEnergy_102: -7236090831965001694
+      ExplorerEnergy_103: -7629127535090899873
+      ExplorerEnergy_104: -500817908868042334
+      ExplorerEnergy_105: -9079518099986614618
+      ExplorerEnergy_106: 3836358621454854670
+      ExplorerEnergy_107: 1895288572519422807
+      ExplorerEnergy_108: 3275043507663510033
+      ExplorerEnergy_109: 5381728637014926819
+      ExplorerEnergy_11: -2961619932369726811
+      ExplorerEnergy_110: 6475484535358671543
+      ExplorerEnergy_111: -7779319830357082375
+      ExplorerEnergy_112: -7731618805286928129
+      ExplorerEnergy_113: -5682261570588779811
+      ExplorerEnergy_114: -1299460674574517625
+      ExplorerEnergy_115: -3869510562996721871
+      ExplorerEnergy_116: 2266660118154197582
+      ExplorerEnergy_117: -4233567739616475644
+      ExplorerEnergy_118: -1207902752985668579
+      ExplorerEnergy_119: 5029298552776190588
+      ExplorerEnergy_12: -720937025133573514
+      ExplorerEnergy_120: 5871686876812748527
+      ExplorerEnergy_121: -7091155524203527686
+      ExplorerEnergy_122: 9115179275179566216
+      ExplorerEnergy_123: 8208929041013708693
+      ExplorerEnergy_124: 5706152648103590178
+      ExplorerEnergy_125: 414807502391226455
+      ExplorerEnergy_126: 2086745742839578445
+      ExplorerEnergy_127: -4182969042063248100
+      ExplorerEnergy_128: 4364588967896357336
+      ExplorerEnergy_129: -6072066565349618774
+      ExplorerEnergy_13: -5849387541897278089
+      ExplorerEnergy_130: 6173390454184997796
+      ExplorerEnergy_131: 22647571948000443
+      ExplorerEnergy_132: -7117420760865252186
+      ExplorerEnergy_133: -6877045908452228120
+      ExplorerEnergy_134: 7614057847139149687
+      ExplorerEnergy_135: -8336050300842849246
+      ExplorerEnergy_136: 8838377978679525882
+      ExplorerEnergy_137: 5116176585800906999
+      ExplorerEnergy_138: -6161735903903914003
+      ExplorerEnergy_139: -6066809812276786766
+      ExplorerEnergy_14: 1556464098242862004
+      ExplorerEnergy_140: 7903404437783243908
+      ExplorerEnergy_141: 8250861177356958098
+      ExplorerEnergy_142: 4062180025756704276
+      ExplorerEnergy_143: 1370965523896971603
+      ExplorerEnergy_144: -3203925756160145272
+      ExplorerEnergy_145: -1862426036474094211
+      ExplorerEnergy_146: 164149102718851850
+      ExplorerEnergy_15: 477593224639700835
+      ExplorerEnergy_16: 3169495081984037223
+      ExplorerEnergy_17: -9146872266821451656
+      ExplorerEnergy_18: 4337879713631303263
+      ExplorerEnergy_19: -874094119665796337
+      ExplorerEnergy_2: 939716656508604500
+      ExplorerEnergy_20: 8569234889523280265
+      ExplorerEnergy_21: -3807570723828701602
+      ExplorerEnergy_22: -2520247723997076598
+      ExplorerEnergy_23: -6543191600480677011
+      ExplorerEnergy_24: 3428865705465505186
+      ExplorerEnergy_25: 4000081189037243628
+      ExplorerEnergy_26: 6166990699667106605
+      ExplorerEnergy_27: -756841751074464677
+      ExplorerEnergy_28: -2525498912932582983
+      ExplorerEnergy_29: -5678142443306135622
+      ExplorerEnergy_3: -2708947165865777026
+      ExplorerEnergy_30: -8059609005159888806
+      ExplorerEnergy_31: 2180830722338840130
+      ExplorerEnergy_32: 6687479024002341947
+      ExplorerEnergy_33: -6689628440947203190
+      ExplorerEnergy_34: -7415840501789730568
+      ExplorerEnergy_35: -3149851326806107863
+      ExplorerEnergy_36: -3691947977078708765
+      ExplorerEnergy_37: 7077632651436438732
+      ExplorerEnergy_38: 3470552548484078101
+      ExplorerEnergy_39: 8792112670739224602
+      ExplorerEnergy_4: -7925756501543413443
+      ExplorerEnergy_40: 4306656281692095515
+      ExplorerEnergy_41: -1332826367695890776
+      ExplorerEnergy_42: 3707724057623573943
+      ExplorerEnergy_43: -3316767857929691170
+      ExplorerEnergy_44: -4397737675903901754
+      ExplorerEnergy_45: -7581622455604533335
+      ExplorerEnergy_46: -5723931226352669389
+      ExplorerEnergy_47: 6279788622417425899
+      ExplorerEnergy_48: 2783410835271611365
+      ExplorerEnergy_49: 808593266323034271
+      ExplorerEnergy_5: -6650149927879573119
+      ExplorerEnergy_50: -3478710352789701105
+      ExplorerEnergy_51: 2973377485093520540
+      ExplorerEnergy_52: 8892972019247572199
+      ExplorerEnergy_53: 1380895831665407939
+      ExplorerEnergy_54: 3198234852772336579
+      ExplorerEnergy_55: -6629242297277330855
+      ExplorerEnergy_56: -8636727061338460107
+      ExplorerEnergy_57: -6056845256971874104
+      ExplorerEnergy_58: 3422077791603302338
+      ExplorerEnergy_59: 6885150280214710
+      ExplorerEnergy_6: -2336981761157811980
+      ExplorerEnergy_60: -1614471670080496008
+      ExplorerEnergy_61: 822315091763025625
+      ExplorerEnergy_62: -7534959174558327894
+      ExplorerEnergy_63: 5484765879910986564
+      ExplorerEnergy_64: -1336963441551495193
+      ExplorerEnergy_65: 735672493350081241
+      ExplorerEnergy_66: 2897798853627384311
+      ExplorerEnergy_67: -6587973110345686218
+      ExplorerEnergy_68: -3143287253241529530
+      ExplorerEnergy_69: 3652976271484030106
+      ExplorerEnergy_7: -2130837648625505591
+      ExplorerEnergy_70: -1737876792204059154
+      ExplorerEnergy_71: 5059113659647228538
+      ExplorerEnergy_72: -8031757310927971118
+      ExplorerEnergy_73: -4383458543231578798
+      ExplorerEnergy_74: 2451226878473552528
+      ExplorerEnergy_75: 2633893760821122898
+      ExplorerEnergy_76: 5190440959528132032
+      ExplorerEnergy_77: -8759332791903950235
+      ExplorerEnergy_78: 7528904084254302891
+      ExplorerEnergy_79: 3594881913115950172
+      ExplorerEnergy_8: 7492798804664648445
+      ExplorerEnergy_80: 6049476874213362963
+      ExplorerEnergy_81: -5269493280746607077
+      ExplorerEnergy_82: 3177624142844597509
+      ExplorerEnergy_83: 8368367152360006181
+      ExplorerEnergy_84: -6771060203308185173
+      ExplorerEnergy_85: -7806149567237256413
+      ExplorerEnergy_86: 1646267220223549327
+      ExplorerEnergy_87: 8632775012608872252
+      ExplorerEnergy_88: -3653422066047026993
+      ExplorerEnergy_89: -8225064640120954789
+      ExplorerEnergy_9: 3195948622901877664
+      ExplorerEnergy_90: 9146696700553447541
+      ExplorerEnergy_91: -6246531776910370567
+      ExplorerEnergy_92: -4876828659628537153
+      ExplorerEnergy_93: 4594991240503945780
+      ExplorerEnergy_94: -8265439528546725657
+      ExplorerEnergy_95: 3369596931234885778
+      ExplorerEnergy_96: 8356916140034733206
+      ExplorerEnergy_97: 3226673807452549571
+      ExplorerEnergy_98: 5909762904109350654
+      ExplorerEnergy_99: 7907697361272455391
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,6 +1,5 @@
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 [DisallowMultipleComponent]
@@ -28,7 +27,8 @@ public class GameUI : MonoBehaviour
     [SerializeField] private Button retryButton;
     [SerializeField] private Button victoryUpgradesButton;
     [SerializeField] private Button defeatUpgradesButton;
-    private ShopPanelUI shopPanel;
+    [SerializeField] private TMP_Text coinsText;
+    [SerializeField] private Button stageSelectorButton;
 
     private void OnEnable()
     {
@@ -37,6 +37,8 @@ public class GameUI : MonoBehaviour
 
         if (gameManager != null)
             gameManager.Changed += Refresh;
+        if (stageSelectorButton != null && gameManager != null)
+            stageSelectorButton.onClick.AddListener(gameManager.OpenStageSelector);
 
         if (startButton != null)
             startButton.onClick.AddListener(BeginWave);
@@ -65,18 +67,6 @@ public class GameUI : MonoBehaviour
             return;
         }
 
-        Canvas canvas = GetComponentInParent<Canvas>();
-        if (canvas == null)
-            canvas = FindFirstObjectByType<Canvas>();
-        if (canvas != null)
-        {
-            shopPanel = canvas.GetComponent<ShopPanelUI>();
-            if (shopPanel == null)
-                Debug.LogError("El Canvas necesita ShopPanelUI y ShopOverlay configurados en la escena.", canvas);
-            else
-                shopPanel.Initialize(gameManager);
-        }
-
         Refresh();
     }
 
@@ -87,6 +77,8 @@ public class GameUI : MonoBehaviour
 
         if (gameManager != null)
             gameManager.Changed -= Refresh;
+        if (stageSelectorButton != null && gameManager != null)
+            stageSelectorButton.onClick.RemoveListener(gameManager.OpenStageSelector);
 
         if (startButton != null)
             startButton.onClick.RemoveListener(BeginWave);
@@ -138,8 +130,9 @@ public class GameUI : MonoBehaviour
         {
             TMP_Text label = nextLevelButton.GetComponentInChildren<TMP_Text>(true);
             if (label != null)
-                label.text = gameManager.HasNextWave ? "NextLevel" : "Main Menu";
+                label.text = gameManager.HasNextStage ? "NEXT STAGE" : "REPLAY";
         }
+        SetActive(stageSelectorButton, state != GameFlowState.WaveRunning);
         SetActive(placementHint, isPreparing);
         SetActive(waveText, true);
         SetActive(enemiesText, gameManager.HasStarted);
@@ -148,7 +141,9 @@ public class GameUI : MonoBehaviour
         SetActive(towerTwoButton, isPreparing && gameManager.IsMachineGunUnlocked);
         SetActive(towerThreeButton, isPreparing && gameManager.IsMissileUnlocked);
 
-        waveText.text = $"Level {gameManager.CurrentWave}";
+        waveText.text = $"Stage {gameManager.CurrentStage}";
+        if (coinsText != null)
+            coinsText.text = gameManager.Coins.ToString();
         enemiesText.text = $"Enemies: {gameManager.RemainingEnemies}";
         livesText.text = $"Lives: {gameManager.RemainingLives}";
 
@@ -172,22 +167,9 @@ public class GameUI : MonoBehaviour
         towerTwoButton.interactable = gameManager.CanPlaceTowerType(1);
         if (towerThreeButton != null)
             towerThreeButton.interactable = gameManager.CanPlaceTowerType(2);
-        if (shopPanel != null)
-            shopPanel.Refresh();
     }
 
-    private void ContinueResult()
-    {
-        if (gameManager.State == GameFlowState.Victory && !gameManager.HasNextWave)
-            ReturnToMainMenu();
-        else
-            gameManager.ContinueFromResult();
-    }
-
-    private void ReturnToMainMenu()
-    {
-        SceneManager.LoadScene("MainMenu");
-    }
+    private void ContinueResult() => gameManager.ContinueFromResult();
 
     private bool ValidateConfiguration()
     {
@@ -222,3 +204,4 @@ public class GameUI : MonoBehaviour
             image.sprite = sprite;
     }
 }
+

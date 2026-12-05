@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: 254dd800a96f29d4e94de4bfc03409f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -579440583219446555
+    second: MuzzleFlame_0
+  - first:
+      213: -3805621302084019612
+    second: MuzzleFlame_1
+  - first:
+      213: -4115869148342811332
+    second: MuzzleFlame_2
+  - first:
+      213: 7896927797735403241
+    second: MuzzleFlame_3
+  - first:
+      213: 2695056997370200596
+    second: MuzzleFlame_4
+  - first:
+      213: -3569939838272207110
+    second: MuzzleFlame_5
+  - first:
+      213: 7549858233318422557
+    second: MuzzleFlame_6
+  - first:
+      213: 8220697681629679822
+    second: MuzzleFlame_7
+  - first:
+      213: 3046083786566625557
+    second: MuzzleFlame_8
+  - first:
+      213: -188534740431074582
+    second: MuzzleFlame_9
+  - first:
+      213: -2819647338749993013
+    second: MuzzleFlame_10
+  - first:
+      213: -3700255796584319575
+    second: MuzzleFlame_11
+  - first:
+      213: -827207118828964341
+    second: MuzzleFlame_12
+  - first:
+      213: 4952893709576715007
+    second: MuzzleFlame_13
+  - first:
+      213: -6730804106584806588
+    second: MuzzleFlame_14
+  - first:
+      213: -2884669341863696903
+    second: MuzzleFlame_15
+  - first:
+      213: -5100449130668935185
+    second: MuzzleFlame_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MuzzleFlame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 22
+        width: 1215
+        height: 1194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec72cc0cd965f7f0800000000000000
+      internalID: -579440583219446555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1134
+        width: 361
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a5f9bb697bf2bc0800000000000000
+      internalID: -3805621302084019612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_2
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1124
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35890ff0de71e6c0800000000000000
+      internalID: -4115869148342811332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_3
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1180
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee2de80ef5879d60800000000000000
+      internalID: 7896927797735403241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_4
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1075
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4128ea16f04c66520800000000000000
+      internalID: 2695056997370200596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_5
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1080
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af60546a1a6057ec0800000000000000
+      internalID: -3569939838272207110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_6
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 941
+        width: 91
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18b085ff0c76c860800000000000000
+      internalID: 7549858233318422557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_7
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1038
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec01a6f7cf8c51270800000000000000
+      internalID: 8220697681629679822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_8
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 986
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5196166a01dd54a20800000000000000
+      internalID: 3046083786566625557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_9
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 929
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea09c807a0326df0800000000000000
+      internalID: -188534740431074582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_10
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 716
+        width: 134
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf5eed3fa99ed8d0800000000000000
+      internalID: -2819647338749993013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_11
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 795
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5f28235fc06acc0800000000000000
+      internalID: -3700255796584319575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_12
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 489
+        width: 19
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b067686128b2584f0800000000000000
+      internalID: -827207118828964341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_13
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 328
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa369956963cb440800000000000000
+      internalID: 4952893709576715007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_14
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 331
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ba54e83516792a0800000000000000
+      internalID: -6730804106584806588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_15
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 296
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f521c7648897f7d0800000000000000
+      internalID: -2884669341863696903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MuzzleFlame_16
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 200
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7378bf9809739b0800000000000000
+      internalID: -5100449130668935185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MuzzleFlame_0: -579440583219446555
+      MuzzleFlame_1: -3805621302084019612
+      MuzzleFlame_10: -2819647338749993013
+      MuzzleFlame_11: -3700255796584319575
+      MuzzleFlame_12: -827207118828964341
+      MuzzleFlame_13: 4952893709576715007
+      MuzzleFlame_14: -6730804106584806588
+      MuzzleFlame_15: -2884669341863696903
+      MuzzleFlame_16: -5100449130668935185
+      MuzzleFlame_2: -4115869148342811332
+      MuzzleFlame_3: 7896927797735403241
+      MuzzleFlame_4: 2695056997370200596
+      MuzzleFlame_5: -3569939838272207110
+      MuzzleFlame_6: 7549858233318422557
+      MuzzleFlame_7: 8220697681629679822
+      MuzzleFlame_8: 3046083786566625557
+      MuzzleFlame_9: -188534740431074582
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

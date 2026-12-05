@@ -1,0 +1,1274 @@
+fileFormatVersion: 2
+guid: 71bfbb61d61c2cc46a797feb5882727d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1191705083103019054
+    second: StandardSmoke_0
+  - first:
+      213: 1738467369492571502
+    second: StandardSmoke_1
+  - first:
+      213: 5418141945270125743
+    second: StandardSmoke_2
+  - first:
+      213: 1047492545190891391
+    second: StandardSmoke_3
+  - first:
+      213: 1064266395694294758
+    second: StandardSmoke_4
+  - first:
+      213: 2431405030514652525
+    second: StandardSmoke_5
+  - first:
+      213: -2136879930539828580
+    second: StandardSmoke_6
+  - first:
+      213: 7258859602418667599
+    second: StandardSmoke_7
+  - first:
+      213: -6522256536004997255
+    second: StandardSmoke_8
+  - first:
+      213: -1484722807080205777
+    second: StandardSmoke_9
+  - first:
+      213: -1337429165635463779
+    second: StandardSmoke_10
+  - first:
+      213: 8505227931313237170
+    second: StandardSmoke_11
+  - first:
+      213: -2063326117222677600
+    second: StandardSmoke_12
+  - first:
+      213: 890454278540035989
+    second: StandardSmoke_13
+  - first:
+      213: 4976276096944775147
+    second: StandardSmoke_14
+  - first:
+      213: 4321538428216029339
+    second: StandardSmoke_15
+  - first:
+      213: 6071340326704677986
+    second: StandardSmoke_16
+  - first:
+      213: -5374957207991547875
+    second: StandardSmoke_17
+  - first:
+      213: 5466576676803076709
+    second: StandardSmoke_18
+  - first:
+      213: 253943036935173994
+    second: StandardSmoke_19
+  - first:
+      213: 5140112413788825918
+    second: StandardSmoke_20
+  - first:
+      213: -4210982657560851694
+    second: StandardSmoke_21
+  - first:
+      213: 4791086983729951257
+    second: StandardSmoke_22
+  - first:
+      213: -8926193547598440444
+    second: StandardSmoke_23
+  - first:
+      213: 4725234089194360834
+    second: StandardSmoke_24
+  - first:
+      213: 1513287223577490335
+    second: StandardSmoke_25
+  - first:
+      213: 1244801627401717352
+    second: StandardSmoke_26
+  - first:
+      213: -3941878395976899918
+    second: StandardSmoke_27
+  - first:
+      213: 3138895645109233545
+    second: StandardSmoke_28
+  - first:
+      213: 8617094435858449229
+    second: StandardSmoke_29
+  - first:
+      213: 8799941773338817054
+    second: StandardSmoke_30
+  - first:
+      213: -852298673565557296
+    second: StandardSmoke_31
+  - first:
+      213: -5867870769575609573
+    second: StandardSmoke_32
+  - first:
+      213: 5599954722381300061
+    second: StandardSmoke_33
+  - first:
+      213: -4307027211795534841
+    second: StandardSmoke_34
+  - first:
+      213: 3787848351781082292
+    second: StandardSmoke_35
+  - first:
+      213: 5221982919088762273
+    second: StandardSmoke_36
+  - first:
+      213: -7880245273062454693
+    second: StandardSmoke_37
+  - first:
+      213: 4630857581760333385
+    second: StandardSmoke_38
+  - first:
+      213: -6099376684478064957
+    second: StandardSmoke_39
+  - first:
+      213: -5947713037582418740
+    second: StandardSmoke_40
+  - first:
+      213: 4527455921471901593
+    second: StandardSmoke_41
+  - first:
+      213: 1599336235723348287
+    second: StandardSmoke_42
+  - first:
+      213: 4462293867161552757
+    second: StandardSmoke_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StandardSmoke_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1241
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20026b8579c98010800000000000000
+      internalID: 1191705083103019054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_1
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1244
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65663c9cd6402810800000000000000
+      internalID: 1738467369492571502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_2
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1237
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa44876846b113b40800000000000000
+      internalID: 5418141945270125743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_3
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1205
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f09f48be0798e00800000000000000
+      internalID: 1047492545190891391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_4
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1220
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e66ebde5a805ce00800000000000000
+      internalID: 1064266395694294758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_5
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1199
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d657cec3ef51eb120800000000000000
+      internalID: 2431405030514652525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_6
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 1205
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a138c56074852e0800000000000000
+      internalID: -2136879930539828580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_7
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1016
+        width: 87
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40199c6956acb460800000000000000
+      internalID: 7258859602418667599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_8
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1181
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fc375ac3a4c75a0800000000000000
+      internalID: -6522256536004997255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_9
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1164
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22401e2974356be0800000000000000
+      internalID: -1484722807080205777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_10
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 1178
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d951d06824f707de0800000000000000
+      internalID: -1337429165635463779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_11
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1156
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bce7abadb3a80670800000000000000
+      internalID: 8505227931313237170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_12
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 1163
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3082f04d79d53e0800000000000000
+      internalID: -2063326117222677600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_13
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 1156
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5970b11d2778b5c00800000000000000
+      internalID: 890454278540035989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_14
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1083
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef19a6aeb84f0540800000000000000
+      internalID: 4976276096944775147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_15
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1054
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b903401dd4039fb30800000000000000
+      internalID: 4321538428216029339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_16
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1060
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2648cbb1cdbb14450800000000000000
+      internalID: 6071340326704677986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_17
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 1035
+        width: 52
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d180db6a5e05865b0800000000000000
+      internalID: -5374957207991547875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_18
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1008
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562684e368e2ddb40800000000000000
+      internalID: 5466576676803076709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_19
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 1018
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6774bdb8df268300800000000000000
+      internalID: 253943036935173994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_20
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1004
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e396571c109555740800000000000000
+      internalID: 5140112413788825918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_21
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 1006
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b41cc65959f85c0800000000000000
+      internalID: -4210982657560851694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_22
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 998
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912b8393a3c5d7240800000000000000
+      internalID: 4791086983729951257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 930
+        width: 5
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408d20fe24acf1480800000000000000
+      internalID: -8926193547598440444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_24
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 843
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2001ff66e57639140800000000000000
+      internalID: 4725234089194360834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_25
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 835
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93397c46b6400510800000000000000
+      internalID: 1513287223577490335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_26
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 526
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8668b112c7c664110800000000000000
+      internalID: 1244801627401717352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_27
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 458
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2a20cdb72ab49c0800000000000000
+      internalID: -3941878395976899918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_28
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 401
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987a1c965f89f8b20800000000000000
+      internalID: 3138895645109233545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 335
+        width: 5
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43865debb1169770800000000000000
+      internalID: 8617094435858449229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_30
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 312
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e123bf33b6caf1a70800000000000000
+      internalID: 8799941773338817054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_31
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 312
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd969f3fd60c24f0800000000000000
+      internalID: -852298673565557296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_32
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 264
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b3c87df92219ea0800000000000000
+      internalID: -5867870769575609573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_33
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 232
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d510fc1762907bd40800000000000000
+      internalID: 5599954722381300061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_34
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 130
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c6cfa029d5a34c0800000000000000
+      internalID: -4307027211795534841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_35
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 126
+        width: 57
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4d5fec104219430800000000000000
+      internalID: 3787848351781082292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_36
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 127
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad61733cc5387840800000000000000
+      internalID: 5221982919088762273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_37
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 119
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a492cecaeb3a290800000000000000
+      internalID: -7880245273062454693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_38
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 87
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946cf3e6f6c144040800000000000000
+      internalID: 4630857581760333385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_39
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 95
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6926aa839aa5ba0800000000000000
+      internalID: -6099376684478064957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_40
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccb0f0318a757da0800000000000000
+      internalID: -5947713037582418740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_41
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 77
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f429f4c21c4de30800000000000000
+      internalID: 4527455921471901593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_42
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 89
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3953be25dbf13610800000000000000
+      internalID: 1599336235723348287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StandardSmoke_43
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 83
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577819341a04ded30800000000000000
+      internalID: 4462293867161552757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StandardSmoke_0: 1191705083103019054
+      StandardSmoke_1: 1738467369492571502
+      StandardSmoke_10: -1337429165635463779
+      StandardSmoke_11: 8505227931313237170
+      StandardSmoke_12: -2063326117222677600
+      StandardSmoke_13: 890454278540035989
+      StandardSmoke_14: 4976276096944775147
+      StandardSmoke_15: 4321538428216029339
+      StandardSmoke_16: 6071340326704677986
+      StandardSmoke_17: -5374957207991547875
+      StandardSmoke_18: 5466576676803076709
+      StandardSmoke_19: 253943036935173994
+      StandardSmoke_2: 5418141945270125743
+      StandardSmoke_20: 5140112413788825918
+      StandardSmoke_21: -4210982657560851694
+      StandardSmoke_22: 4791086983729951257
+      StandardSmoke_23: -8926193547598440444
+      StandardSmoke_24: 4725234089194360834
+      StandardSmoke_25: 1513287223577490335
+      StandardSmoke_26: 1244801627401717352
+      StandardSmoke_27: -3941878395976899918
+      StandardSmoke_28: 3138895645109233545
+      StandardSmoke_29: 8617094435858449229
+      StandardSmoke_3: 1047492545190891391
+      StandardSmoke_30: 8799941773338817054
+      StandardSmoke_31: -852298673565557296
+      StandardSmoke_32: -5867870769575609573
+      StandardSmoke_33: 5599954722381300061
+      StandardSmoke_34: -4307027211795534841
+      StandardSmoke_35: 3787848351781082292
+      StandardSmoke_36: 5221982919088762273
+      StandardSmoke_37: -7880245273062454693
+      StandardSmoke_38: 4630857581760333385
+      StandardSmoke_39: -6099376684478064957
+      StandardSmoke_4: 1064266395694294758
+      StandardSmoke_40: -5947713037582418740
+      StandardSmoke_41: 4527455921471901593
+      StandardSmoke_42: 1599336235723348287
+      StandardSmoke_43: 4462293867161552757
+      StandardSmoke_5: 2431405030514652525
+      StandardSmoke_6: -2136879930539828580
+      StandardSmoke_7: 7258859602418667599
+      StandardSmoke_8: -6522256536004997255
+      StandardSmoke_9: -1484722807080205777
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

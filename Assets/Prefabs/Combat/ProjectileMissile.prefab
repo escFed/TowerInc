@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5009087914390853156}
   - component: {fileID: 1021332413904817049}
   - component: {fileID: 859158370682943891}
+  - component: {fileID: 944176782713294889}
   m_Layer: 0
   m_Name: ProjectileMissile
   m_TagString: Untagged
@@ -108,3 +109,20 @@ MonoBehaviour:
   hitDistance: 0.15
   lifetime: 5
   blastRadius: 0.9
+  impactPrefab: {fileID: 0}
+  missileEffects: {fileID: 944176782713294889}
+--- !u!114 &944176782713294889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3239040318238653228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a53da98a01c51324c970c60d7ad0d904, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: TowerDefense.Runtime::MissileEffects
+  flightPrefab: {fileID: 3940111411957051800, guid: 913b60346b3bfbc409167c3d3d774635, type: 3}
+  explosionPrefab: {fileID: 3280147653908192187, guid: c8ac3e08465da194888c517f6e174f38, type: 3}
+  exhaustPosition: {x: 0, y: -1.578125}

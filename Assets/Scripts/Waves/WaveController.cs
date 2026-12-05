@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.InputSystem;
 using UnityEngine.Serialization;
 
 public class WaveController : MonoBehaviour
@@ -15,11 +14,11 @@ public class WaveController : MonoBehaviour
     [FormerlySerializedAs("sourceNodesPerWave")]
     [SerializeField] private int[] sourceNodeIds = { 1, 15, 16 };
     [SerializeField] private int[] enemySequence = { 0, 0, 0, 0, 0 };
+    [Tooltip("Cantidad de enemigos que aparecen juntos en cada intervalo, alternando los origenes.")]
+    [SerializeField, Min(1)] private int enemiesPerGroup = 3;
+    [Tooltip("Segundos entre grupos de enemigos.")]
     [SerializeField] private float spawnInterval = 1.2f;
     [SerializeField] private bool startAutomatically;
-    [Header("Muro temporal (prueba)")]
-    [SerializeField] private Camera worldCamera;
-    [SerializeField, Min(0.1f)] private float wallClickDistance = 0.6f;
 
     private IQueueTDA pendingEnemies = new QueueTF();
     private HashSet<EnemyHealth> activeEnemies = new HashSet<EnemyHealth>();
@@ -27,8 +26,6 @@ public class WaveController : MonoBehaviour
     private readonly Dictionary<int, List<Vector3>> waveRoutes = new Dictionary<int, List<Vector3>>();
     private int[] waveSourceNodes;
     private int spawnedCount;
-    private bool wallPlacementArmed;
-    private LineRenderer temporaryWallVisual;
 
     public bool IsRunning { get; private set; }
     public int PendingCount { get; private set; }
@@ -38,11 +35,12 @@ public class WaveController : MonoBehaviour
     public int CompletedWaves { get; private set; }
     public event Action WaveCompleted;
     public event Action<ExitReason> EnemyExited;
+    public event Action<EnemyHealth, ExitReason> EnemyResolved;
+    public bool HasEnemyType(int enemyType) => enemyPrefabs != null && enemyType >= 0 &&
+        enemyType < enemyPrefabs.Length && enemyPrefabs[enemyType] != null;
 
     private void Awake()
     {
-        if (worldCamera == null)
-            worldCamera = Camera.main;
         pendingEnemies.InicializarCola();
 
         if (pathGraph == null)
@@ -109,120 +107,59 @@ public class WaveController : MonoBehaviour
 
     public bool SetEnemyCount(int count, int enemyType = 0)
     {
-        if (IsRunning || count <= 0 || enemyPrefabs == null ||
-            enemyType < 0 || enemyType >= enemyPrefabs.Length || enemyPrefabs[enemyType] == null)
-        {
+        if (count <= 0 || !HasEnemyType(enemyType))
             return false;
+
+        int[] sequence = new int[count];
+        for (int index = 0; index < sequence.Length; index++)
+            sequence[index] = enemyType;
+        return SetEnemySequence(sequence);
+    }
+
+    public bool SetEnemySequence(IReadOnlyList<int> sequence)
+    {
+        if (IsRunning || sequence == null || sequence.Count == 0)
+            return false;
+
+        for (int index = 0; index < sequence.Count; index++)
+        {
+            if (!HasEnemyType(sequence[index]))
+                return false;
         }
 
-        enemySequence = new int[count];
-        for (int index = 0; index < enemySequence.Length; index++)
-            enemySequence[index] = enemyType;
+        enemySequence = new int[sequence.Count];
+        for (int index = 0; index < sequence.Count; index++)
+            enemySequence[index] = sequence[index];
         return true;
     }
 
     private void Update()
     {
-        HandleTemporaryWallInput();
-        if (!IsRunning || pendingEnemies.ColaVacia())
+        if (!IsRunning || pendingEnemies.ColaVacia() || Time.deltaTime <= 0f)
             return;
 
         spawnTimer -= Time.deltaTime;
         if (spawnTimer > 0)
             return;
 
-        // Leer primero, crear ese tipo y quitarlo de la cola: orden FIFO.
-        int enemyType = pendingEnemies.Primero();
-        // La cola decide que enemigo sale; el grafo decide desde donde sale y por donde avanza.
-        int sourceNode = waveSourceNodes[spawnedCount % waveSourceNodes.Length];
-        List<Vector3> route = waveRoutes[sourceNode];
-        EnemyMovement enemy = Instantiate(enemyPrefabs[enemyType], route[0], Quaternion.identity);
-        enemy.SetRoute(route);
-        spawnedCount++;
-        EnemyHealth health = enemy.GetComponent<EnemyHealth>();
-        activeEnemies.Add(health);
-        health.Exited += HandleEnemyExit;
-        pendingEnemies.Desacolar();
-        PendingCount--;
+        // Todo el grupo aparece en el mismo frame; la cola conserva el orden FIFO.
+        int groupSize = Mathf.Min(Mathf.Max(1, enemiesPerGroup), PendingCount);
+        for (int index = 0; index < groupSize; index++)
+        {
+            int enemyType = pendingEnemies.Primero();
+            // La cola decide el tipo; el grafo decide el origen y la ruta de cada enemigo.
+            int sourceNode = waveSourceNodes[spawnedCount % waveSourceNodes.Length];
+            List<Vector3> route = waveRoutes[sourceNode];
+            EnemyMovement enemy = Instantiate(enemyPrefabs[enemyType], route[0], Quaternion.identity);
+            enemy.SetRoute(route);
+            spawnedCount++;
+            EnemyHealth health = enemy.GetComponent<EnemyHealth>();
+            activeEnemies.Add(health);
+            health.Exited += HandleEnemyExit;
+            pendingEnemies.Desacolar();
+            PendingCount--;
+        }
         spawnTimer = Mathf.Max(0.05f, spawnInterval);
-    }
-
-    private void HandleTemporaryWallInput()
-    {
-        if (!IsRunning || pathGraph == null || Keyboard.current == null || Mouse.current == null)
-            return;
-
-        if (Keyboard.current.bKey.wasPressedThisFrame)
-        {
-            wallPlacementArmed = !wallPlacementArmed;
-            Debug.Log(wallPlacementArmed ? "[MURO] Activo: haz clic cerca de una conexion." : "[MURO] Desactivado.", this);
-        }
-        if (!wallPlacementArmed || !Mouse.current.leftButton.wasPressedThisFrame || worldCamera == null)
-            return;
-
-        Vector3 click = worldCamera.ScreenToWorldPoint(Mouse.current.position.ReadValue());
-        click.z = 0f;
-        if (!pathGraph.TryFindNearestEdge(click, wallClickDistance, out int first, out int second) ||
-            !pathGraph.TryBlockEdge(first, second))
-        {
-            Debug.Log("[MURO] No se pudo cerrar ese tramo; verifica la distancia y que quede una ruta a la Base.", this);
-            return;
-        }
-
-        wallPlacementArmed = false;
-        ShowTemporaryWall(first, second);
-        RecalculateActiveEnemyRoutes();
-        RecalculateRoutesForPendingEnemies();
-        Debug.Log($"[MURO] Conexion {first}-{second} bloqueada; rutas recalculadas hasta el fin de la oleada.", this);
-    }
-
-    private void ShowTemporaryWall(int first, int second)
-    {
-        if (temporaryWallVisual != null)
-            Destroy(temporaryWallVisual.gameObject);
-        GameObject wall = new GameObject("Muro temporal de ruta");
-        temporaryWallVisual = wall.AddComponent<LineRenderer>();
-        temporaryWallVisual.positionCount = 2;
-        temporaryWallVisual.startWidth = 0.22f;
-        temporaryWallVisual.endWidth = 0.22f;
-        temporaryWallVisual.material = new Material(Shader.Find("Sprites/Default"));
-        temporaryWallVisual.startColor = Color.red;
-        temporaryWallVisual.endColor = Color.red;
-        temporaryWallVisual.sortingOrder = 20;
-        temporaryWallVisual.SetPosition(0, pathGraph.GetNodePosition(first));
-        temporaryWallVisual.SetPosition(1, pathGraph.GetNodePosition(second));
-    }
-
-    private void RecalculateActiveEnemyRoutes()
-    {
-        foreach (EnemyHealth health in activeEnemies)
-        {
-            if (health == null)
-                continue;
-            EnemyMovement movement = health.GetComponent<EnemyMovement>();
-            if (movement != null && pathGraph.TryGetRouteFromPosition(movement.transform.position, out List<Vector3> route))
-                movement.ReplaceRoute(route);
-        }
-    }
-
-    private void RecalculateRoutesForPendingEnemies()
-    {
-        if (waveSourceNodes == null)
-            return;
-        foreach (int sourceNode in waveSourceNodes)
-        {
-            if (pathGraph.TryGetShortestRoute(sourceNode, out List<Vector3> route))
-                waveRoutes[sourceNode] = route;
-        }
-    }
-
-    private void ClearTemporaryWall()
-    {
-        pathGraph?.UnblockAllEdges();
-        if (temporaryWallVisual != null)
-            Destroy(temporaryWallVisual.gameObject);
-        temporaryWallVisual = null;
-        wallPlacementArmed = false;
     }
 
     private void HandleEnemyExit(EnemyHealth enemy, ExitReason reason)
@@ -236,13 +173,13 @@ public class WaveController : MonoBehaviour
         else if (reason == ExitReason.ReachedDestination)
             EscapedCount++;
 
+        EnemyResolved?.Invoke(enemy, reason);
         EnemyExited?.Invoke(reason);
 
         // Cola vacia no implica oleada terminada: pueden quedar enemigos en el mapa.
         if (IsRunning && pendingEnemies.ColaVacia() && activeEnemies.Count == 0)
         {
             IsRunning = false;
-            ClearTemporaryWall();
             CompletedWaves++;
             WaveCompleted?.Invoke();
         }
@@ -251,7 +188,6 @@ public class WaveController : MonoBehaviour
     public void StopWave()
     {
         IsRunning = false;
-        ClearTemporaryWall();
         pendingEnemies.InicializarCola();
         PendingCount = 0;
 

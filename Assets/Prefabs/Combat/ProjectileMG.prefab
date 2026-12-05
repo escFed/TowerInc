@@ -107,3 +107,5 @@ MonoBehaviour:
   speed: 18
   hitDistance: 0.15
   lifetime: 5
+  blastRadius: 0
+  impactPrefab: {fileID: 1330385400203250197, guid: fc64896937a5bd74f8610bf87cd5bb71, type: 3}

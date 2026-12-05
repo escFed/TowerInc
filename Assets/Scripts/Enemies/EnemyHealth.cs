@@ -10,6 +10,7 @@ public class EnemyHealth : MonoBehaviour
     public int CurrentHealth { get; private set; }
     public int MaxHealth => maxHealth;
     public bool IsAlive => !hasExited && CurrentHealth > 0 && isActiveAndEnabled;
+    public event Action Damaged;
     public event Action<EnemyHealth, ExitReason> Exited;
 
     private void Awake()
@@ -23,6 +24,7 @@ public class EnemyHealth : MonoBehaviour
             return;
 
         CurrentHealth = Mathf.Max(0, CurrentHealth - damage);
+        Damaged?.Invoke();
         if (CurrentHealth == 0)
             Exit(ExitReason.Killed);
     }
